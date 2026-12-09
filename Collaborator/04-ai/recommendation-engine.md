@@ -1,0 +1,5 @@
+# Рекомендательная система
+
+MVP PROPOSED: AI enrichment → embeddings (в прототипе sentence-transformer) → PostgreSQL/vector index → retrieval → reranking (LLM или NN в прототипе) → показ → события. Фильтры SQL, content-based признаки: индустрия, эстетика, ценности, аудитория, ресурсы, формат, география, цена. Семантическое сходство не равно совместимости. Ранжировать с учётом взаимодополняемости и поведения. Пример распределения выдачи 70% подтверждённые интересы /20% смежные /10% exploration — гипотеза.
+
+V2: collaborative filtering, logistic regression baseline, CatBoost/LightGBM/XGBoost, Learning to Rank. V3: граф (common neighbors, Jaccard, distance, communities, PageRank, link prediction, embeddings), contextual bandits, two-tower/нейросети при масштабе. Не обучать модель после каждого клика; обновлять профиль, копить feedback, проверять position bias, популярность, cold start. Метрики Precision@K, Recall@K, NDCG@K, MRR, Hit Rate, AUC, diversity, novelty, serendipity, coverage, concentration.

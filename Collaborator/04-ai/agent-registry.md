@@ -1,0 +1,15 @@
+# Реестр агентов
+
+PROPOSED. Роли не обязательно отдельные процессы или автономные агенты.
+
+| ID | Роль | Приоритет |
+|---|---|---|
+| A-01 | [Research & Enrichment](agents/research-agent.md) | P0 |
+| A-02 | [Behavioral Intelligence](agents/behavioral-agent.md) | P1 |
+| A-03 | [Matching](agents/matching-agent.md) | P0 |
+| A-04 | [Collaboration Ideation](agents/ideation-agent.md) | P0 |
+| A-05 | [Validation & Critic](agents/validation-agent.md) | P0 |
+| A-06 | [Opportunity Discovery](agents/opportunity-agent.md) | P0 базовый |
+| A-07 | [Personal Collaboration Assistant](agents/assistant-agent.md) | P1 базовый MVP |
+| A-08 | [Collaboration Execution](agents/execution-agent.md) | P2 |
+| A-09 | [Product Intelligence](agents/product-intelligence-agent.md) | P1 |

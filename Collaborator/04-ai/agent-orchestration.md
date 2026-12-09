@@ -1,0 +1,3 @@
+# Оркестрация
+
+PROPOSED: Orchestrator–Worker, обычный workflow на MVP. Триггер → Opportunity (если proactive) → Research/профили → Scoring → Matching → Ideation → Validation → при необходимости Human Gate → рекомендация → доставка/диалог → feedback. Для поиска без идеи часть шагов пропускается. Validation revise возвращает к Ideation с ограниченным числом итераций. При ошибке — fallback, no_action или ручная проверка. Оркестратор контролирует контекст, бюджет, таймаут, idempotency, версии, трассировку. Агенты не общаются бесконтрольно. Scheduler и Notification Service детерминированы. Конкретные лимиты не согласованы.
