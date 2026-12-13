@@ -24,9 +24,10 @@ description: Проверка этапа 3 Collaborator: GitHub Structured Proje
 5. **Достоверность**: открыть первичный `source_url`, сопоставить факт, проект, контекст, дату; все подтверждённые `attribute_id/case_id` связаны с evidence. Недоступность источника = `not_verified`, не симулировать проверку.
 6. **Доступность партнёру**: подтверждённая способность ≠ `confirmed_available`. Доступность подтверждать отдельным источником, `not_confirmed` — обычный default.
 7. **Кейсы**: доказать дату, участников, свою роль (участник ≠ организатор); отсутствие известных кейсов ≠ фактическое отсутствие партнёрств.
-8. **Целостность**: нет orphan `project_id`, `evidence_id`, дубликатов `attribute_id`, `case_id`, `proposal_id`; CSV соответствует заголовкам из README, `checked_at` фактическая дата.
-9. **Расширение справочника**: все `OTHER`/новые группы учтены в proposals, проверены близкие коды/aliases; обновление `taxonomy.csv` и Markdown произошло **только после согласования владельца** и с history.
-10. **Безопасность и продуктовые границы**: нет приглашений, создания мэтча, универсального рейтинга, незаявленных потребностей; никакого изменения V/W/X Research Google Sheet.
+8. **Финальная приёмка владельцем (D28)**: `projects.csv.owner_review_status` один из `Ожидает проверки` / `Принято` / `На доработку` или пусто до готовности; `Принято` и `На доработку` не назначены AI. QA PASS не равен владельческой приёмке. При повторном запуске статус не сбрасывать; после изменений в принятом профиле вернуть на повторное рассмотрение, не менять само значение без владельца.
+9. **Целостность**: нет orphan `project_id`, `evidence_id`, дубликатов `attribute_id`, `case_id`, `proposal_id`; CSV соответствует заголовкам из README, `checked_at` фактическая дата.
+10. **Расширение справочника**: все `OTHER`/новые группы учтены в proposals, проверены близкие коды/aliases; обновление `taxonomy.csv` и Markdown произошло **только после согласования владельца** и с history.
+11. **Безопасность и продуктовые границы**: нет приглашений, создания мэтча, универсального рейтинга, незаявленных потребностей; никакого изменения V/W/X Research Google Sheet.
 
 ## 4. Результаты и ошибки
 
@@ -51,6 +52,7 @@ description: Проверка этапа 3 Collaborator: GitHub Structured Proje
   "review_type": "independent_agent_or_self_check",
   "checked_at": "YYYY-MM-DD",
   "qa_status": "PASS",
+  "owner_review_status": "Ожидает проверки",
   "v_gate_verified": true,
   "files_checked": ["projects.csv", "attributes.csv", "collaboration-cases.csv", "evidence.csv", "taxonomy.csv", "taxonomy-proposals.csv"],
   "attribute_count": 0,
