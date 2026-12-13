@@ -21,7 +21,7 @@
 | COL-0250 | DO buro | `DESIGN_ARCHITECTURE`, `DESIGN_SPACE`, `DESIGN_PRODUCT` | `sector:art`, `format:design_studio`, `service:interior_design` | Портфолио архитектуры, интерьеров и предметных проектов. |
 | COL-0440 | ПиранезиЛаб | `ART_PRINTMAKING`, `ARTIST_SUPPORT` | `sector:art`, `format:gallery`, `service:art_printing` | Заявлены печатное искусство и техническая поддержка художников. |
 | COL-0442 | FUTURO | `CULTURE_EXHIBIT` | `sector:art`, `format:gallery`, `product:exhibition` | Публично описаны выставочные и кураторские проекты; наличие доступной площадки неизвестно. |
-| COL-0445 | SAMPLE | `CULTURE_EXHIBIT`, `EVENT_PRODUCE` | `sector:art`, `format:gallery`, `channel:events` | Кураторская программа и мероприятия; формат помещений требует уточнения. |
+| COL-0445 | SAMPLE | `ART_CURATING`, `ART_CONSULTING`, `ART_PARTNERSHIP_PRODUCE`, `AUCTION_ORGANIZE`, `CULTURE_EXHIBIT` (коды PROPOSED) | `sector:art`, `format:online_gallery`, `product:artwork`, `sales_channel:own_online_store`, `presence:art_fair_exhibitor` | **Уточнено по официальным источникам 13.12.2026:** https://sample-art.com/ — продажа искусства; https://sample-art.com/about/ — кураторская и аукционная работа; https://sample-art.com/agency/ — кейсы с брендами; https://sample-art.com/events/ — события; https://www.cosmoscow.com/ru/news/156/ — участник Cosmoscow 2026. Состоявшиеся коллаборации есть, готовность к новой неизвестна. |
 | COL-0601 | Мануфактура кофе | `PROD_COFFEE`, `PROD_PACKAGING` | `sector:coffee`, `format:roastery`, `product:coffee_beans`, `service:contract_roasting` | Заявлены контрактная обжарка и упаковка кофе. |
 | COL-0608 | Tasty Coffee | `PROD_COFFEE` | `sector:coffee`, `format:roastery`, `product:coffee_beans`, `market:b2b` | Заявлены обжарка кофе и оптовые поставки заведениям. |
 | COL-0609 | Macondo Coffee | `COFFEE_SOURCING`, `PROD_COFFEE` | `sector:coffee`, `format:roastery`, `product:coffee_beans` | Заявлены прямые поставки кофе с ферм и обжарка. |
@@ -30,6 +30,8 @@
 | COL-0773 | 4Forms | `PROD_TEXTILE` | `sector:fashion`, `product:apparel`, `format:brand` | Бренд заявляет производство одежды в России; конкретный собственный цех не подтверждён. |
 | COL-0774 | 5 o'COAT | `DESIGN_FASHION`, `PROD_TEXTILE` | `sector:fashion`, `product:outerwear`, `production:in_house` | Сообщается о собственном экспериментальном цехе разработки и пошива. |
 | COL-0778 | 9.19 CREATORS | `DESIGN_GRAPHIC`, `PROD_CUSTOMIZATION` | `sector:fashion`, `product:merch`, `service:customization` | Заявлены графика и кастомизация изделий; техника нанесения не уточнена. |
+
+**Исключение из архивного состояния:** строка SAMPLE актуализирована отдельно по официальным страницам 2026-12-13; остальные 19 строк остаются черновой разметкой исходных CSV. Подробные доказательства для пяти тестовых профилей: [post-row evidence](data/research-pilot-5-evidence-2026-12-13.csv).
 
 ## Проверка качества и выявленные пробелы
 
