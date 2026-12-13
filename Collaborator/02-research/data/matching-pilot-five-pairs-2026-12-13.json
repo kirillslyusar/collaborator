@@ -1,0 +1,287 @@
+{
+  "schema_version": "matching-pilot-offline-v0.1",
+  "date": "2026-12-13",
+  "status": "EXPERIMENT_NOT_APPROVED",
+  "source_evidence_path": "Collaborator/02-research/data/research-pilot-5-evidence-2026-12-13.csv",
+  "profile_count": 5,
+  "financial_scale_source_status": "unknown_for_all_five",
+  "profiles": [
+    {
+      "id": "COL-0003",
+      "name": "Самосвет",
+      "financial_scale": "unknown",
+      "financial_scale_source": null,
+      "scale_dimensions": {
+        "team": "unknown",
+        "available_batch_capacity": "unknown",
+        "collaboration_budget": "unknown"
+      },
+      "collaboration_interest": "unknown",
+      "management_evidence": "not_established"
+    },
+    {
+      "id": "COL-0062",
+      "name": "Retable",
+      "financial_scale": "unknown",
+      "financial_scale_source": null,
+      "scale_dimensions": {
+        "team": "unknown",
+        "available_batch_capacity": "unknown",
+        "collaboration_budget": "unknown"
+      },
+      "collaboration_interest": "unknown",
+      "management_evidence": "not_established"
+    },
+    {
+      "id": "COL-0608",
+      "name": "Tasty Coffee",
+      "financial_scale": "unknown",
+      "financial_scale_source": null,
+      "scale_dimensions": {
+        "team": "unknown",
+        "available_batch_capacity": "unknown",
+        "collaboration_budget": "unknown"
+      },
+      "collaboration_interest": "unknown",
+      "management_evidence": "not_established"
+    },
+    {
+      "id": "COL-0250",
+      "name": "DO buro",
+      "financial_scale": "unknown",
+      "financial_scale_source": null,
+      "scale_dimensions": {
+        "team": "unknown",
+        "available_batch_capacity": "unknown",
+        "collaboration_budget": "unknown"
+      },
+      "collaboration_interest": "unknown",
+      "management_evidence": "not_established"
+    },
+    {
+      "id": "COL-0445",
+      "name": "SAMPLE",
+      "financial_scale": "unknown",
+      "financial_scale_source": null,
+      "scale_dimensions": {
+        "team": "unknown",
+        "available_batch_capacity": "unknown",
+        "collaboration_budget": "unknown"
+      },
+      "collaboration_interest": "unknown",
+      "management_evidence": "curatorial_and_partner_project_production_documented"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "P01",
+      "project_a": "COL-0445",
+      "project_b": "COL-0250",
+      "scenario_hypothesis": "Интеграция современного искусства в интерьерный или выставочный проект",
+      "contribution_hypothesis": "SAMPLE: потенциальная кураторская/агентская работа; DO buro: художественное наполнение пространственного проекта.",
+      "mutual_benefit_hypothesis": "DO buro: возможная реализация оригинального интерьера; SAMPLE: дополнительный канал показа и заказа искусства.",
+      "competence_a": {
+        "code": "ART_CURATING",
+        "source_url": "https://sample-art.com/agency/"
+      },
+      "competence_b": {
+        "code": "DESIGN_SPACE",
+        "source_url": "https://doburo.ru/projects-interiors"
+      },
+      "scenario_fit_review": "strong",
+      "risks_and_unknowns": "Права на произведения, бриф, бюджет, возможность работы с конкретными художниками неизвестны.",
+      "management_context": "SAMPLE has case-backed art project production; organizational role of counterparty not established",
+      "readiness_status": "unknown_for_both",
+      "is_real_match": false
+    },
+    {
+      "candidate_id": "P02",
+      "project_a": "COL-0445",
+      "project_b": "COL-0062",
+      "scenario_hypothesis": "Коллекция предметов сервировки с участием художников",
+      "contribution_hypothesis": "SAMPLE: потенциальная кураторская работа и работа с авторами; Retable: предметный продукт для совместного выпуска.",
+      "mutual_benefit_hypothesis": "Retable: новая художественная линейка; SAMPLE: новый формат произведений и представления художников.",
+      "competence_a": {
+        "code": "ART_PARTNERSHIP_PRODUCE",
+        "source_url": "https://sample-art.com/agency/"
+      },
+      "competence_b": {
+        "code": "DESIGN_PRODUCT",
+        "source_url": "https://re-table.ru/about"
+      },
+      "scenario_fit_review": "strong",
+      "risks_and_unknowns": "Технология переноса искусства, тираж, лицензии, авторские права и доступность производства неизвестны.",
+      "management_context": "SAMPLE has case-backed art project production; organizational role of counterparty not established",
+      "readiness_status": "unknown_for_both",
+      "is_real_match": false
+    },
+    {
+      "candidate_id": "P03",
+      "project_a": "COL-0062",
+      "project_b": "COL-0608",
+      "scenario_hypothesis": "Подарочный набор из кофе и предметов сервировки",
+      "contribution_hypothesis": "Retable: возможный предметный компонент набора; Tasty Coffee: кофе.",
+      "mutual_benefit_hypothesis": "Retable: дополнительное применение изделий; Tasty Coffee: дополнительный формат продукта.",
+      "competence_a": {
+        "code": "DESIGN_PRODUCT",
+        "source_url": "https://re-table.ru/about"
+      },
+      "competence_b": {
+        "code": "PROD_COFFEE",
+        "source_url": "https://tastycoffee.ru/proizvoditely-kofe"
+      },
+      "scenario_fit_review": "strong",
+      "risks_and_unknowns": "Цены, упаковка, права на бренд, партия, логистика и спрос неизвестны; не утверждать доступность оптового канала для стороннего товара.",
+      "management_context": "No specific management role established for these two profiles",
+      "readiness_status": "unknown_for_both",
+      "is_real_match": false
+    },
+    {
+      "candidate_id": "P04",
+      "project_a": "COL-0445",
+      "project_b": "COL-0003",
+      "scenario_hypothesis": "Художественная интерпретация упаковки или лимитированной серии косметики",
+      "contribution_hypothesis": "SAMPLE: кураторская связка с художниками; Самосвет: косметический продукт.",
+      "mutual_benefit_hypothesis": "SAMPLE: арт-проект в новой предметной категории; Самосвет: оригинальное оформление/история продукта.",
+      "competence_a": {
+        "code": "ART_PARTNERSHIP_PRODUCE",
+        "source_url": "https://sample-art.com/agency/"
+      },
+      "competence_b": {
+        "code": "PROD_COSMETICS",
+        "source_url": "https://camocvet.ru/about"
+      },
+      "scenario_fit_review": "strong",
+      "risks_and_unknowns": "Права на работу художников, изменение упаковки, требования к маркировке и тиражу неизвестны.",
+      "management_context": "SAMPLE has case-backed art project production; organizational role of counterparty not established",
+      "readiness_status": "unknown_for_both",
+      "is_real_match": false
+    },
+    {
+      "candidate_id": "P05",
+      "project_a": "COL-0062",
+      "project_b": "COL-0250",
+      "scenario_hypothesis": "Предметы сервировки для авторского интерьерного проекта",
+      "contribution_hypothesis": "Retable: эскизы/готовые предметы; DO buro: пространственное и предметное проектирование.",
+      "mutual_benefit_hypothesis": "DO buro: предметное решение для интерьера; Retable: применение продукции в дизайн-проекте.",
+      "competence_a": {
+        "code": "DESIGN_PRODUCT",
+        "source_url": "https://re-table.ru/about"
+      },
+      "competence_b": {
+        "code": "DESIGN_SPACE",
+        "source_url": "https://doburo.ru/projects-interiors"
+      },
+      "scenario_fit_review": "moderate",
+      "risks_and_unknowns": "Пересечение компетенций может быть конкуренцией; нет подтверждения заказа и условий поставки.",
+      "management_context": "No specific management role established for these two profiles",
+      "readiness_status": "unknown_for_both",
+      "is_real_match": false
+    },
+    {
+      "candidate_id": "P06",
+      "project_a": "COL-0003",
+      "project_b": "COL-0250",
+      "scenario_hypothesis": "Проектирование временного торгового пространства для косметического бренда",
+      "contribution_hypothesis": "Самосвет: продукт; DO buro: пространственный дизайн.",
+      "mutual_benefit_hypothesis": "Самосвет: концепция оформления точки; DO buro: заказ на проектирование/портфолио.",
+      "competence_a": {
+        "code": "PROD_COSMETICS",
+        "source_url": "https://camocvet.ru/about"
+      },
+      "competence_b": {
+        "code": "DESIGN_SPACE",
+        "source_url": "https://doburo.ru/projects-interiors"
+      },
+      "scenario_fit_review": "moderate",
+      "risks_and_unknowns": "Нет подтверждённого заказа на оформление; budget/площадка/срок неизвестны.",
+      "management_context": "No specific management role established for these two profiles",
+      "readiness_status": "unknown_for_both",
+      "is_real_match": false
+    },
+    {
+      "candidate_id": "P07",
+      "project_a": "COL-0608",
+      "project_b": "COL-0250",
+      "scenario_hypothesis": "Дизайн демонстрационного стенда или кофейного пространства",
+      "contribution_hypothesis": "Tasty Coffee: продукт и экспертность кофе; DO buro: пространственное проектирование.",
+      "mutual_benefit_hypothesis": "Tasty Coffee: новая форма презентации; DO buro: пространственный проект.",
+      "competence_a": {
+        "code": "PROD_COFFEE",
+        "source_url": "https://tastycoffee.ru/proizvoditely-kofe"
+      },
+      "competence_b": {
+        "code": "DESIGN_SPACE",
+        "source_url": "https://doburo.ru/projects-interiors"
+      },
+      "scenario_fit_review": "moderate",
+      "risks_and_unknowns": "Не подтверждены потребность в стенде, место проведения и средства.",
+      "management_context": "No specific management role established for these two profiles",
+      "readiness_status": "unknown_for_both",
+      "is_real_match": false
+    },
+    {
+      "candidate_id": "P08",
+      "project_a": "COL-0445",
+      "project_b": "COL-0608",
+      "scenario_hypothesis": "Кофейный элемент в арт-событии",
+      "contribution_hypothesis": "SAMPLE: арт-программа; Tasty Coffee: кофейный продукт.",
+      "mutual_benefit_hypothesis": "SAMPLE: потенциальное сопровождение посетителей; Tasty Coffee: контакт с аудиторией искусства.",
+      "competence_a": {
+        "code": "CULTURE_EXHIBIT",
+        "source_url": "https://sample-art.com/agency/"
+      },
+      "competence_b": {
+        "code": "PROD_COFFEE",
+        "source_url": "https://tastycoffee.ru/proizvoditely-kofe"
+      },
+      "scenario_fit_review": "weak",
+      "risks_and_unknowns": "SAMPLE — прежде всего онлайн-галерея; наличие доступной офлайн-площадки и сервиса приготовления напитков не доказано.",
+      "management_context": "SAMPLE has case-backed art project production; organizational role of counterparty not established",
+      "readiness_status": "unknown_for_both",
+      "is_real_match": false
+    },
+    {
+      "candidate_id": "P09",
+      "project_a": "COL-0003",
+      "project_b": "COL-0062",
+      "scenario_hypothesis": "Совместный набор косметики и посуды/аксессуаров для дома",
+      "contribution_hypothesis": "Самосвет: косметика; Retable: посуда/предметы для дома.",
+      "mutual_benefit_hypothesis": "Самосвет и Retable: альтернативный формат набора.",
+      "competence_a": {
+        "code": "PROD_COSMETICS",
+        "source_url": "https://camocvet.ru/about"
+      },
+      "competence_b": {
+        "code": "DESIGN_PRODUCT",
+        "source_url": "https://re-table.ru/about"
+      },
+      "scenario_fit_review": "weak",
+      "risks_and_unknowns": "Взаимная польза слабо специфична; спрос/партии/товарная совместимость не подтверждены.",
+      "management_context": "No specific management role established for these two profiles",
+      "readiness_status": "unknown_for_both",
+      "is_real_match": false
+    },
+    {
+      "candidate_id": "P10",
+      "project_a": "COL-0003",
+      "project_b": "COL-0608",
+      "scenario_hypothesis": "Подарочный набор кофе и косметики",
+      "contribution_hypothesis": "Самосвет: косметика; Tasty Coffee: кофе.",
+      "mutual_benefit_hypothesis": "Каждая сторона: возможный дополнительный повод знакомства с другой аудиторией.",
+      "competence_a": {
+        "code": "PROD_COSMETICS",
+        "source_url": "https://camocvet.ru/about"
+      },
+      "competence_b": {
+        "code": "PROD_COFFEE",
+        "source_url": "https://tastycoffee.ru/proizvoditely-kofe"
+      },
+      "scenario_fit_review": "weak",
+      "risks_and_unknowns": "Связь потребительских сценариев не обоснована; общий принцип «оба продают товары» недостаточен.",
+      "management_context": "No specific management role established for these two profiles",
+      "readiness_status": "unknown_for_both",
+      "is_real_match": false
+    }
+  ]
+}
