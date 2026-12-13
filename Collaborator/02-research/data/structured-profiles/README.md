@@ -2,7 +2,7 @@
 
 **Состояние:** схемы и пустые CSV созданы для пилота. **Профили реальных проектов не создаются**, пока нет Research Google Sheets V=«Проверено». Это операционные данные подготовки к продукту, а не production база.
 
-**Входные и выходные Human Gates:** [сквозной workflow](../../research-workflow-human-gates.md). Финальная приёмка владельцем не записывается автоматически в `classification_qa_status` — это отдельное решение без согласованного поля хранения.
+**Входные и выходные Human Gates:** [сквозной workflow](../../research-workflow-human-gates.md). **Финальная приёмка владельцем** хранится в `projects.csv` → `owner_review_status`, отдельно от `classification_qa_status` (решение D28). Согласованы: `Ожидает проверки` (инициализируется после QA при пустом поле), `Принято` и `На доработку` (**только владелец**). Поле не сбрасывать при повторном Research/Classification; для существенно изменённого ранее принятого профиля нужен новый review владельца. [Runbook повтора и отчётов](../../research-automation-runbook.md).
 
 ## Файлы и ключи
 
@@ -17,7 +17,7 @@
 
 ### projects.csv
 
-`project_id,project_name,city,category,description,official_url,icp_score,icp_coverage,icp_reason,financial_scale,scale_evidence,profile_sources,last_verified_at,classification_status,classification_qa_status,source_research_url`
+`project_id,project_name,city,category,description,official_url,icp_score,icp_coverage,icp_reason,financial_scale,scale_evidence,profile_sources,last_verified_at,classification_status,classification_qa_status,owner_review_status,source_research_url`
 
 ### attributes.csv
 
@@ -55,9 +55,10 @@
 4. Каждый `attribute_id` и `case_id` уникален; подтверждённый атрибут/кейс связан с `evidence_id`; ссылка в `evidence.csv` действительно проверялась.
 5. `code=OTHER` только с `original_text`, source и предложением в `taxonomy-proposals.csv`; не маскировать это значением существующего кода.
 6. `classification_qa_status` = `PASS`/`NEEDS_REVIEW`/`BLOCKED`; исследовательский QA предыдущего этапа — другой результат.
-7. `classification_status` = `draft`/`qa_review`/`ready_for_owner_review` или `blocked`; не считать `ready_for_owner_review` разрешением на публикацию.
-8. Не хранить `research_priority`/Matching-score/универсальную оценку качества бренда; не писать в Google Sheets V/W/X.
-9. Изменение смысла существующих кодов и добавление новых — через [регламент](../../stage3-taxonomy-governance.md) с owner gate.
+7. **`owner_review_status`** = `Ожидает проверки` / `Принято` / `На доработку`; `Принято`/`На доработку` пишет исключительно Product Owner, а после QA разрешается впервые выставить только `Ожидает проверки` в пустом поле. Нельзя автоматически менять уже принятые решения.
+8. `classification_status` = `draft`/`qa_review`/`ready_for_owner_review` или `blocked`; не считать `ready_for_owner_review` разрешением на публикацию.
+9. Не хранить `research_priority`/Matching-score/универсальную оценку качества бренда; не писать в Google Sheets V/W/X.
+10. Изменение смысла существующих кодов и добавление новых — через [регламент](../../stage3-taxonomy-governance.md) с owner gate.
 
 ## Расширение и QA
 
