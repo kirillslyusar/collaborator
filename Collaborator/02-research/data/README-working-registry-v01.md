@@ -51,4 +51,4 @@
 
 **OPEN:** согласовать каноническое редактируемое хранилище (GitHub CSV vs Google Sheet vs приложение), stable `project_uid`, review/merge и синхронизацию с существующей таблицей 20 проектов, разделение технических evidence и обзорных полей. До согласования **не называть этот CSV production master**, не удалять архивы.
 
-**Связанные документы:** [D11–D17](../09-decisions/decision-log.md), [Discovery pipeline](../discovery-screening-enrichment-pipeline.md), [Research Agent](../research-table-agent-guidelines.md), [Issue #1](https://github.com/kirillslyusar/collaborator/issues/1), [Issue #2](https://github.com/kirillslyusar/collaborator/issues/2).
+**Связанные документы:** [D11–D17](../../09-decisions/decision-log.md), [Discovery pipeline](../discovery-screening-enrichment-pipeline.md), [Research Agent](../research-table-agent-guidelines.md), [Issue #1](https://github.com/kirillslyusar/collaborator/issues/1), [Issue #2](https://github.com/kirillslyusar/collaborator/issues/2).
