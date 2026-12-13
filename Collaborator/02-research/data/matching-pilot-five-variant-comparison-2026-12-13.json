@@ -1,0 +1,126 @@
+{
+  "unique_pair_count": 10,
+  "scenario_groups": {
+    "strong": [
+      "P01",
+      "P02",
+      "P03",
+      "P04"
+    ],
+    "moderate": [
+      "P05",
+      "P06",
+      "P07"
+    ],
+    "weak": [
+      "P08",
+      "P09",
+      "P10"
+    ]
+  },
+  "scale_known_pair_count": 0,
+  "variant_a": [
+    {
+      "id": "P01",
+      "fit": "strong"
+    },
+    {
+      "id": "P02",
+      "fit": "strong"
+    },
+    {
+      "id": "P03",
+      "fit": "strong"
+    },
+    {
+      "id": "P04",
+      "fit": "strong"
+    },
+    {
+      "id": "P05",
+      "fit": "moderate"
+    },
+    {
+      "id": "P06",
+      "fit": "moderate"
+    },
+    {
+      "id": "P07",
+      "fit": "moderate"
+    },
+    {
+      "id": "P08",
+      "fit": "weak"
+    },
+    {
+      "id": "P09",
+      "fit": "weak"
+    },
+    {
+      "id": "P10",
+      "fit": "weak"
+    }
+  ],
+  "variant_b": [
+    {
+      "id": "P01",
+      "fit": "strong",
+      "scale_compatibility": "insufficient_scale_evidence",
+      "must_verify": "budget, batch, lead times, coordination, logistics"
+    },
+    {
+      "id": "P02",
+      "fit": "strong",
+      "scale_compatibility": "insufficient_scale_evidence",
+      "must_verify": "budget, batch, lead times, coordination, logistics"
+    },
+    {
+      "id": "P03",
+      "fit": "strong",
+      "scale_compatibility": "insufficient_scale_evidence",
+      "must_verify": "budget, batch, lead times, coordination, logistics"
+    },
+    {
+      "id": "P04",
+      "fit": "strong",
+      "scale_compatibility": "insufficient_scale_evidence",
+      "must_verify": "budget, batch, lead times, coordination, logistics"
+    },
+    {
+      "id": "P05",
+      "fit": "moderate",
+      "scale_compatibility": "insufficient_scale_evidence",
+      "must_verify": "budget, batch, lead times, coordination, logistics"
+    },
+    {
+      "id": "P06",
+      "fit": "moderate",
+      "scale_compatibility": "insufficient_scale_evidence",
+      "must_verify": "budget, batch, lead times, coordination, logistics"
+    },
+    {
+      "id": "P07",
+      "fit": "moderate",
+      "scale_compatibility": "insufficient_scale_evidence",
+      "must_verify": "budget, batch, lead times, coordination, logistics"
+    },
+    {
+      "id": "P08",
+      "fit": "weak",
+      "scale_compatibility": "insufficient_scale_evidence",
+      "must_verify": "budget, batch, lead times, coordination, logistics"
+    },
+    {
+      "id": "P09",
+      "fit": "weak",
+      "scale_compatibility": "insufficient_scale_evidence",
+      "must_verify": "budget, batch, lead times, coordination, logistics"
+    },
+    {
+      "id": "P10",
+      "fit": "weak",
+      "scale_compatibility": "insufficient_scale_evidence",
+      "must_verify": "budget, batch, lead times, coordination, logistics"
+    }
+  ]
+}
