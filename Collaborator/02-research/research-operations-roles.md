@@ -1,6 +1,6 @@
 # Рабочие роли исследования Collaborator — D19
 
-**Сквозной порядок, все агенты и Human Gates:** [Workflow этапов 1–3](research-workflow-human-gates.md). Этот документ — профильная детализация ответственности. Отдельный Skill для Classification Agent пока не создан; его исполняемые правила — [контракт Stage 3](structured-project-registry-stage3.md).
+**Сквозной порядок, все агенты и Human Gates:** [Workflow этапов 1–3](research-workflow-human-gates.md). Этот документ — профильная детализация ответственности. [Classification Agent Skill](../../.agents/skills/classification-agent/SKILL.md) и [Research Orchestrator Skill](../../.agents/skills/research-orchestrator/SKILL.md) созданы как операционные инструкции, не как автономный runtime. [Контракт Stage 3](structured-project-registry-stage3.md), [runbook refresh](research-automation-runbook.md).
 
 **2026-12-14, AGREED D19/D25:** разделение исследовательских **операционных ролей**, помогающих создавать Collaborator, а не создание новых AI-агентов продукта. Продуктовый A-01 Research & Enrichment остаётся в реестре A-01…A-09 в статусе PROPOSED.
 
