@@ -11,7 +11,7 @@ description: QA типизированных атрибутов Collaborator Sta
 1. В Research каждому `projects.csv.project_id` соответствует **текущий U=«Проверено»**, нет дублирующихся ID.
 2. В `projects.csv` **нет** полей `icp_score/icp_coverage/icp_reason/financial_scale/scale_evidence/profile_sources`. Есть `competency/competency_code`, `resource/resource_code`, `product/product_code`, `service/service_code`, `tag/tag_code` и сохранены owner-поля/identity.
 3. Проверять наличие **всех пяти пар колонок** у каждого проекта (competency/resource/product/service/tag). Значение `product/service` допускается только с доказательством, отсутствующее не выдумывать; неподтверждённая группа требует **`NULL/NULL`** и указания пробела в отчёте QA, не утверждения «услуг нет».
-4. Сводные значения `projects.csv` побуквенно пересобираются из `attributes.csv` соответствующих `kind`, **один label соответствует одному code в том же порядке**; пустая выборка `kind` = обе колонки сводной пары должны содержать буквальный `NULL`, **не отрицание факта**.
+4. Сводные значения `projects.csv` побуквенно пересобираются из **активных** `attributes.csv` соответствующих `kind` (исключая статусы `excluded_semantic_duplicate`, `historical_unverified`, `excluded_semantic_unsupported` — D34), **один label соответствует одному code в том же порядке**; пустая выборка `kind` = обе колонки сводной пары должны содержать буквальный `NULL`, **не отрицание факта**.
 5. Каждый отдельный атрибут имеет уникальный `attribute_id`, допустимый `kind`, непустой code (или `OTHER` + proposal), `label`, источник `evidence_id`. Смысл кода соответствует факту, `tag` не превращается в компетенцию по отрасли.
 6. В `evidence.csv` все `claim_ref` и project_id связаны, URL поддерживают исходный факт. Недоступность/конфликт явно отмечены, не изображать подтверждение.
 7. `resource`: существование ≠ доступность для партнёров; default `not_confirmed`. Продажа собственных товаров не становится дистрибуцией чужих товаров.
@@ -33,3 +33,11 @@ description: QA типизированных атрибутов Collaborator Sta
 **PASS** при достаточной доказательности, целостных связях и корректных кодах, **NEEDS_REVIEW** при подтверждённых семантических/источниковых проблемах, **BLOCKED** при отсутствии owner gate/Research/доступа. Выдавать `project_id, table, row_key, field, severity, observed, required_fix`. Если QA выполняется в том же AI-контексте — `self_check`, не независимый аудитор.
 
 [Stage 3](../../../Collaborator/02-research/structured-project-registry-stage3.md) · [CSV контракт](../../../Collaborator/02-research/data/structured-profiles/README.md).
+
+## D34 — дополнительные регрессионные проверки
+
+- Никакой исключённый или исторический атрибут не включён в пять активных пар `projects.csv`; его `attribute_id/evidence_id` сохранён в raw registry.
+- Новый/активный `code` не ссылается на deprecated код; если deprecated остался только в исторической записи, это допустимо, но не сигнал Matching.
+- У всех переиспользующих код проектов семантика после изменения `definition/aliases` не нарушена, в частности `product:designer_jewelry` не утверждает одинаковый материал у разных проектов.
+- Отдельные source/QA ограничения на исторические ювелирные команды, право использования визуальных работ и собственность на косметические формулы.
+- Запрещено автоматически считать ресурс доступным партнёру. Структурный PASS при сохранившемся `NEEDS_REVIEW` по источникам не переводит профиль в owner-accepted.
