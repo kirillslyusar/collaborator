@@ -42,3 +42,7 @@ GitHub/Google Sheet и diff: ...
 ## D32 — дополнительный цикл качества Stage 3
 
 Classification → Gap Analysis пяти kind и города → целевой Research по пропускам → повторная Classification → Classification QA. Для каждого города требовать city_evidence_url и city_basis, слабую геопривязку маркировать NEEDS_REVIEW. Для каждого остаточного NULL указывать подтверждённые попытки поиска и причину. Не создавать вымышленные факты, не менять владельческие поля. Это описание ручного процесса, а не background runner.
+
+## D33 — общий словарь кодов перед записью Stage 3
+
+Новый Classification Agent **сначала сравнивает каждый факт с полным `taxonomy.csv` и aliases, а также с бывшими proposals и кодами текущего запуска**, выбирает семантически равный code и переиспользует его. Только при отсутствии эквивалента создаёт новый пилотный code с definition и статусом `pilot_agent_created` для любого из пяти kind; после Classification QA. Сводные поля пересобираются из `attributes.csv`. `OTHER` — исключительный случай неоднозначности, не ожидание согласования нового code. Production Matching и owner-review отдельно.
