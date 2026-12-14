@@ -1,65 +1,54 @@
-# Structured Project Registry — контракт GitHub CSV (этап 3)
+# Structured Project Registry — текущий контракт Stage 3
 
-**Состояние:** схемы и пустые CSV созданы для пилота. **Профили реальных проектов не создаются**, пока нет Research Google Sheets V=«Проверено». Это операционные данные подготовки к продукту, а не production база.
+**AGREED D29 (2026-12-15):** цель Stage 3 — **подобрать и сохранить характеристики каждого проекта** с проверяемыми источниками. Удалены из `projects.csv` поля `icp_score`, `icp_coverage`, `icp_reason`, `financial_scale`, `scale_evidence`, `profile_sources`. Они остаются историческими данными Research/отчётов, не атрибутами проектного профиля. Уровень масштаба больше не оценивается.
 
-**Входные и выходные Human Gates:** [сквозной workflow](../../research-workflow-human-gates.md). **Финальная приёмка владельцем** хранится в `projects.csv` → `owner_review_status`, отдельно от `classification_qa_status` (решение D28). Согласованы: `Ожидает проверки` (инициализируется после QA при пустом поле), `Принято` и `На доработку` (**только владелец**). Поле не сбрасывать при повторном Research/Classification; для существенно изменённого ранее принятого профиля нужен новый review владельца. [Runbook повтора и отчётов](../../research-automation-runbook.md).
+## Файлы и связи
 
-## Файлы и ключи
+- **[projects.csv](projects.csv)** — ровно 1 строка на `project_id` с identity, удобным **сводным перечнем** компетенций, ресурсов, тегов и кодов, QA/приёмкой. Значения в сводных колонках **производные** от `attributes.csv`; не редактировать отдельно.
+- **[attributes.csv](attributes.csv)** — основной источник истины по характеристикам: **одна характеристика = одна строка** с `kind`, `code`, `label`, `original_text`, `evidence_id`. Один проект может иметь сколько угодно характеристик одного вида.
+- **[evidence.csv](evidence.csv)** — подтверждения каждой характеристики по `evidence_id`, включая ссылку, утверждение и статус проверки.
+- **[taxonomy.csv](taxonomy.csv)** — словарь используемых кодов и смыслов. `pilot_proposed` не является утверждённым production-стандартом. Для **новых тегов** агент может добавлять значение без отдельного owner gate, но только по подтверждённому факту, после контроля семантического дублирования и Classification QA (D29).
+- **[taxonomy-proposals.csv](taxonomy-proposals.csv)** — предложения **новых смыслов для компетенций, продуктов, услуг или ресурсов**, если нужна отдельная проверка/решение; исторические заявки сохраняются. **Новые значения вида `tag` не требуют согласования владельца поштучно.**
+- **[collaboration-cases.csv](collaboration-cases.csv)** — только доказанные конкретные партнёрства с ролями и ссылками, не выдумывать их отсутствие.
 
-- [projects.csv](projects.csv) — `project_id` уникален и должен существовать в Research Registry A с V=«Проверено» на момент последней санкционированной классификации.
-- [attributes.csv](attributes.csv) — `attribute_id` уникален; `project_id` ссылается на `projects.csv`; `evidence_id` (если доказанный факт) ссылается на `evidence.csv`; формат `code` для тегов `namespace:value`, для компетенций — устойчивый идентификатор.
-- [collaboration-cases.csv](collaboration-cases.csv) — `case_id` уникален; `project_id` ссылается на `projects.csv`; `evidence_id` обязателен при подтверждённом событии; роль `organizer/participant/unknown` не угадывать.
-- [evidence.csv](evidence.csv) — `evidence_id` уникален, `project_id` ссылается на `projects.csv`, `claim_ref` = `attribute_id` / `case_id` / `project_id`, URL/локатор/дата/status для проверяемых фактов. Не создавать свидетельство без реально просмотренного источника.
-- [taxonomy.csv](taxonomy.csv) — `code` уникален в своём `kind`, `namespace` для тегов, `status` = `pilot_proposed` или `approved` / `deprecated`. `pilot_proposed` не равно официально согласованному словарю. **Пустой словарь на старте**: v0.2 остаётся читаемым Markdown-источником; заполнять значения только при пилотном выделении фактов.
-- [taxonomy-proposals.csv](taxonomy-proposals.csv) — `proposal_id` уникален, заявка на `OTHER`, не итоговое решение.
-
-## Поля файлов (точный порядок)
+## Точные колонки
 
 ### projects.csv
 
-`project_id,project_name,city,category,description,official_url,icp_score,icp_coverage,icp_reason,financial_scale,scale_evidence,profile_sources,last_verified_at,classification_status,classification_qa_status,owner_review_status,source_research_url`
+`project_id,project_name,city,category,description,official_url,competency,competency_code,resource,resource_code,tag,tag_code,last_verified_at,classification_status,classification_qa_status,owner_review_status,source_research_url`
+
+`competency/resource/tag` = человекочитаемые названия, разделённые ` | `; рядом одноимённые колонки `*_code` с кодами в **том же порядке**. Это **сводка для просмотра**, а не табличная нормализация. При добавлении атрибутов пересобрать обе колонки из `attributes.csv`.
 
 ### attributes.csv
 
 `attribute_id,project_id,kind,code,label,original_text,evidence_id,evidence_status,partner_availability,constraints,taxonomy_version,classification_status`
 
-`kind`: `competency`, `resource`, `tag`, `need`, `product`, `service`, `sales_model`, `sales_channel`, `distribution`, `sales_capability`, `scale_dimension`, `operation`. `evidence_status`: `official_verified/public_other/inferred/unverified/conflicting`. Для подтверждённой доступности партнёрам — только с отдельным proof; по умолчанию `not_confirmed`.
+**Разделение:** `kind=competency` — доказанное действие и результат; `resource` — подтверждённый актив/доступ, но доступность для партнёрства отдельно; `tag` — описательное свойство (отрасль, формат, география, модель, канал); `product` — физический результат; `service` — услуга для клиента. Остальные kind `need`, `sales_model`, `sales_channel`, `distribution`, `sales_capability`, `scale_dimension`, `operation` используются только если соответствующий факт реально найден. Не путать tag с competency, факт производства со свободной мощностью, наличие B2B-страницы с услугой дистрибуции чужих товаров.
 
-### collaboration-cases.csv
-
-`case_id,project_id,case_label,participants,project_role,result,event_date,evidence_id,evidence_status,comments`
-
-Отсутствие публичных кейсов не означает, что коллабораций нет.
+**`code`** — устойчивый машиночитаемый идентификатор характеристики (`PROD_COSMETICS`, `resource:rented_lab_access`, `sector:beauty`). `label` — название для пользователя. `OTHER` временно обозначает факт без согласованного точного кода; `original_text` и `evidence_id` обязательны. `partner_availability=not_confirmed` по умолчанию.
 
 ### evidence.csv
 
 `evidence_id,project_id,claim_ref,claim_text,source_url,source_locator,source_type,observed_at,checked_at,evidence_status,limitations`
 
-Источник должен описывать именно субъект и факт; поиск по ссылке или агрегатор сам по себе недостаточен для сильного claim.
-
 ### taxonomy.csv
 
 `kind,namespace,code,label,definition,aliases,status,version,decision_ref,updated_at`
-
-Не использовать коды, выведенные агентом, в `approved` без решения владельца; `pilot_proposed` — только для экспериментального сопоставления, а не для подтверждённой онтологии.
 
 ### taxonomy-proposals.csv
 
 `proposal_id,kind,proposed_code,namespace,definition,aliases,example_project_id,source_evidence_id,reason,overlap_with,qa_status,owner_decision,decision_date,affected_project_ids`
 
-## Обязательные правила целостности
+### collaboration-cases.csv
 
-1. `project_id` точное значение из Research Google Sheets A, без перенумерации; `project_id` отсутствующий в Research — ошибка.
-2. При записи проанализировать **актуальную** Research Sheet V; нельзя автоматически переносить строку только по старому CSV.
-3. Для подсчёта `icp_score` использовать **только** исходные Research P/Q, без вычисления нового рейтинга: при coverage<4/4 score пуст.
-4. Каждый `attribute_id` и `case_id` уникален; подтверждённый атрибут/кейс связан с `evidence_id`; ссылка в `evidence.csv` действительно проверялась.
-5. `code=OTHER` только с `original_text`, source и предложением в `taxonomy-proposals.csv`; не маскировать это значением существующего кода.
-6. `classification_qa_status` = `PASS`/`NEEDS_REVIEW`/`BLOCKED`; исследовательский QA предыдущего этапа — другой результат.
-7. **`owner_review_status`** = `Ожидает проверки` / `Принято` / `На доработку`; `Принято`/`На доработку` пишет исключительно Product Owner, а после QA разрешается впервые выставить только `Ожидает проверки` в пустом поле. Нельзя автоматически менять уже принятые решения.
-8. `classification_status` = `draft`/`qa_review`/`ready_for_owner_review` или `blocked`; не считать `ready_for_owner_review` разрешением на публикацию.
-9. Не хранить `research_priority`/Matching-score/универсальную оценку качества бренда; не писать в Google Sheets V/W/X.
-10. Изменение смысла существующих кодов и добавление новых — через [регламент](../../stage3-taxonomy-governance.md) с owner gate.
+`case_id,project_id,case_label,participants,project_role,result,event_date,evidence_id,evidence_status,comments`
 
-## Расширение и QA
+## Процесс и проверки
 
-[Общий контракт третьего этапа](../../structured-project-registry-stage3.md); [таксономия v0.2](../../competency-tag-taxonomy-v02.md); [Classification QA](../../../../.agents/skills/classification-qa/SKILL.md). Все текущие CSV содержат только заголовки: это не подтверждённые данные о брендах.
+1. Только live Research `Проекты!U=Проверено` (A — ID); это **допуск к классификации**, а не согласие бренда.
+2. Извлечь факты Research по URL, разграничить kind, определить code и status, добавить evidence. Новые описательные `tag` разрешены после Classification QA **без owner approval**. Новый `kind`, смысл существующего кода или новые компетенции/услуги — отдельная контролируемая заявка.
+3. Сохранить `attributes.csv` и `evidence.csv`, пересобрать `projects.csv` из атрибутов, проверить уникальные ID, полноту codes и совпадение пар label/code.
+4. Проверить Classification QA (PASS / NEEDS_REVIEW / BLOCKED). `owner_review_status` = `Ожидает проверки` после QA (если пусто); `Принято`/ `На доработку` — только владелец.
+5. Не создавать рейтинг, матчи, приглашения или публикации без отдельных решений. Исторический financial scale и ICP не добавлять в Stage 3.
+
+[Stage 3 Workflow](../../structured-project-registry-stage3.md) · [Taxonomy Governance](../../stage3-taxonomy-governance.md) · [Classification QA](../../../../.agents/skills/classification-qa/SKILL.md).
