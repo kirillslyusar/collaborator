@@ -15,3 +15,8 @@ resource,resource,resource:perfumer_team,Команда парфюмеров,И�
 tag,operation,operation:made_to_order,Индивидуальное изготовление,Описательная характеристика проекта: Индивидуальное изготовление,,pilot_proposed,v0.2-pilot,D29,2026-12-15
 resource,resource,resource:contract_manufacturing_access,Производственная услуга по контракту,Исследовательская категория ресурса: Производственная услуга по контракту; доступность партнёру проверяется отдельно.,,pilot_proposed,v0.2-pilot,D29,2026-12-15
 tag,sales_channel,sales_channel:wholesale,Оптовые продажи,Описательная характеристика проекта: Оптовые продажи,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,geography,geography:fr-marseille,Производство в Марселе,"Историческая мыловарня находится в Марселе, Франция.",,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,positioning,positioning:gender_neutral,Гендерно-нейтральная косметика,Бренд заявляет унисекс-ароматы и отказ от гендерных стереотипов.,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,positioning,positioning:minimalist,Минималистичный уход,На сайте подчёркивается ограниченный ассортимент и отсутствие избыточных этапов ухода.,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,sector,sector:jewelry,Ювелирные и дизайнерские украшения,Сфера деятельности — дизайн и продажа украшений.,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,positioning,positioning:handmade,Ручная работа,Сайт прямо называет украшения ручной работы.,,pilot_proposed,v0.2-pilot,D29,2026-12-15
