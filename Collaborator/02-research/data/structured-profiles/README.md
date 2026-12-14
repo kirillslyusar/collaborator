@@ -15,7 +15,7 @@
 
 ### projects.csv
 
-`project_id,project_name,city,category,description,official_url,competency,competency_code,resource,resource_code,product,product_code,service,service_code,tag,tag_code,last_verified_at,classification_status,classification_qa_status,owner_review_status,source_research_url`
+`project_id,project_name,city,city_evidence_url,city_basis,category,description,official_url,competency,competency_code,resource,resource_code,product,product_code,service,service_code,tag,tag_code,last_verified_at,classification_status,classification_qa_status,owner_review_status,source_research_url`
 
 `competency/resource/product/service/tag` = человекочитаемые названия, разделённые ` | `; рядом одноимённые колонки `*_code` с кодами в **том же порядке**. Это **сводка для просмотра**, а не табличная нормализация. При добавлении атрибутов пересобрать обе колонки из `attributes.csv`. Если для `kind` **не найдено подтверждённых записей**, в обеих сводных колонках этой пары ставить буквальный `NULL` (D31).
 
@@ -64,3 +64,9 @@
 **Сериализация / дальнейшая БД:** в исходном CSV `NULL` — **текстовый маркер**, не SQL NULL. ETL/импорт обязан явно преобразовать точную строку `NULL` **в настоящий SQL NULL** для пяти сводных пар; не превращать строку `OTHER` в null. В приложении можно выводить «Не установлено». Для списков нескольких значений используем ` | ` только когда атрибуты есть; `NULL` не смешивать с элементами списка. **В `attributes.csv` при отсутствии факта не создавать фиктивную запись с `kind`/`code=NULL`**: пустая выборка по kind означает неизвестное для сводного профиля.
 
 **QA:** у каждой пары либо оба поля равны буквальному `NULL`, либо обе стороны непустые и поэлементно соответствуют доказанным `label/code` в `attributes.csv`. У пары `label` (известно) / `code=OTHER` должен быть source и taxonomy proposal. Не смешивать пять сводных маркеров со статусами QA или доступности партнёрам (`partner_availability=not_confirmed`).
+
+## D32 — география и доисследование (AGREED, 2026-12-15)
+
+Для **каждого** профиля обязательны `city`, `city_evidence_url`, `city_basis`. Поле `city` содержит лучший найденный географический ориентир. Поле `city_basis` сообщает, **какой именно факт доказан**: текущая база бренда `brand_declared`, местонахождение производства `current_production_base`, юрадрес `legal_entity_city`, производитель из декларации `registered_manufacturer_city`, розничная география `retailer_declared_brand_city`, историческое базирование `historical_brand_base`, только продажи `sales_city_only` и т. п. **Это разные факты, которые нельзя считать эквивалентными.** Если найден лишь слабый или исторический ориентир, у профиля `classification_qa_status=NEEDS_REVIEW` и в отчёте указан следующий способ проверки. Текущую базу или фабрику из этого не выводить.
+
+Каждый цикл Stage 3 выполняет **Gap Analysis → целевой Research → повторную Classification → QA** по пяти парам `kind/code` и городу. Для каждого оставшегося `NULL/NULL` в отчёте указать, какие страницы проверены и почему доказательство не получено. Не подменять отсутствие данных нулём; подтверждённый факт без кода оставлять `OTHER` с evidence/proposal. QA по связям (structural) не тождественен смысловой полноте (semantic). [Отчёт пилотного повторного исследования](../../reports/stage3-gap-city-refresh-2026-12-15.md).
