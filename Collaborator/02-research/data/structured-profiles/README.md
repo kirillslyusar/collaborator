@@ -17,7 +17,7 @@
 
 `project_id,project_name,city,category,description,official_url,competency,competency_code,resource,resource_code,product,product_code,service,service_code,tag,tag_code,last_verified_at,classification_status,classification_qa_status,owner_review_status,source_research_url`
 
-`competency/resource/product/service/tag` = человекочитаемые названия, разделённые ` | `; рядом одноимённые колонки `*_code` с кодами в **том же порядке**. Это **сводка для просмотра**, а не табличная нормализация. При добавлении атрибутов пересобрать обе колонки из `attributes.csv`.
+`competency/resource/product/service/tag` = человекочитаемые названия, разделённые ` | `; рядом одноимённые колонки `*_code` с кодами в **том же порядке**. Это **сводка для просмотра**, а не табличная нормализация. При добавлении атрибутов пересобрать обе колонки из `attributes.csv`. Если для `kind` **не найдено подтверждённых записей**, в обеих сводных колонках этой пары ставить буквальный `NULL` (D31).
 
 ### attributes.csv
 
@@ -53,4 +53,14 @@
 
 [Stage 3 Workflow](../../structured-project-registry-stage3.md) · [Taxonomy Governance](../../stage3-taxonomy-governance.md) · [Classification QA](../../../../.agents/skills/classification-qa/SKILL.md).
 
-**D30 (2026-12-15):** `product` и `service` — самостоятельные `kind`, а не `tag`. В `projects.csv` каждый проект имеет колонки `product/product_code` и `service/service_code`. Заполнять только подтверждёнными фактами с evidence, и **не выдумывать услугу** по наличию каталога; пустое поле значит «не установлено в текущем исследовании», а не «услуг нет». Исторические `tag` с `product:*` переведены в `kind=product` с сохранением `attribute_id/evidence_id`. Пока услуги подтверждены у COL-0005, COL-0012, COL-0013; у COL-0003 и COL-0010 требуется отдельная проверка. `OTHER` с предложениями кодов product/service пока сохраняется.
+**D30 (2026-12-15):** `product` и `service` — самостоятельные `kind`, а не `tag`. В `projects.csv` каждый проект имеет колонки `product/product_code` и `service/service_code`. Заполнять только подтверждёнными фактами с evidence, и **не выдумывать услугу** по наличию каталога; пара `service= NULL` и `service_code= NULL` значит «не установлено в текущем исследовании», а не «услуг нет». Исторические `tag` с `product:*` переведены в `kind=product` с сохранением `attribute_id/evidence_id`. Пока услуги подтверждены у COL-0005, COL-0012, COL-0013; у COL-0003 и COL-0010 требуется отдельная проверка. `OTHER` с предложениями кодов product/service пока сохраняется.
+
+## D31 — единое правило неизвестных значений (AGREED, 2026-12-15)
+
+**Только для пяти сводных пар характеристик** в `projects.csv`: `competency/competency_code`, `resource/resource_code`, `product/product_code`, `service/service_code`, `tag/tag_code`. Если для проекта не существует доказанного атрибута соответствующего `kind` в `attributes.csv`, писать **строго буквальную строку `NULL` в обоих столбцах пары** (не пустую ячейку, не `0`, не `Нет`, не `false`). При появлении источника заменять пару фактическими значениями и кодами. Другие пустые поля (`city`, `owner_review_status`, даты, необязательные metadata, существующие CSV) **не мигрировать массово** этим правилом.
+
+**Семантика:** `NULL` = характеристика не установлена или недостаточно подтверждена; **это не утверждение отсутствия**. `OTHER` применяется **только когда факт установлен и имеет evidence, но точный код таксономии пока не определён**. Допустимо `label=«Переводные временные татуировки»`, `code=OTHER`, с обязательным `taxonomy-proposals.csv`. Недопустимы `label=NULL/code=OTHER`, `label=«нет»/code=NULL` и `label=NULL/code=«подтверждённый_код»`.
+
+**Сериализация / дальнейшая БД:** в исходном CSV `NULL` — **текстовый маркер**, не SQL NULL. ETL/импорт обязан явно преобразовать точную строку `NULL` **в настоящий SQL NULL** для пяти сводных пар; не превращать строку `OTHER` в null. В приложении можно выводить «Не установлено». Для списков нескольких значений используем ` | ` только когда атрибуты есть; `NULL` не смешивать с элементами списка. **В `attributes.csv` при отсутствии факта не создавать фиктивную запись с `kind`/`code=NULL`**: пустая выборка по kind означает неизвестное для сводного профиля.
+
+**QA:** у каждой пары либо оба поля равны буквальному `NULL`, либо обе стороны непустые и поэлементно соответствуют доказанным `label/code` в `attributes.csv`. У пары `label` (известно) / `code=OTHER` должен быть source и taxonomy proposal. Не смешивать пять сводных маркеров со статусами QA или доступности партнёрам (`partner_availability=not_confirmed`).
