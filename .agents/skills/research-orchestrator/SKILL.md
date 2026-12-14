@@ -1,39 +1,18 @@
 ---
 name: research-orchestrator
-description: Координация трёх этапов исследования Collaborator с короткими stage reports, безопасным повторным исследованием по источникам и остановками Human Gate; отдельные Research/Classification QA.
+description: Координировать ручные и будущие автоматизированные этапы Discovery/Research/Classification Collaborator с QA, короткими отчётами и Human Gates.
 ---
 
-# Research Orchestrator — операционный workflow Collaborator
+# Research Orchestrator
 
-**Вход:** явная команда владельца `начать / актуализировать этап 1`, исходный публичный источник или согласованный набор источников, scope проектов/партии, режим `new_source` или `refresh_from_sources`. Одна команда `запусти весь путь` **не отменяет остановки G1/G2/GT/G3**. Без входной команды **нет фонового запуска**.
+Перед работой прочитать `Collaborator/PROJECT-CONTEXT.md`, `Collaborator/AGENTS.md`, Decision Log, Open Questions и Issue. **Текущий актуальный контракт D29:** [workflow](../../../Collaborator/02-research/research-workflow-human-gates.md), [runbook](../../../Collaborator/02-research/research-automation-runbook.md).
 
-**Прежде всего прочитать** `Collaborator/PROJECT-CONTEXT.md`, `Collaborator/AGENTS.md`, `Collaborator/09-decisions/decision-log.md`, `Collaborator/09-decisions/open-questions.md`, назначенный GitHub Issue и [единый automation runbook](../../../Collaborator/02-research/research-automation-runbook.md), [workflow](../../../Collaborator/02-research/research-workflow-human-gates.md). Прочитать точные контракты каждого этапа.
+**1. Discovery** — выбранный публичный источник, партия 20–30, дедуп и Screening → GitHub Discovery CSV → краткий отчёт → **Gate 1: выбор конкретных ID владельцем**.
 
-## Роли и порядок вызова
+**2. Research** — для выбранных ID Research Agent + Brand Profile Analysis + ICP Classification. Google Sheet `Проекты!A:Y`: F масштаб не заполнять, O/P ICP, S/T приоритет разметки, **U/V/W только владелец**, X/Y ссылки и дата. Запись, readback, Research QA с замечаниями → краткий отчёт → **Gate 2: владелец U=Проверено**.
 
-1. **Discovery Agent** — выполнять требования [Discovery](../../../Collaborator/02-research/data/README-working-registry-v01.md), проверять дубли не только по имени, проводить screening и priority D25. После заполнения/даты/readback → **короткий Stage 1 report**. Затем **STOP G1**, предоставить владельцу новые/старые/спорные ID для выбора.
-2. После явного G1 **Research Agent** (Skills [brand-profile-analysis](../brand-profile-analysis/SKILL.md) и [icp-classification](../icp-classification/SKILL.md)) повторно проверяет источник каждого факта, пишет только разрешённые поля Google Sheets; **Research QA** ([Skill](../research-qa/SKILL.md)) сверяет C1–C4, источники и readback. Ошибки возвращаются исполнителю. → **короткий Stage 2 report**, **STOP G2**.
-3. При **текущем V=«Проверено»** (и следующем разрешённом запуске) **Classification Agent** ([Skill](../classification-agent/SKILL.md)) кодирует факты в GitHub `structured-profiles`; **Classification QA** ([Skill](../classification-qa/SKILL.md)) проверяет код, evidence, availability и связи. Новые коды требуют **STOP GT owner gate**, затем перепроверка. → **короткий Stage 3 report**, **STOP G3** для финальной приёмки.
+**3. Classification** — при текущем U=«Проверено» Classification Agent и Classification QA. Доказанные **kind/code** и evidence: `attributes.csv` атомарные факты, `projects.csv` — сводка competency/resource/tag и их кодов. Новые значения tag добавлять без поштучного owner approval, но только после QA. Смысловые изменения компетенций/продуктов/услуг вне действующего словаря → OTHER/proposal. Краткий отчёт → **Gate 3: владелец ставит `owner_review_status`**.
 
-## Необходмые инварианты
+Для каждого запуска snapshot/SHA/diff, запрет удаления history и изменения owner fields, readback после записи, ошибка → BLOCKED. Публичные факты проверять заново. Не создавать приглашения, мэтчи, публикации, рейтинг, финансовую оценку.
 
-- **Human Gates запрещено проходить по предположению.** Наличие строки Research, хороший ICP, PASS QA, ранее принятое решение или фраза «автоматизируй» **не означают** выбора конкретных ID или утверждения нового кода. Отсутствие решения → `WAITING_OWNER`.
-- **Владельческие поля:** Google Sheet V/W/X никогда не писать автоматически; GitHub `owner_review_status`: «Принято» и «На доработку» — только владелец; «Ожидает проверки» разрешено поставить как начальное значение **только при пустом поле** после QA, если не затирает предыдущего решения.
-- **Перезапись данных:** подтверждённый новый факт и источник замещают устаревшее исследовательское значение в активном поле, **но история и старые evidence сохраняются**. Перед записью snapshot, сравнение ID и SHA/версий, diff, после записи readback. Не очищать/сбрасывать всей таблицы, не перезаписывать чужие параллельные изменения.
-- **Нет общего рейтинга, подбора пар, приглашений, публикаций, новых продуктовых ролей**, автоматического утверждения тегов.
-- **Stage QA:** PASS/NEEDS_REVIEW/BLOCKED и список фактов; при существенных замечаниях не объявлять завершённым. QA может быть реализован одной моделью, но тогда честно указать self-check, не независимая модель.
-- **Не обещать фоновой работы** без действительно установленного механизма автоматизации. Skill — инструкция, а не запущенное приложение.
-
-## Результат каждого этапа
-
-Сформировать краткий отчёт по [контракту](../../../Collaborator/02-research/research-automation-runbook.md) в чате и/или согласованном артефакте: `run_id`, обработано, добавлено/обновлено, проверенные источники, QA PASS/NEEDS_REVIEW/BLOCKED, открытые gaps, diff, следующий Gate/решение владельца.
-
-**STOP-критерии:** нет первоисточника, недоступность Google Sheet/GitHub, конфликт owner/ID, отсутствие явного G1/G2/GT/G3, невозможность безопасной записи, истёк лимит повторных проверок. Сообщить Blocked/Waiting Owner и не подменять результат выдумкой.
-
-## Запуск полного цикла заново
-
-Команда владельца должна содержать источник/диапазон или ссылку на предыдущую партию; в режиме `refresh_from_sources` **открыть источники заново** (в том числе где раньше были unknown), заново провести screening, ICP, QA и классификацию **только для ID, прошедших соответствующие Gates**. Исторические данные используются только для сравнения. **Не запускать refresh сейчас по обсуждению будущего прогона**.
-
-## Реализация
-
-Это **Skill уровня оркестратора** для ручного вызова через AI-сессию и основа будущего runner. Сам Skill не слушает Google Sheets и не создаёт сообщения в будущем. Для автономного запуска нужны внешний runtime, подключённые Google Sheets/GitHub/public web tools, триггеры, хранение состояния и тесты (GitHub Issue #6).
+**Skill — инструкция, а не фоновой сервис.** Не обещать самостоятельного выполнения после завершения сеанса.
