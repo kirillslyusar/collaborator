@@ -1,40 +1,23 @@
 ---
 name: classification-agent
-description: Операционный агент этапа 3 Collaborator: для выбранных владельцем V=Проверено проектов подготовить связанные GitHub CSV с компетенциями, тегами, ресурсами, evidence и предложениями новых кодов без общего рейтинга и приглашений.
+description: Stage 3 Collaborator — подбор и запись атрибутов проекта (competency/resource/tag и другие kind) с кодами и доказательствами, сводным projects.csv, QA и owner gate.
 ---
 
-# Classification Agent — Stage 3 Collaborator
+# Classification Agent — Stage 3
 
-**Роль:** классифицирует исходные факты после глубокого Research, не подменяет Research Agent и не является продуктовым агентом A-01..A-09.
+**Правило D29:** цель — атрибуты, характеризующие проект, а не оценка его финансового масштаба или дублирование ICP.
 
-## Обязательное чтение
-
-`Collaborator/PROJECT-CONTEXT.md`, `Collaborator/AGENTS.md`, Decision Log, Open Questions, [Stage 3 contract](../../../Collaborator/02-research/structured-project-registry-stage3.md), [GitHub CSV schema](../../../Collaborator/02-research/data/structured-profiles/README.md), [v0.2 taxonomy](../../../Collaborator/02-research/competency-tag-taxonomy-v02.md), [reglament OTHER](../../../Collaborator/02-research/stage3-taxonomy-governance.md), назначенный Issue. После работы запускать [Classification QA](../classification-qa/SKILL.md).
-
-## Предусловия
-
-1. При каждом запуске перечитать **актуальную Google Sheet**: один лист «Проекты», A=ID, **V=«Проверено»**. Если ни один ID не выбран — `WAITING_OWNER`, **не создавать содержательных профилей**.
-2. Факты из Research берутся с прямым источником и датой, включая Research QA статус и замечания. Любая непроверенная компетенция остается неопределённостью, не утверждённым активом.
-3. Для повторной классификации обновлять только ID с Gate, сохранять ссылки и GitHub evidence history; перед записью CSV snapshot/diff и свежий SHA. `owner_review_status` **никогда не изменять с «Принято»/«На доработку»**, а при уже принятом изменённом профиле просить повторную приёмку.
+## Вход
+Читать актуальные PROJECT-CONTEXT.md, AGENTS.md, Decision Log, [Stage 3](../../../Collaborator/02-research/structured-project-registry-stage3.md), [контракт CSV](../../../Collaborator/02-research/data/structured-profiles/README.md), [управление тегами](../../../Collaborator/02-research/stage3-taxonomy-governance.md), GitHub Issue. **Только текущие ID из Research Google Sheet `Проекты!U=Проверено`**; иначе `WAITING_OWNER`. Поле `F` не читать как финансовый результат.
 
 ## Алгоритм
+1. Из Research/официальных ссылок извлечь атомарные доказанные факты. К каждому определить **`kind`**: `competency` = действие + результат, `resource` = актив/доступ, `tag` = описательное свойство, `product` = товар, `service` = услуга. Дополнительные `kind` не превращать в общую компетенцию без доказательства.
+2. **`code`** искать в пилотной таксономии v0.1/v0.2 или `taxonomy.csv`. Сохранять `label`, `original_text`, `evidence_id`, URL и дату. Если код отсутствует: новые значения `kind=tag` создавать **без владельческого согласования, но с проверкой дублей и Classification QA**; остальные сомнительные/новые смыслы — `OTHER` и `taxonomy-proposals.csv`.
+3. Доказать resource, не помечать его доступным для партнёра без отдельного согласия: `partner_availability=not_confirmed`. Историю кейсов — только в `collaboration-cases.csv` с участниками, ролями и источниками.
+4. Перед изменением GitHub сохранить SHA/diff; обновить `attributes.csv`, `evidence.csv`, реестр кодов, затем **пересобрать** `projects.csv` (по 1 строке на ID, для каждого типа `competency/resource/tag` — список label и список code **в одинаковом порядке**). Удалённые из Stage 3 `icp_score`, `icp_coverage`, `icp_reason`, `financial_scale`, `scale_evidence`, `profile_sources` не восстанавливать.
+5. Выполнить readback и [Classification QA](../classification-qa/SKILL.md): gate U, уникальные ID, ссылки, правильная семантика kind/code, сопоставление label/code. `PASS` ≠ владелец принял.
+6. `projects.csv.owner_review_status` при пустом значении после QA может стать «Ожидает проверки», а «Принято»/«На доработку» — только владелец. Принятые значения не сбрасывать при обновлении.
 
-1. Создать/обновить уникальную строку `projects.csv` по `project_id`, перенеся только исходные ICP P/Q и F/G без рейтинга/приоритета.
-2. Извлечь и классифицировать **0..N** атомарных фактов с типом `kind`, источником `evidence_id` и ограничениями. Отличать компетенцию/ресурс/тег/продукт/услугу/потребность/коммерческий канал. Отсутствующая заявленная потребность = unknown.
-3. Проверить код и aliases по `taxonomy.csv` и [v0.2](../../../Collaborator/02-research/competency-tag-taxonomy-v02.md). Если не подходит ни один — `code=OTHER`, исходная фраза, конкретный источник, новая строка `taxonomy-proposals.csv`. Не регистрировать произвольный approved code.
-4. Исторические коллаборации описывать в `collaboration-cases.csv` отдельно от управленческих компетенций; роль только по подтверждённым сведениям.
-5. Сначала подготовить diff/snapshot, провести валидацию ссылок, keys, CSV headers, фактов и owner-полей. Затем сохранить изменённые GitHub CSV с сохранением незатронутых IDs; после коммита readback.
-6. Передать в Classification QA, устранить замечания, повторить QA. Если требуется новый код → предложение и явный owner gate, без несанкционированного одобрения.
-7. При готовности Classification QA `PASS` агент может **инициализировать** `owner_review_status=Ожидает проверки` только если поле пусто. **Никогда не писать «Принято» или «На доработку».** Отчитаться владельцу.
+**Отчёт:** число проектов, компетенций/ресурсов/тегов/других атрибутов, доказательств, новых кодов и QA; показать открытые вопросы. Никаких рейтингов, матчей, приглашений, публикаций.
 
-## Проверки и запреты
-
-- `project_id` совпадает с Research A, нет раздувания дубликатами, `evidence_id` существует для каждого подтверждённого факта, устаревшая ссылка отмечена.
-- B2B/розничный магазин не становится компетенцией распространения чужих товаров; участие в мероприятии не становится продюсированием.
-- `partner_availability` по умолчанию `not_confirmed`, а не согласие партнёра.
-- `taxonomy.csv` изменяется только после отдельного решения Product Owner, включая добавление новых namespace и значений.
-- Итог = подготовленный **черновик реального профиля**, не публикация, мэтч или обученная ML-модель.
-
-## Краткий отчёт
-
-`run_id; IDs processed; attributes/cases/evidence; OTHER proposals; QA result; changed files; missing evidence; awaiting owner decisions`. Отчёт [по шаблону](../../../Collaborator/02-research/research-automation-runbook.md). Отдельный фоновый runtime не создан.
+[Workflow](../../../Collaborator/02-research/research-workflow-human-gates.md).
