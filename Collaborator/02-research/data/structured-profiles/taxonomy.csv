@@ -1,1 +1,17 @@
 kind,namespace,code,label,definition,aliases,status,version,decision_ref,updated_at
+tag,sector,sector:beauty,Косметика,Описательная характеристика проекта: Косметика,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,format,format:brand,Бренд,Описательная характеристика проекта: Бренд,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,product,product:cosmetics,Косметические средства,Описательная характеристика проекта: Косметические средства,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+resource,resource,resource:own_cosmetics_production,Производство в Санкт-Петербурге,Исследовательская категория ресурса: Производство в Санкт-Петербурге; доступность партнёру проверяется отдельно.,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,production,production:in_house,Собственное производство,Описательная характеристика проекта: Собственное производство,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,geography,geography:ru-spb,Базирование производства: Санкт-Петербург,Описательная характеристика проекта: Базирование производства: Санкт-Петербург,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,sales_channel,sales_channel:own_online_store,Собственный онлайн-каталог,Описательная характеристика проекта: Собственный онлайн-каталог,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,production,production:custom_order,Индивидуальный заказ,Описательная характеристика проекта: Индивидуальный заказ,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,sales_model,sales_model:mixed,B2C и B2B,Описательная характеристика проекта: B2C и B2B,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,production,production:outsourced,Арендуемое производство,Описательная характеристика проекта: Арендуемое производство,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+resource,resource,resource:rented_lab_access,Доступ к арендованным производственным мощностям,Исследовательская категория ресурса: Доступ к арендованным производственным мощностям; доступность партнёру проверяется отдельно.,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,product,product:fragrance,Парфюмерные ароматы,Описательная характеристика проекта: Парфюмерные ароматы,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+resource,resource,resource:perfumer_team,Команда парфюмеров,Исследовательская категория ресурса: Команда парфюмеров; доступность партнёру проверяется отдельно.,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,operation,operation:made_to_order,Индивидуальное изготовление,Описательная характеристика проекта: Индивидуальное изготовление,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+resource,resource,resource:contract_manufacturing_access,Производственная услуга по контракту,Исследовательская категория ресурса: Производственная услуга по контракту; доступность партнёру проверяется отдельно.,,pilot_proposed,v0.2-pilot,D29,2026-12-15
+tag,sales_channel,sales_channel:wholesale,Оптовые продажи,Описательная характеристика проекта: Оптовые продажи,,pilot_proposed,v0.2-pilot,D29,2026-12-15
