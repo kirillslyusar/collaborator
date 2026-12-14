@@ -1,6 +1,6 @@
 # Stage 3 — Structured Project Registry (GitHub)
 
-**AGREED D29 (2026-12-15):** назначение этапа — **подбирать доказанные атрибуты каждого проекта**, а не ещё раз оценивать ICP, масштаб или привлекательность. Единый сводный профиль с тремя списками: `competency`, `resource`, `tag` и три колонки соответствующих `code`. Подробные типизированные строки остаются в `attributes.csv` с источниками в `evidence.csv`. Коды v0.1/v0.2 — **пилот**, а не production Matching. Общий рейтинг запрещён (D04 DEFERRED).
+**AGREED D29 (2026-12-15):** назначение этапа — **подбирать доказанные атрибуты каждого проекта**, а не ещё раз оценивать ICP, масштаб или привлекательность. Единый сводный профиль с пятью списками: `competency`, `resource`, `product`, `service`, `tag` и пять колонок соответствующих `code`. Подробные типизированные строки остаются в `attributes.csv` с источниками в `evidence.csv`. Коды v0.1/v0.2 — **пилот**, а не production Matching. Общий рейтинг запрещён (D04 DEFERRED).
 
 ## Вход и Human Gate 2
 
@@ -25,12 +25,14 @@
 ## Точные файлы
 
 [Контракт таблиц и столбцов](data/structured-profiles/README.md):
-- [projects.csv](data/structured-profiles/projects.csv): по одному проекту, читабельные списки `competency/resource/tag` и `competency_code/resource_code/tag_code`; это **производное представление**.
+- [projects.csv](data/structured-profiles/projects.csv): по одному проекту, читабельные списки `competency/resource/product/service/tag` и соответствующие парные `*_code`; это **производное представление**.
 - [attributes.csv](data/structured-profiles/attributes.csv): нормализованные факты 0..N на `project_id`, `kind/code/label/evidence_id`.
 - [evidence.csv](data/structured-profiles/evidence.csv): URL, наблюдение, проверка, статус доказательства.
 - [taxonomy.csv](data/structured-profiles/taxonomy.csv): справочник кодов, `pilot_proposed` ≠ production approved.
 - [taxonomy-proposals.csv](data/structured-profiles/taxonomy-proposals.csv): неразрешённые новые смыслы компетенций/продуктов/услуг/ресурсов.
 - [collaboration-cases.csv](data/structured-profiles/collaboration-cases.csv): конкретные кейсы и роль только с доказательством.
+
+**D30:** `product` и `service` выведены в отдельные колонки `projects.csv` и остаются самостоятельными `kind`. Каждому профилю предоставлены все пять пар полей, но значение должно иметь доказательство: отсутствие подтверждённой услуги обозначается пустым значением до повторного Research, не предположением об отсутствии услуг. В этой партии продукт подтверждён для 5/5, услуга для 3/5.
 
 **Последовательность:** проверить U=Проверено → извлечь факты из Research/официальных URL → сохранить пофактные характеристики и evidence → новые теги по правилам D29 → пересобрать сводку `projects.csv` → Classification QA → приёмка владельцем в `projects.csv.owner_review_status` («Ожидает проверки»/«Принято»/«На доработку»). QA PASS не равен приёмке.
 
