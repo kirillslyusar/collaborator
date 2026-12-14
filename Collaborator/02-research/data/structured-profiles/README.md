@@ -4,7 +4,7 @@
 
 ## Файлы и связи
 
-- **[projects.csv](projects.csv)** — ровно 1 строка на `project_id` с identity, удобным **сводным перечнем** компетенций, ресурсов, тегов и кодов, QA/приёмкой. Значения в сводных колонках **производные** от `attributes.csv`; не редактировать отдельно.
+- **[projects.csv](projects.csv)** — ровно 1 строка на `project_id` с identity, удобным **сводным перечнем** компетенций, ресурсов, продуктов, услуг, тегов и кодов, QA/приёмкой. Значения в сводных колонках **производные** от `attributes.csv`; не редактировать отдельно.
 - **[attributes.csv](attributes.csv)** — основной источник истины по характеристикам: **одна характеристика = одна строка** с `kind`, `code`, `label`, `original_text`, `evidence_id`. Один проект может иметь сколько угодно характеристик одного вида.
 - **[evidence.csv](evidence.csv)** — подтверждения каждой характеристики по `evidence_id`, включая ссылку, утверждение и статус проверки.
 - **[taxonomy.csv](taxonomy.csv)** — словарь используемых кодов и смыслов. `pilot_proposed` не является утверждённым production-стандартом. Для **новых тегов** агент может добавлять значение без отдельного owner gate, но только по подтверждённому факту, после контроля семантического дублирования и Classification QA (D29).
@@ -15,9 +15,9 @@
 
 ### projects.csv
 
-`project_id,project_name,city,category,description,official_url,competency,competency_code,resource,resource_code,tag,tag_code,last_verified_at,classification_status,classification_qa_status,owner_review_status,source_research_url`
+`project_id,project_name,city,category,description,official_url,competency,competency_code,resource,resource_code,product,product_code,service,service_code,tag,tag_code,last_verified_at,classification_status,classification_qa_status,owner_review_status,source_research_url`
 
-`competency/resource/tag` = человекочитаемые названия, разделённые ` | `; рядом одноимённые колонки `*_code` с кодами в **том же порядке**. Это **сводка для просмотра**, а не табличная нормализация. При добавлении атрибутов пересобрать обе колонки из `attributes.csv`.
+`competency/resource/product/service/tag` = человекочитаемые названия, разделённые ` | `; рядом одноимённые колонки `*_code` с кодами в **том же порядке**. Это **сводка для просмотра**, а не табличная нормализация. При добавлении атрибутов пересобрать обе колонки из `attributes.csv`.
 
 ### attributes.csv
 
@@ -47,8 +47,10 @@
 
 1. Только live Research `Проекты!U=Проверено` (A — ID); это **допуск к классификации**, а не согласие бренда.
 2. Извлечь факты Research по URL, разграничить kind, определить code и status, добавить evidence. Новые описательные `tag` разрешены после Classification QA **без owner approval**. Новый `kind`, смысл существующего кода или новые компетенции/услуги — отдельная контролируемая заявка.
-3. Сохранить `attributes.csv` и `evidence.csv`, пересобрать `projects.csv` из атрибутов, проверить уникальные ID, полноту codes и совпадение пар label/code.
+3. Сохранить `attributes.csv` и `evidence.csv`, пересобрать `projects.csv` из атрибутов, проверить уникальные ID, полноту codes и совпадение пяти пар label/code.
 4. Проверить Classification QA (PASS / NEEDS_REVIEW / BLOCKED). `owner_review_status` = `Ожидает проверки` после QA (если пусто); `Принято`/ `На доработку` — только владелец.
 5. Не создавать рейтинг, матчи, приглашения или публикации без отдельных решений. Исторический financial scale и ICP не добавлять в Stage 3.
 
 [Stage 3 Workflow](../../structured-project-registry-stage3.md) · [Taxonomy Governance](../../stage3-taxonomy-governance.md) · [Classification QA](../../../../.agents/skills/classification-qa/SKILL.md).
+
+**D30 (2026-12-15):** `product` и `service` — самостоятельные `kind`, а не `tag`. В `projects.csv` каждый проект имеет колонки `product/product_code` и `service/service_code`. Заполнять только подтверждёнными фактами с evidence, и **не выдумывать услугу** по наличию каталога; пустое поле значит «не установлено в текущем исследовании», а не «услуг нет». Исторические `tag` с `product:*` переведены в `kind=product` с сохранением `attribute_id/evidence_id`. Пока услуги подтверждены у COL-0005, COL-0012, COL-0013; у COL-0003 и COL-0010 требуется отдельная проверка. `OTHER` с предложениями кодов product/service пока сохраняется.
