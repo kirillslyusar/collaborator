@@ -26,3 +26,7 @@ description: Проверка Research Registry Collaborator (25 колонок 
 **Отчёт:** ID, PASS/NEEDS_REVIEW/BLOCKED, числовой ICP и coverage, evidence/gaps, изменённые поля, статус owner-сохранности. Если всё проверял один AI-контекст, честно указывать `self_check`, а не independent.
 
 [Research Agent Guidelines](../../../Collaborator/02-research/research-table-agent-guidelines.md) · [контракт](../../../Collaborator/02-research/research-registry-single-sheet-spec.md).
+
+
+## D47/D48 — единые сегменты (AGREED)
+Обязательный контракт: `Collaborator/02-research/data/structured-profiles/README-segments.md`. Читать актуальные segments.csv, segment-groups.csv, segment-attribute-links.csv и segment-proposals.csv. Reuse-first; основной по фактической деятельности, дополнительные только подтверждённые; NULL при неопределённости, при отсутствии подходящего кода также предложение. Новый активный сегмент только после утверждения владельцем, в отличие от D33 для атрибутов. Stage 2 QA: проверять основания сегмента в отчёте Research, не считать отсутствие данных подтверждённым сегментом.
