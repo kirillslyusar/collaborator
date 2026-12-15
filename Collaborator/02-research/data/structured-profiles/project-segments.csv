@@ -1,4 +1,4 @@
-project_id,primary_segment_code,additional_segment_codes,evidence_ref,classification_reason,classification_status,segment_version
+"project_id","primary_segment_code","additional_segment_codes","evidence_ref","classification_reason","classification_status","segment_version"
 "COL-0003","SEG_COSMETICS","NULL","COL-0003-E01 | COL-0003-E02 | COL-0003-E03","Позиционирование и ассортимент средств ухода.","classified","v1"
 "COL-0005","SEG_TATTOO","NULL","COL-0005-E01 | COL-0005-E02 | COL-0005-E03","Бренд переводных тату; печать специализирована на тату.","classified","v1"
 "COL-0010","SEG_COSMETICS","NULL","COL-0010-E01 | COL-0010-E02 | COL-0010-E03","Бренд мужских средств ухода.","classified","v1"
@@ -15,6 +15,6 @@ project_id,primary_segment_code,additional_segment_codes,evidence_ref,classifica
 "COL-0440","SEG_PRINT_PACKAGING","SEG_CULTURAL_SPACES","https://fabrikacci.com/residents/piranezi-lab.html","Основной сегмент по фактическому позиционированию; дополнительные по подтверждённой деятельности","classified","v1"
 "COL-0442","SEG_CULTURAL_SPACES","NULL","https://winzavod.ru/residents/gallery/futuro/","Основной сегмент по фактическому позиционированию; дополнительные по подтверждённой деятельности","classified","v1"
 "COL-0472","SEG_CULTURAL_SPACES","SEG_PUBLISHING | SEG_CREATIVE_EDUCATION | SEG_EVENTS","https://s-m-e-n-a.org/o-smene/","Основной сегмент по фактическому позиционированию; дополнительные по подтверждённой деятельности","classified","v1"
-"COL-0786","SEG_PRINT_PACKAGING","SEG_ART","https://community-print.ru/","Основной сегмент по фактическому позиционированию; дополнительные по подтверждённой деятельности","classified","v1"
+"COL-0786","SEG_PRINT_PACKAGING","NULL","https://community-print.ru/","Основная деятельность — художественная печать; отдельное направление искусства не доказано независимо от печати.","classified","v1"
 "COL-0787","SEG_CULTURAL_SPACES","SEG_EVENTS","https://barnkaliningrad.ru/","Основной сегмент по фактическому позиционированию; дополнительные по подтверждённой деятельности","classified","v1"
 "COL-0788","SEG_CULTURAL_SPACES","SEG_CREATIVE_EDUCATION","https://devyatnadtsat.com/about","Основной сегмент по фактическому позиционированию; дополнительные по подтверждённой деятельности","classified","v1"
