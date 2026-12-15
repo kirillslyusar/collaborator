@@ -90,3 +90,6 @@
 - Словарь статусов и качественная методика `priority` — **AGREED D25**; автоматическая дедупликация/production UID и числовые веса `priority` по-прежнему **OPEN**.
 
 **Связанные:** [Decision Log](../../09-decisions/decision-log.md), [Pipeline](../discovery-screening-enrichment-pipeline.md), [Research Agent](../research-table-agent-guidelines.md), [Операционные роли](../research-operations-roles.md), [Issue #1](https://github.com/kirillslyusar/collaborator/issues/1).
+
+## D38 — приоритет с учётом сети
+Перед Screening читать актуальный Discovery Brief ([Network Intelligence](../network-intelligence.md)). ICP Fit — допуск, Network Contribution — основной качественный приоритет подходящих проектов, Research Readiness — оценка трудозатрат. В существующих priority/screening_reason фиксировать раздельные основания, ссылки и snapshot ID; подробности в отчёте. 16 полей и статусы D25 сохраняются; неизвестное не ноль, спорные на уточнение, Gate 1 — выбор владельца. Не вводить общий балл.
