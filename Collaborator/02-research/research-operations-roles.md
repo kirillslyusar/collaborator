@@ -16,3 +16,6 @@
 **Gate 1:** владелец выбирает конкретные Discovery ID → Research. **Gate 2:** только владелец выставляет `Проекты!U=Проверено` → Stage 3. Новые значения **`kind=tag`** разрешено добавлять без поштучного согласования владельца, но только после QA и с источником (D29); новые нетривиальные competency/product/service — с review. **Gate 3:** `projects.csv.owner_review_status` — «Принято» или «На доработку» исключительно владелец, инициировать «Ожидает проверки» можно после QA.
 
 [Research QA Skill](../../.agents/skills/research-qa/SKILL.md) · [Classification QA Skill](../../.agents/skills/classification-qa/SKILL.md) · [Automation Runbook](research-automation-runbook.md).
+
+## D36–D40 — Network Intelligence Agent
+Новая операционная роль: [Skill](../../.agents/skills/network-intelligence/SKILL.md), [методология](network-intelligence.md). После Stage 3 анализирует покрытие и дефициты, сохраняет снимок, обновляет Dashboard и Discovery Brief. Discovery Agent использует Brief, раздельно оценивает ICP Fit, Network Contribution и Research Readiness; Gate 1 остаётся у владельца. D33 reuse-first применяется ко всем пяти kind, а не только tag.
