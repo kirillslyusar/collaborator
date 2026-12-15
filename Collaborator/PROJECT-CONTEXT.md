@@ -1,25 +1,37 @@
 # Collaborator — контекст проекта
 
-Версия 0.1 — снимок обсуждений на 09.12.2026. Не утверждённая техническая спецификация.
+Актуализация: 15.12.2026. Статусы решений определяются [Decision Log](09-decisions/decision-log.md).
 
-**Цель:** помочь независимым творческим и коммерческим проектам находить партнёров, придумывать взаимовыгодные коллаборации и реализовывать их. Первый интерфейс — Telegram Mini App. Три концептуальных слоя: Creative Network, AI Collaboration Engine, Collaboration Workspace.
+## Продукт
+Collaborator помогает независимым брендам, студиям и креативным проектам находить партнёров, придумывать взаимовыгодные коллаборации и реализовывать их. Первый целевой интерфейс — Telegram Mini App.
+- Creative Network — сеть проектов и их возможностей.
+- AI Collaboration Engine — исследование, рекомендации партнёров, генерация и проверка идей.
+- Collaboration Workspace — дальнейшая совместная работа.
 
-**AGREED:** мэтч возникает при подтверждении интереса второй стороной; желание сотрудничать — явный положительный сигнал; отдельная простая админ-панель для модерации и наблюдения за AI-идеями. Рейтинг отложен.
+AGREED: мэтч только после явного взаимного интереса; отдельная простая админка для модерации и наблюдения за AI-идеями. Рейтинг DEFERRED. Конкретные границы MVP, 15 UC, девять AI-ролей, Orchestrator–Worker и стек Next.js/TS/PostgreSQL не утверждены как обязательная реализация.
 
-**PROPOSED:** 15 UC, девять ролей AI, Orchestrator–Worker, семантический поиск, поведенческий скоринг, отдельные состояния предложения, приглашения и совместного проекта. Стек Next.js/TS/PostgreSQL. Не считать это разрешением на реализацию.
+## Стратегия
+Сначала формируем функционально разнообразную сеть и доказательные профили, затем проверяем offline AI Engine и ценность идей с реальными проектами, после этого уточняем UX и MVP. Равномерность категорий не самоцель; потенциальная взаимодополняемость не равна реальному сотрудничеству.
+HYPOTHESIS: персональная идея с конкретным партнёром повышает вероятность взаимного интереса; ядро ЦА 1–3 тыс. проектов РФ не подтверждено. Curated concierge — направление проверки спроса, не утверждённый интерфейс.
 
-**HYPOTHESIS:** персональная идея с конкретным партнёром повышает вероятность взаимного интереса; ядро ЦА 1–3 тыс. проектов в РФ (не подтверждено). Начать с curated concierge и проверки спроса, затем каталог и сеть.
+## Текущий этап
+Sprint 1 — подготовка данных и offline AI Collaboration Engine (Issues #1–5). Исследовательский контур работает по явным командам, автономный runtime отложен (#6).
+- Discovery: единый реестр, Screening, дедупликация, выбор владельцем.
+- Research: доказательное исследование выбранных ID, ICP и QA, приёмка владельцем.
+- Structured Profiles: пять типов атрибутов, evidence, общая таксономия, сегменты, QA и отдельная приёмка.
+- Network Intelligence: обратная связь Stage 3 → Stage 1, не четвёртый этап.
 
-**OPEN:** правила модерации, статусы, рейтинг, видимость профиля, мультипартнёрство, уведомления, холодный старт, модель данных и API.
+Dashboard и текущие 19 профилей приняты владельцем 15.12.2026; приёмка не заменяет независимую QA. Формальный критерий 20 профилей и статус контролируемого теста Brief → Discovery необходимо сверить с #1. Текущие числа и снимки смотреть в Dashboard, не в этом документе.
+
+## Будущие направления (D41–D45, вне расширения Sprint 1)
+Разделять объективный профиль, намерения, предпочтения/интересы и фактическое поведение. До рынка подготовить отдельные Hybrid/Synthetic Dataset и оценку AI; способ обучения и модель определяются экспериментами, не обязательно fine-tuning. Онбординг — отдельное исследование целей, интересов, форматов, ограничений и желаемых партнёров. Синтетические данные не являются реальными фактами или outcome.
 
 ## Навигация
-- [Продукт](01-product/product-vision.md), [БТ](01-product/business-requirements.md), [MVP](01-product/mvp-scope.md)
-- [Исследование](02-research/market-research.md), [сегменты](02-research/audience-segments.md)
-- [UC](03-ux/use-cases.md), [CJM](03-ux/customer-journey.md), [статусы](03-ux/collaboration-lifecycle.md)
-- [AI Engine](04-ai/ai-strategy.md), [агенты](04-ai/agent-registry.md), [оркестрация](04-ai/agent-orchestration.md)
-- [Аналитика](05-analytics/metrics-framework.md), [скоринг](05-analytics/scoring-models.md)
-- [Архитектура](06-architecture/system-architecture.md), [админка](07-admin/admin-requirements.md)
-- [План](08-delivery/development-plan.md), [эксперимент](08-delivery/experiment-plan.md)
-- [Решения](09-decisions/decision-log.md), [вопросы](09-decisions/open-questions.md), [правила агентов](AGENTS.md)
+- [Правила работы](AGENTS.md) · [Решения](09-decisions/decision-log.md) · [Открытые вопросы](09-decisions/open-questions.md) · [Дорожная карта](08-delivery/development-plan.md)
+- [GitHub Issues](https://github.com/kirillslyusar/collaborator/issues) · [GitHub Project](https://github.com/users/kirillslyusar/projects/1)
+- [Research Runbook](02-research/research-automation-runbook.md) · [Discovery CSV](02-research/data/creative_projects_working_registry_v01.csv) · [Research Sheet](https://docs.google.com/spreadsheets/d/1rW7egy4PH_GIvn83mwTzINbxNhWJTHVaMah3Y_CpP9M/edit)
+- [Stage 3 контракт](02-research/data/structured-profiles/README.md) · [Сегменты](02-research/data/structured-profiles/README-segments.md) · [Network Intelligence](02-research/network-intelligence.md) · [Dashboard](https://docs.google.com/spreadsheets/d/1IAhlhVowGg1qhp7z1xZYgZN3Tt7PY5SCiwvGQ3-qa4c/edit)
+- [Продукт](01-product/product-vision.md) · [БТ](01-product/business-requirements.md) · [MVP](01-product/mvp-scope.md) · [UC](03-ux/use-cases.md) · [CJM](03-ux/customer-journey.md) · [Статусы](03-ux/collaboration-lifecycle.md)
+- [AI Strategy](04-ai/ai-strategy.md) · [Роли AI](04-ai/agent-registry.md) · [Оркестрация](04-ai/agent-orchestration.md) · [Метрики](05-analytics/metrics-framework.md) · [Скоринг](05-analytics/scoring-models.md) · [Архитектура](06-architecture/system-architecture.md) · [Админка](07-admin/admin-requirements.md) · [Эксперимент](08-delivery/experiment-plan.md)
 
-Источники: обсуждения проекта, оригинальный прототип в 03-ux/assets, исторические CSV в 02-research/data. Данные не перепроверялись в интернете при подготовке архива.
+Прототипы и исторические CSV — материалы исследования, не утверждённые требования.
