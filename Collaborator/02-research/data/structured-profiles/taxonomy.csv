@@ -47,3 +47,19 @@ competency,competency,PROD_PRINT,Производственная печать �
 competency,competency,PROD_JEWELRY,Дизайн и создание украшений,"Подтверждённая деятельность по проектированию/изготовлению украшений, не обязательно собственная мастерская.",,pilot_reconciled,v0.2-pilot,D33,2026-12-15
 tag,sustainability,sustainability:packaging_takeback,Приём упаковки на переработку,Наличие у проекта программы/операционной практики приёма использованной упаковки для дальнейшей переработки. Не гарантирует самостоятельную услугу или приём упаковки чужих брендов.,Возврат упаковки на переработку,pilot_agent_created,v0.2-pilot,D34,2026-12-15
 resource,resource,resource:private_label_product_catalog,Каталог продукции для выпуска под брендом клиента,Доступ к каталогу уже предлагаемых базовых продуктов и вариантов ароматов для брендирования под заказчика. Не означает права собственности на рецептуры или собственную фабрику.,Готовая линейка под бренд клиента,pilot_agent_created,v0.2-pilot,D34,2026-12-15
+"product","product","product:scented_candle","Ароматические свечи","Физические ароматические свечи в ассортименте","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"competency","competency","ART_PRINT_EDITION","Создание тиражной художественной графики","Создание художественных печатных тиражей; не промышленная печать по макету","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"resource","resource","resource:art_print_workshop","Мастерская художественной печати","Физическая мастерская художественной печати","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"product","product","product:art_print_edition","Тиражная художественная графика","Физические тиражные художественные произведения","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"competency","competency","ART_CURATION","Кураторство выставок","Разработка и реализация художественных выставочных проектов","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"tag","format","format:art_gallery","Галерея","Галерейный формат","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"resource","resource","resource:exhibition_space","Выставочное пространство","Доказанный доступ к физическому выставочному пространству; не аренда","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"competency","competency","ARTIST_PROJECT_SUPPORT","Сопровождение художественных проектов","Сопровождение авторов в создании художественных проектов","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"competency","competency","BOOK_PUBLISHING","Издание книг","Редакционно-издательская деятельность по выпуску книг","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"product","product","product:books","Книги","Выпускаемые книги","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"competency","competency","CREATIVE_EDUCATION","Разработка образовательных программ","Разработка и проведение творческих образовательных программ","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"competency","competency","CULTURAL_EVENTS","Организация культурных мероприятий","Организация культурных событий","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"tag","format","format:cultural_center","Культурный центр","Формат независимого культурного центра","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"service","service","service:art_screen_printing","Художественная шелкография","Услуга художественной шелкографии на разных материалах","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"service","service","service:creative_workshops","Творческие мастер-классы","Предлагаемые творческие практические занятия","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
+"service","service","service:art_education_courses","Курсы современного искусства","Образовательные курсы по художественной практике","","pilot_agent_created","v0.2-pilot","D33","2026-12-15"
