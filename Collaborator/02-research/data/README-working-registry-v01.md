@@ -93,3 +93,7 @@
 
 ## D38 — приоритет с учётом сети
 Перед Screening читать актуальный Discovery Brief ([Network Intelligence](../network-intelligence.md)). ICP Fit — допуск, Network Contribution — основной качественный приоритет подходящих проектов, Research Readiness — оценка трудозатрат. В существующих priority/screening_reason фиксировать раздельные основания, ссылки и snapshot ID; подробности в отчёте. 16 полей и статусы D25 сохраняются; неизвестное не ноль, спорные на уточнение, Gate 1 — выбор владельца. Не вводить общий балл.
+
+
+## D47/D48 — единые сегменты (AGREED)
+Обязательный контракт: `Collaborator/02-research/data/structured-profiles/README-segments.md`. Читать актуальные segments.csv, segment-groups.csv, segment-attribute-links.csv и segment-proposals.csv. Reuse-first; основной по фактической деятельности, дополнительные только подтверждённые; NULL при неопределённости, при отсутствии подходящего кода также предложение. Новый активный сегмент только после утверждения владельцем, в отличие от D33 для атрибутов. Stage 1: предварительная классификация в отчёте Screening, без расширения текущих 16 колонок.
