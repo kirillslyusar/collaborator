@@ -41,3 +41,6 @@ flowchart TD
 Фактический автономный runtime пока не развёрнут. Изменения Google Sheets сами не запускают Classification Agent; после каждого этапа — короткий отчёт и остановка на gate.
 
 [Automation Runbook](research-automation-runbook.md) · [Issue #6](https://github.com/kirillslyusar/collaborator/issues/6).
+
+## D36–D40 — контур Network Intelligence
+[Методология](network-intelligence.md): Stage 3 → анализ сети, снимок и Discovery Brief → Stage 1. ICP Fit — допуск, Network Contribution — приоритет, Research Readiness — трудозатраты. Обновление dashboard после Stage 3 QA/readback до итогового отчёта. Все три Human Gates сохраняются; аналитика не заменяет решения владельца.
