@@ -1,6 +1,6 @@
 # Модели скоринга
 
-PROPOSED, не утверждённые веса. Девять индексов: Partner Interest, Category Interest, Idea Interest, Collaboration Type, Intent, Compatibility, Match, Execution, Reputation (отложен).
+PROPOSED — исторические экспериментальные варианты, не действующие веса или требования к Sprint 1. D04: продуктовый рейтинг DEFERRED. D29: финансовый масштаб не исследуется в текущем цикле. AI-03 проверяет объяснимый baseline; численные веса требуют отдельной приёмки. Девять индексов: Partner Interest, Category Interest, Idea Interest, Collaboration Type, Intent, Compatibility, Match, Execution, Reputation (отложен).
 
 | Событие | Стартовый вес (последний вариант) |
 |---|---:|
