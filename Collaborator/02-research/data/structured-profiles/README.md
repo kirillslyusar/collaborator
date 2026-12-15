@@ -51,9 +51,9 @@
 4. Проверить Classification QA (PASS / NEEDS_REVIEW / BLOCKED). `owner_review_status` = `Ожидает проверки` после QA (если пусто); `Принято`/ `На доработку` — только владелец.
 5. Не создавать рейтинг, матчи, приглашения или публикации без отдельных решений. Исторический financial scale и ICP не добавлять в Stage 3.
 
-[Stage 3 Workflow](../../structured-project-registry-stage3.md) · [Taxonomy Governance](../../stage3-taxonomy-governance.md) · [Classification QA](../../../../.agents/skills/classification-qa/SKILL.md).
+[Research Runbook](../../research-automation-runbook.md) · [Classification QA](../../../../.agents/skills/classification-qa/SKILL.md).
 
-**D30 (2026-12-15):** `product` и `service` — самостоятельные `kind`, а не `tag`. В `projects.csv` каждый проект имеет колонки `product/product_code` и `service/service_code`. Заполнять только подтверждёнными фактами с evidence, и **не выдумывать услугу** по наличию каталога; пара `service= NULL` и `service_code= NULL` значит «не установлено в текущем исследовании», а не «услуг нет». Исторические `tag` с `product:*` переведены в `kind=product` с сохранением `attribute_id/evidence_id`. Пока услуги подтверждены у COL-0005, COL-0012, COL-0013; у COL-0003 и COL-0010 требуется отдельная проверка. `OTHER` с предложениями кодов product/service пока сохраняется.
+**D30 (2026-12-15):** `product` и `service` — самостоятельные `kind`, а не `tag`. В `projects.csv` каждый проект имеет колонки `product/product_code` и `service/service_code`. Заполнять только подтверждёнными фактами с evidence, и **не выдумывать услугу** по наличию каталога; пара `service= NULL` и `service_code= NULL` значит «не установлено в текущем исследовании», а не «услуг нет». Исторические миграции и предложения сохраняются в Git и evidence.
 
 ## D31 — единое правило неизвестных значений (AGREED, 2026-12-15)
 
@@ -86,8 +86,11 @@
 
 Для `taxonomy.csv`: `pilot_deprecated_*` — исторический/не назначаемый новым фактам код; `pilot_requires_current_evidence` — допустимый тип, но устаревшие подтверждения не делают ресурс текущим. Изменение определения многоразового кода требует проверки всех его использований; deprecated code не удаляется, чтобы осталась миграционная история.
 
-**D34 применён к данным:** COL-0013-A07 и COL-0018-A10 → `excluded_semantic_duplicate`; COL-0019-A07 → `historical_unverified`; COL-0003-A09 → `tag:sustainability:packaging_takeback`; COL-0008-A07 → более узкий `resource:private_label_product_catalog`; уточнены права на дизайн COL-0005-A09 и универсальные определения jewellery/soap factory. [Отчёт и QA](../../reports/stage3-semantic-fixes-2026-12-15.md). Не считать производственные ресурсы доступными партнёру, пока `partner_availability=not_confirmed`.
+История исправлений: [отчёт QA](../../reports/stage3-semantic-fixes-2026-12-15.md). Не считать производственные ресурсы доступными партнёру, пока `partner_availability=not_confirmed`.
 
 
 ## D47/D48 — единые сегменты (AGREED)
 Обязательный контракт: `Collaborator/02-research/data/structured-profiles/README-segments.md`. Читать актуальные segments.csv, segment-groups.csv, segment-attribute-links.csv и segment-proposals.csv. Reuse-first; основной по фактической деятельности, дополнительные только подтверждённые; NULL при неопределённости, при отсутствии подходящего кода также предложение. Новый активный сегмент только после утверждения владельцем, в отличие от D33 для атрибутов. Stage 3: отдельная таблица project-segments.csv, одна строка на ID; прежняя схема projects.csv сохраняется.
+
+## Дополнительные правила семантики и аудита
+При входе проверить identity и Research QA; неподтверждённые факты не переносить. Новые коды должны быть повторно используемыми типами, не именами брендов или городов. Проверять прежние proposals и коды текущего запуска; aliases дополнять только безопасными синонимами. Фиксировать reuse/new/needs_review и matched_code. Исправление смысла существующего кода по поручению владельца требует impact analysis всех использований. Оптовый каталог не доказывает выделенный ресурс; услуга не доказывает свободную мощность; приём упаковки — экологическая практика, если нет отдельной услуги; историческое интервью не доказывает текущую команду. Услуга — подтверждённое предложение или работа для внешнего получателя, прайс не обязателен. Перед NULL проверять каталог, сертификаты, B2B, интервью, кейсы, обучение, аренду и индивидуальные заказы; не задваивать услугу по формату и результату. QA проверяет уникальность kind+code в словаре и соответствие evidence, отдельно от приёмки.
