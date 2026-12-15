@@ -37,3 +37,7 @@ description: Stage 3 Collaborator — подбор и запись атрибу�
 ## D34 — исторические/дублирующие факты
 
 При обнаружении смыслового дубля resource и service, недоказанной независимой ресурсной доступности или исторического состава команды **не удалять** `attribute_id/evidence_id`: сохранять факт с `classification_status=excluded_semantic_duplicate` или `historical_unverified` и объяснением в `constraints`. Эти записи **запрещено включать в сводный активный projects.csv**, даже если там `kind=resource`. Перед повторным добавлением провести целевой Research и semantic QA. `taxonomy.csv` коды, заменённые на более точные, помечать `pilot_deprecated_*` вместо физического удаления. Если resource отражает только предложение услуги/товарный канал — не записывать его как отдельный актив без самостоятельного доказательства.
+
+
+## D47/D48 — единые сегменты (AGREED)
+Обязательный контракт: `Collaborator/02-research/data/structured-profiles/README-segments.md`. Читать актуальные segments.csv, segment-groups.csv, segment-attribute-links.csv и segment-proposals.csv. Reuse-first; основной по фактической деятельности, дополнительные только подтверждённые; NULL при неопределённости, при отсутствии подходящего кода также предложение. Новый активный сегмент только после утверждения владельцем, в отличие от D33 для атрибутов. Stage 3: записывать назначения в project-segments.csv после допуска; не изменять owner-поля.
