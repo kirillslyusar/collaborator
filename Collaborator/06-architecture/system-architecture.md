@@ -18,3 +18,5 @@ flowchart TD
  S --> P[PostHog]
 ```
 Физическое развёртывание, очереди, нагрузка, SLA и провайдеры OPEN.
+
+Текущий Sprint 1 не требует развёртывания этой архитектуры. JSON-контракты и offline baseline предшествуют выбору production стека; автономный исследовательский runtime #6 отложен. [Development Plan](../08-delivery/development-plan.md).
