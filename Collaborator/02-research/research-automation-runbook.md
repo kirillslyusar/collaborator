@@ -46,3 +46,6 @@ Classification → Gap Analysis пяти kind и города → целевой
 ## D33 — общий словарь кодов перед записью Stage 3
 
 Новый Classification Agent **сначала сравнивает каждый факт с полным `taxonomy.csv` и aliases, а также с бывшими proposals и кодами текущего запуска**, выбирает семантически равный code и переиспользует его. Только при отсутствии эквивалента создаёт новый пилотный code с definition и статусом `pilot_agent_created` для любого из пяти kind; после Classification QA. Сводные поля пересобираются из `attributes.csv`. `OTHER` — исключительный случай неоднозначности, не ожидание согласования нового code. Production Matching и owner-review отдельно.
+
+## D36–D40 — Network Intelligence
+[Методология](network-intelligence.md) обязательна: перед Stage 1 читать Discovery Brief; ICP Fit — допуск, Network Contribution — приоритет, Research Readiness — трудозатраты. После Stage 3 QA/readback обновлять Dashboard, History и Discovery Brief до Gate 3. Команда «Collaborator: Выполни аудит сети». Не изменять owner fields, не создавать пары. MVP Google Sheets пока не создан; автономного runner нет.
