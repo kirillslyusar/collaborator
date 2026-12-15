@@ -26,3 +26,7 @@
 **Human Gate 2:** владелец сам ставит **U=«Проверено»**; только такие ID потом передаются в [Stage 3](structured-project-registry-stage3.md). Отдельного фонового триггера пока нет.
 
 [Workflow](research-workflow-human-gates.md) · [Decision Log](../09-decisions/decision-log.md).
+
+
+## D47/D48 — единые сегменты (AGREED)
+Обязательный контракт: `Collaborator/02-research/data/structured-profiles/README-segments.md`. Читать актуальные segments.csv, segment-groups.csv, segment-attribute-links.csv и segment-proposals.csv. Reuse-first; основной по фактической деятельности, дополнительные только подтверждённые; NULL при неопределённости, при отсутствии подходящего кода также предложение. Новый активный сегмент только после утверждения владельцем, в отличие от D33 для атрибутов. Stage 2: уточнять сегмент по источникам и передавать основания в отчёте Research без расширения Google Sheet.
