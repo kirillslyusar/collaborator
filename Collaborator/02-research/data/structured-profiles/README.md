@@ -87,3 +87,7 @@
 Для `taxonomy.csv`: `pilot_deprecated_*` — исторический/не назначаемый новым фактам код; `pilot_requires_current_evidence` — допустимый тип, но устаревшие подтверждения не делают ресурс текущим. Изменение определения многоразового кода требует проверки всех его использований; deprecated code не удаляется, чтобы осталась миграционная история.
 
 **D34 применён к данным:** COL-0013-A07 и COL-0018-A10 → `excluded_semantic_duplicate`; COL-0019-A07 → `historical_unverified`; COL-0003-A09 → `tag:sustainability:packaging_takeback`; COL-0008-A07 → более узкий `resource:private_label_product_catalog`; уточнены права на дизайн COL-0005-A09 и универсальные определения jewellery/soap factory. [Отчёт и QA](../../reports/stage3-semantic-fixes-2026-12-15.md). Не считать производственные ресурсы доступными партнёру, пока `partner_availability=not_confirmed`.
+
+
+## D47/D48 — единые сегменты (AGREED)
+Обязательный контракт: `Collaborator/02-research/data/structured-profiles/README-segments.md`. Читать актуальные segments.csv, segment-groups.csv, segment-attribute-links.csv и segment-proposals.csv. Reuse-first; основной по фактической деятельности, дополнительные только подтверждённые; NULL при неопределённости, при отсутствии подходящего кода также предложение. Новый активный сегмент только после утверждения владельцем, в отличие от D33 для атрибутов. Stage 3: отдельная таблица project-segments.csv, одна строка на ID; прежняя схема projects.csv сохраняется.
