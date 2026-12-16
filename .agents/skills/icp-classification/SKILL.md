@@ -43,3 +43,5 @@ description: Классификация проектов для Collaborator п�
 
 ## Общие правила
 Прочитать `Collaborator/AGENTS.md`, `Collaborator/PROJECT-CONTEXT.md`, Decision Log и Open Questions; изменения подтверждать текущими источниками. Эта инструкция исследовательская и не задаёт production Matching. Ссылки/дата/неизвестное обязательны. Не отправлять приглашения/мэтчи.
+
+**D51 (AGREED):** [AI Evaluation Framework](../../../Collaborator/04-ai/ai-evaluation.md). Рабочее применение ICP и его контроль не заменяют независимую оценку точности screening/классификации; пороги ICP и eval benchmark не смешивать. Без расширения спринта, новых выборок или инфраструктуры в текущих операционных задачах.

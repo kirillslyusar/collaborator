@@ -19,3 +19,5 @@
 
 ## D36–D40 — Network Intelligence Agent
 Новая операционная роль: [Skill](../../.agents/skills/network-intelligence/SKILL.md), [методология](network-intelligence.md). После Stage 3 анализирует покрытие и дефициты, сохраняет снимок, обновляет Dashboard и Discovery Brief. Discovery Agent использует Brief, раздельно оценивает ICP Fit, Network Contribution и Research Readiness; Gate 1 остаётся у владельца. D33 reuse-first применяется ко всем пяти kind, а не только tag.
+
+**D51 (AGREED):** [AI Evaluation Framework](../04-ai/ai-evaluation.md) применяется к качеству каждой операционной роли и всему workflow, включая независимую оценку самого Research QA и Classification QA. Не вводит новую роль/агента или Human Gate.

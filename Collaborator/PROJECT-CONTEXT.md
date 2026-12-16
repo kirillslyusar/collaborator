@@ -1,6 +1,6 @@
 # Collaborator — контекст проекта
 
-Актуализация: 15.12.2026. Статусы решений определяются [Decision Log](09-decisions/decision-log.md).
+Актуализация: 16.12.2026. Статусы решений определяются [Decision Log](09-decisions/decision-log.md).
 
 ## Продукт
 Collaborator помогает независимым брендам, студиям и креативным проектам находить партнёров, придумывать взаимовыгодные коллаборации и реализовывать их. Первый целевой интерфейс — Telegram Mini App.
@@ -26,12 +26,15 @@ Dashboard и текущие 19 профилей приняты владельц�
 ## Будущие направления (D41–D45, вне расширения Sprint 1)
 Разделять объективный профиль, намерения, предпочтения/интересы и фактическое поведение. До рынка подготовить отдельные Hybrid/Synthetic Dataset и оценку AI; способ обучения и модель определяются экспериментами, не обязательно fine-tuning. Онбординг — отдельное исследование целей, интересов, форматов, ограничений и желаемых партнёров. Синтетические данные не являются реальными фактами или outcome.
 
+## AI Evaluation Framework (D51, AGREED)
+Общая методология Evals для исследовательских и продуктовых AI-компонентов, алгоритмов, интеграций и сквозных сценариев: спецификация поведения, заранее согласованный benchmark и критические ошибки, smoke/dev/holdout, версионирование и независимая оценка. Операционный QA и реальный продуктовый эффект оцениваются отдельно. [Единый контракт](04-ai/ai-evaluation.md). D51 — стратегическое требование, не расширение Sprint 1: AI-05 остаётся в текущем scope, инфраструктура и дополнительные выборки не запускаются.
+
 ## Навигация
 - [Правила работы](AGENTS.md) · [Решения](09-decisions/decision-log.md) · [Открытые вопросы](09-decisions/open-questions.md) · [Дорожная карта](08-delivery/development-plan.md)
 - [GitHub Issues](https://github.com/kirillslyusar/collaborator/issues) · [GitHub Project](https://github.com/users/kirillslyusar/projects/1)
 - [Research Runbook](02-research/research-automation-runbook.md) · [Discovery CSV](02-research/data/creative_projects_working_registry_v01.csv) · [Research Sheet](https://docs.google.com/spreadsheets/d/1rW7egy4PH_GIvn83mwTzINbxNhWJTHVaMah3Y_CpP9M/edit)
 - [Stage 3 контракт](02-research/data/structured-profiles/README.md) · [Сегменты](02-research/data/structured-profiles/README-segments.md) · [Network Intelligence](02-research/network-intelligence.md) · [Dashboard](https://docs.google.com/spreadsheets/d/1IAhlhVowGg1qhp7z1xZYgZN3Tt7PY5SCiwvGQ3-qa4c/edit)
 - [Продукт](01-product/product-vision.md) · [БТ](01-product/business-requirements.md) · [MVP](01-product/mvp-scope.md) · [UC](03-ux/use-cases.md) · [CJM](03-ux/customer-journey.md) · [Статусы](03-ux/collaboration-lifecycle.md)
-- [AI Strategy](04-ai/ai-strategy.md) · [Роли AI](04-ai/agent-registry.md) · [Оркестрация](04-ai/agent-orchestration.md) · [Метрики](05-analytics/metrics-framework.md) · [Скоринг](05-analytics/scoring-models.md) · [Архитектура](06-architecture/system-architecture.md) · [Админка](07-admin/admin-requirements.md) · [Эксперимент](08-delivery/experiment-plan.md)
+- [AI Strategy](04-ai/ai-strategy.md) · [AI Evaluation Framework](04-ai/ai-evaluation.md) · [Роли AI](04-ai/agent-registry.md) · [Оркестрация](04-ai/agent-orchestration.md) · [Метрики](05-analytics/metrics-framework.md) · [Скоринг](05-analytics/scoring-models.md) · [Архитектура](06-architecture/system-architecture.md) · [Админка](07-admin/admin-requirements.md) · [Эксперимент](08-delivery/experiment-plan.md)
 
 Прототипы и исторические CSV — материалы исследования, не утверждённые требования.

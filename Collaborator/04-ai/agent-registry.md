@@ -13,3 +13,5 @@ PROPOSED. Роли не обязательно отдельные процесс
 | A-07 | [Personal Collaboration Assistant](agents/assistant-agent.md) | P1 базовый MVP |
 | A-08 | [Collaboration Execution](agents/execution-agent.md) | P2 |
 | A-09 | [Product Intelligence](agents/product-intelligence-agent.md) | P1 |
+
+**D51 (AGREED):** на каждую роль при её проектировании распространяется [AI Evaluation Framework](ai-evaluation.md); профильная спецификация оценки определяет метрики, benchmark и критические ошибки. Статусы ролей остаются PROPOSED; рабочие Research/Classification/QA/Network Intelligence Skills не становятся runtime-ролями из-за Evals. Объём Sprint 1 не меняется.

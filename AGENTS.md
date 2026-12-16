@@ -8,6 +8,7 @@ Before working on any Collaborator task, read:
 3. [Collaborator/09-decisions/open-questions.md](Collaborator/09-decisions/open-questions.md)
 4. **[Collaborator/AGENTS.md](Collaborator/AGENTS.md)** — mandatory full workflow, safety and Definition of Done rules.
 5. The relevant task's documentation and any installed skills.
+6. For AI component work, [AI Evaluation Framework](Collaborator/04-ai/ai-evaluation.md) (D51); follow its scope limits and the existing Issue.
 
 Do not treat PROPOSED, HYPOTHESIS, OPEN or DEFERRED as approved scope. Do not change product strategy, create a match, publish collaboration offers, message real users or change agreements without the required human decision. Never commit secrets.
 

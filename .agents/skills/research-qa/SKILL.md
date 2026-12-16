@@ -30,3 +30,5 @@ description: Проверка Research Registry Collaborator (25 колонок 
 
 ## D47/D48 — единые сегменты (AGREED)
 Обязательный контракт: `Collaborator/02-research/data/structured-profiles/README-segments.md`. Читать актуальные segments.csv, segment-groups.csv, segment-attribute-links.csv и segment-proposals.csv. Reuse-first; основной по фактической деятельности, дополнительные только подтверждённые; NULL при неопределённости, при отсутствии подходящего кода также предложение. Новый активный сегмент только после утверждения владельцем, в отличие от D33 для атрибутов. Stage 2 QA: проверять основания сегмента в отчёте Research, не считать отсутствие данных подтверждённым сегментом.
+
+**D51 (AGREED):** [AI Evaluation Framework](../../../Collaborator/04-ai/ai-evaluation.md). Сам QA оценивается на независимо размеченных корректных и неверных выходах (источники, ICP, schema, пропуски/ложные замечания). Рабочий PASS не равен benchmark. Без расширения спринта, новых выборок или инфраструктуры в текущих операционных задачах.

@@ -24,3 +24,5 @@ description: QA типизированных атрибутов Collaborator Sta
 
 ## Выход
 Отдельно structural и semantic результаты. PASS только при достаточной доказательности и целостности; NEEDS_REVIEW при смысловых/источниковых пробелах; BLOCKED при отсутствии gate/Research/доступа. Формат замечания: project_id, table, row_key, field, severity, observed, required_fix. В том же AI-контексте — self_check. PASS не равен owner acceptance. Указать реально выполненные и невыполненные тесты.
+
+**D51 (AGREED):** [AI Evaluation Framework](../../../Collaborator/04-ai/ai-evaluation.md). Сам QA оценивается на независимо размеченных корректных и неверных выходах (структурные/семантические нарушения, пропуски и ложные замечания). Рабочий PASS не равен benchmark. Без расширения спринта, новых выборок или инфраструктуры в текущих операционных задачах.

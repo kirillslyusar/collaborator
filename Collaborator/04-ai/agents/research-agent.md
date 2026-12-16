@@ -41,3 +41,6 @@
 
 
 **Актуальность D29–D34:** прежние предложения о финансовом масштабе не являются требованиями текущего цикла. Пять kind, evidence, NULL/OTHER, reuse-first, география и сегменты определены [контрактом Stage 3](../../02-research/data/structured-profiles/README.md) и [сегментацией](../../02-research/data/structured-profiles/README-segments.md). Операционный workflow — [Runbook](../../02-research/research-automation-runbook.md), не спецификация production A-01. Контракт AI-02 остаётся PROPOSED.
+
+## Evaluation — D51
+[AI Evaluation Framework](../ai-evaluation.md) обязателен при проектировании/оценке роли. Предлагаемые направления: Достоверность утверждений и источников (identity, locator, дата), полнота полей с доказательствами, unknown/conflict, схема и отсутствие неразрешённых действий. Не считать неподтверждённый ресурс доступным. Конкретные метрики, размеры выборок, benchmark и критические ошибки согласовать в Evaluation Specification. Операционная проверка выхода не заменяет Evals; статус роли и scope Sprint 1 неизменны.
