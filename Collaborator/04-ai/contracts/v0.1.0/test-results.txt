@@ -46,8 +46,12 @@ test_45_availability_separate_claim (__main__.ContractTests.test_45_availability
 test_46_readiness_requires_source (__main__.ContractTests.test_46_readiness_requires_source) ... ok
 test_47_needs_input_reason (__main__.ContractTests.test_47_needs_input_reason) ... ok
 test_48_declaration_not_fact (__main__.ContractTests.test_48_declaration_not_fact) ... ok
+test_49_unchecked_output_support (__main__.ContractTests.test_49_unchecked_output_support) ... ok
+test_50_declaration_only_output_support (__main__.ContractTests.test_50_declaration_only_output_support) ... ok
+test_51_checked_output_support (__main__.ContractTests.test_51_checked_output_support) ... ok
+test_52_real_checked_output_support_also_cited (__main__.ContractTests.test_52_real_checked_output_support_also_cited) ... ok
 
 ----------------------------------------------------------------------
-Ran 48 tests in 0.367s
+Ran 52 tests in 0.375s
 
 OK
