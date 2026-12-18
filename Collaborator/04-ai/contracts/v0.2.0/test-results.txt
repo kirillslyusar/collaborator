@@ -70,8 +70,13 @@ test_69_missing_recommendation_field (__main__.ContractTests.test_69_missing_rec
 test_70_nullable_recommendation (__main__.ContractTests.test_70_nullable_recommendation) ... ok
 test_71_incompatible_mode (__main__.ContractTests.test_71_incompatible_mode) ... ok
 test_72_missing_risks (__main__.ContractTests.test_72_missing_risks) ... ok
+test_73_unlinked_refutation (__main__.ContractTests.test_73_unlinked_refutation) ... ok
+test_74_linked_refutation (__main__.ContractTests.test_74_linked_refutation) ... ok
+test_75_non_ok_unknown_evidence (__main__.ContractTests.test_75_non_ok_unknown_evidence) ... ok
+test_76_research_pending_gate_wrong_version (__main__.ContractTests.test_76_research_pending_gate_wrong_version) ... ok
+test_77_research_qa_conflict_same_status (__main__.ContractTests.test_77_research_qa_conflict_same_status) ... ok
 
 ----------------------------------------------------------------------
-Ran 72 tests in 0.503s
+Ran 77 tests in 0.643s
 
 OK
