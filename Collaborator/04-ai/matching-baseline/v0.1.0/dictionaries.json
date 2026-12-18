@@ -1,0 +1,387 @@
+{
+  "version": "0.1.0",
+  "decision": "D66",
+  "issue": 3,
+  "status": "REVIEW",
+  "taxonomy": {
+    "path": "Collaborator/02-research/data/structured-profiles/taxonomy.csv",
+    "version": "v0.2-pilot",
+    "blob_sha": "bf74eae4fc63a6679331dc6d14d16b3404b4c076"
+  },
+  "contract_version": "0.2.0",
+  "goals": [
+    {
+      "id": "marketing",
+      "label": "Маркетинг",
+      "items": [
+        {
+          "id": "new_audience",
+          "label": "Привлечение новой аудитории"
+        },
+        {
+          "id": "awareness",
+          "label": "Узнаваемость"
+        },
+        {
+          "id": "positioning",
+          "label": "Усиление позиционирования"
+        },
+        {
+          "id": "community",
+          "label": "Развитие сообщества"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "Коммерция",
+      "items": [
+        {
+          "id": "sales",
+          "label": "Рост продаж"
+        },
+        {
+          "id": "new_markets",
+          "label": "Выход на новые рынки"
+        },
+        {
+          "id": "distribution_channels",
+          "label": "Новые каналы сбыта"
+        }
+      ]
+    },
+    {
+      "id": "product_development",
+      "label": "Развитие продукта",
+      "items": [
+        {
+          "id": "new_product_service",
+          "label": "Новый продукт или услуга"
+        },
+        {
+          "id": "test_hypotheses",
+          "label": "Проверка гипотез"
+        },
+        {
+          "id": "creative_development",
+          "label": "Творческое развитие"
+        }
+      ]
+    },
+    {
+      "id": "opportunities",
+      "label": "Возможности",
+      "items": [
+        {
+          "id": "competencies",
+          "label": "Доступ к компетенциям"
+        },
+        {
+          "id": "resources",
+          "label": "Доступ к ресурсам"
+        },
+        {
+          "id": "lower_costs",
+          "label": "Снижение затрат"
+        },
+        {
+          "id": "professional_connections",
+          "label": "Профессиональные связи"
+        }
+      ]
+    },
+    {
+      "id": "social_impact",
+      "label": "Социальное влияние",
+      "items": [
+        {
+          "id": "cultural_education",
+          "label": "Культурное и образовательное развитие"
+        },
+        {
+          "id": "social_charity",
+          "label": "Социальные и благотворительные инициативы"
+        }
+      ]
+    }
+  ],
+  "formats": [
+    {
+      "id": "product",
+      "label": "Продуктовые",
+      "items": [
+        {
+          "id": "joint_product",
+          "label": "Совместный продукт"
+        },
+        {
+          "id": "limited_collection",
+          "label": "Лимитированная коллекция"
+        },
+        {
+          "id": "gift_set",
+          "label": "Подарочный набор"
+        },
+        {
+          "id": "customization",
+          "label": "Кастомизация"
+        }
+      ]
+    },
+    {
+      "id": "media_marketing",
+      "label": "Медиа и маркетинг",
+      "items": [
+        {
+          "id": "cross_promotion",
+          "label": "Кросс-промо"
+        },
+        {
+          "id": "joint_campaign",
+          "label": "Совместная кампания"
+        },
+        {
+          "id": "photo_video",
+          "label": "Фото- и видеоконтент"
+        },
+        {
+          "id": "publication",
+          "label": "Публикация, интервью или подкаст"
+        },
+        {
+          "id": "giveaway",
+          "label": "Розыгрыш"
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "label": "Мероприятия",
+      "items": [
+        {
+          "id": "joint_event",
+          "label": "Совместное мероприятие"
+        },
+        {
+          "id": "exhibition",
+          "label": "Выставка"
+        },
+        {
+          "id": "pop_up",
+          "label": "Поп-ап"
+        },
+        {
+          "id": "festival_market",
+          "label": "Фестиваль или маркет"
+        },
+        {
+          "id": "presentation",
+          "label": "Презентация"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "label": "Коммерческие",
+      "items": [
+        {
+          "id": "joint_distribution",
+          "label": "Совместная дистрибуция"
+        },
+        {
+          "id": "cross_selling",
+          "label": "Кросс-продажи"
+        },
+        {
+          "id": "shared_retail",
+          "label": "Совместная торговая площадка"
+        },
+        {
+          "id": "partner_program",
+          "label": "Партнёрская программа"
+        }
+      ]
+    },
+    {
+      "id": "creative",
+      "label": "Творческие",
+      "items": [
+        {
+          "id": "art_project",
+          "label": "Арт-проект"
+        },
+        {
+          "id": "design_project",
+          "label": "Дизайн-проект"
+        },
+        {
+          "id": "installation",
+          "label": "Инсталляция"
+        },
+        {
+          "id": "creative_residency",
+          "label": "Творческая резиденция"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "label": "Образовательные",
+      "items": [
+        {
+          "id": "workshop",
+          "label": "Мастер-класс"
+        },
+        {
+          "id": "education_program",
+          "label": "Образовательная программа"
+        },
+        {
+          "id": "lecture",
+          "label": "Лекция"
+        },
+        {
+          "id": "knowledge_exchange",
+          "label": "Обмен знаниями"
+        }
+      ]
+    },
+    {
+      "id": "operational",
+      "label": "Операционные",
+      "items": [
+        {
+          "id": "joint_service",
+          "label": "Совместная услуга"
+        },
+        {
+          "id": "competency_exchange",
+          "label": "Обмен компетенциями"
+        },
+        {
+          "id": "co_production",
+          "label": "Совместное производство"
+        },
+        {
+          "id": "resource_sharing",
+          "label": "Совместное использование ресурсов"
+        }
+      ]
+    }
+  ],
+  "preferences": {
+    "priority": [
+      "format",
+      "geography"
+    ],
+    "optional": [
+      "audience"
+    ],
+    "format": {
+      "choice": "category_or_leaf",
+      "exclusive_only_if_explicit": true
+    },
+    "geography": {
+      "options": [
+        {
+          "id": "city",
+          "label": "В своём городе"
+        },
+        {
+          "id": "selected_locations",
+          "label": "Выбранные города или регионы"
+        },
+        {
+          "id": "domestic",
+          "label": "Внутри страны"
+        },
+        {
+          "id": "international",
+          "label": "Международные"
+        },
+        {
+          "id": "no_preference",
+          "label": "Без географических предпочтений"
+        }
+      ],
+      "location_payload_for": [
+        "city",
+        "selected_locations",
+        "domestic"
+      ],
+      "context_note": "Сопоставлять конкретную роль места (база, производство, продажи, место события); исторический город не текущая база."
+    },
+    "audience": {
+      "options": [
+        {
+          "id": "similar",
+          "label": "Похожая аудитория"
+        },
+        {
+          "id": "new_adjacent",
+          "label": "Новая смежная аудитория"
+        },
+        {
+          "id": "professional",
+          "label": "Профессиональная аудитория"
+        },
+        {
+          "id": "local",
+          "label": "Локальная аудитория"
+        },
+        {
+          "id": "no_preference",
+          "label": "Без предпочтений"
+        }
+      ],
+      "note": "Не выводить демографию или охват из отрасли; при отсутствии evidence неизвестно."
+    },
+    "unknown": "Отсутствие декларации не равно no_preference, отказу или нулю."
+  },
+  "constraints": [
+    {
+      "id": "direct_competitors",
+      "label": "Прямые конкуренты"
+    },
+    {
+      "id": "excluded_sectors",
+      "label": "Исключённые отрасли"
+    },
+    {
+      "id": "geography",
+      "label": "География"
+    },
+    {
+      "id": "forbidden_formats",
+      "label": "Запрещённые форматы"
+    },
+    {
+      "id": "resource_unavailable",
+      "label": "Недоступность ресурса"
+    },
+    {
+      "id": "timelines",
+      "label": "Сроки"
+    },
+    {
+      "id": "production",
+      "label": "Производственные ограничения"
+    },
+    {
+      "id": "legal_contractual",
+      "label": "Правовые или договорные ограничения"
+    }
+  ],
+  "constraint_policy": {
+    "severity": "hard только явно установленное и применимое ограничение; soft влияет на порядок; неизвестное отдельно",
+    "competition": "SUBSTITUTES — только сигнал риска; совпадение отрасли не доказательство прямой конкуренции.",
+    "unknown": "Отсутствие ограничения не подтверждает его отсутствие."
+  },
+  "contract_mapping": {
+    "intent": "goal: точный ID цели; state=declared только при декларации, unknown с null",
+    "interest": "description: точный выбранный tag code либо interest_category:<category_id> при явном выборе категории; не превращать категорию в набор отдельных деклараций.",
+    "preference": "description: каноническая строка format:<category_or_leaf_id> / geography:<option_id> / audience:<option_id>; при географии с параметром сохранять явный параметр в строке",
+    "constraint": "description: точный ID типа + явно установленные параметры; hard: явная применимая жёсткость",
+    "note": "Предложенная локальная сериализация для MB-04/05, не изменение схемы; произвольный или неразрешённый текст не угадывать. source_ref, origin и ID сохраняются по v0.2.0."
+  }
+}

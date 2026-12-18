@@ -1,0 +1,141 @@
+{
+  "version": "0.1.0",
+  "decision": "D66",
+  "issue": 3,
+  "status": "REVIEW",
+  "taxonomy": {
+    "path": "Collaborator/02-research/data/structured-profiles/taxonomy.csv",
+    "version": "v0.2-pilot",
+    "blob_sha": "bf74eae4fc63a6679331dc6d14d16b3404b4c076"
+  },
+  "contract_version": "0.2.0",
+  "categories": [
+    {
+      "id": "beauty_lifestyle",
+      "label": "Красота и lifestyle"
+    },
+    {
+      "id": "design_craft",
+      "label": "Дизайн и ремесло"
+    },
+    {
+      "id": "art_culture",
+      "label": "Искусство и культура"
+    },
+    {
+      "id": "style_positioning",
+      "label": "Стиль и позиционирование"
+    }
+  ],
+  "tags": [
+    {
+      "code": "sector:beauty",
+      "selectable_as_interest": true,
+      "category_id": "beauty_lifestyle",
+      "reason": "Тематика косметики"
+    },
+    {
+      "code": "format:brand",
+      "selectable_as_interest": false,
+      "category_id": null,
+      "reason": "Общий организационный формат, не тематический интерес"
+    },
+    {
+      "code": "production:in_house",
+      "selectable_as_interest": false,
+      "category_id": null,
+      "reason": "Производственный факт"
+    },
+    {
+      "code": "geography:ru-spb",
+      "selectable_as_interest": false,
+      "category_id": null,
+      "reason": "Географический факт; предпочтения отдельны"
+    },
+    {
+      "code": "sales_channel:own_online_store",
+      "selectable_as_interest": false,
+      "category_id": null,
+      "reason": "Канал продаж, не тематический интерес"
+    },
+    {
+      "code": "production:custom_order",
+      "selectable_as_interest": false,
+      "category_id": null,
+      "reason": "Производственный факт"
+    },
+    {
+      "code": "sales_model:mixed",
+      "selectable_as_interest": false,
+      "category_id": null,
+      "reason": "Модель продаж"
+    },
+    {
+      "code": "production:outsourced",
+      "selectable_as_interest": false,
+      "category_id": null,
+      "reason": "Производственный факт"
+    },
+    {
+      "code": "operation:made_to_order",
+      "selectable_as_interest": false,
+      "category_id": null,
+      "reason": "Операционная характеристика"
+    },
+    {
+      "code": "sales_channel:wholesale",
+      "selectable_as_interest": false,
+      "category_id": null,
+      "reason": "Канал продаж, не тематический интерес"
+    },
+    {
+      "code": "geography:fr-marseille",
+      "selectable_as_interest": false,
+      "category_id": null,
+      "reason": "Географический факт; предпочтения отдельны"
+    },
+    {
+      "code": "positioning:gender_neutral",
+      "selectable_as_interest": true,
+      "category_id": "style_positioning",
+      "reason": "Гендерно-нейтральная тематика"
+    },
+    {
+      "code": "positioning:minimalist",
+      "selectable_as_interest": true,
+      "category_id": "style_positioning",
+      "reason": "Минималистичный подход (не общий эстетический факт)"
+    },
+    {
+      "code": "sector:jewelry",
+      "selectable_as_interest": true,
+      "category_id": "design_craft",
+      "reason": "Тематика украшений"
+    },
+    {
+      "code": "positioning:handmade",
+      "selectable_as_interest": true,
+      "category_id": "design_craft",
+      "reason": "Ручная работа как явно выбранный интерес"
+    },
+    {
+      "code": "sustainability:packaging_takeback",
+      "selectable_as_interest": false,
+      "category_id": null,
+      "reason": "Конкретная практика возврата упаковки, не общий интерес к устойчивому развитию"
+    },
+    {
+      "code": "format:art_gallery",
+      "selectable_as_interest": true,
+      "category_id": "art_culture",
+      "reason": "Галерейная тематика"
+    },
+    {
+      "code": "format:cultural_center",
+      "selectable_as_interest": true,
+      "category_id": "art_culture",
+      "reason": "Культурные площадки"
+    }
+  ],
+  "policy": "Категория — группировка интерфейса, не новый Tag. Явный выбор категории позволяет сравнивать её selectable коды как один интерес; не создавать отдельные декларации или профильный факт. Новые коды не добавлять; категории с нулём кодов не показывать."
+}

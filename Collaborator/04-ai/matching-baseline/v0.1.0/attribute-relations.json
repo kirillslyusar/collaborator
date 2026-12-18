@@ -1,0 +1,1014 @@
+{
+  "version": "0.1.0",
+  "decision": "D66",
+  "issue": 3,
+  "status": "REVIEW",
+  "taxonomy": {
+    "path": "Collaborator/02-research/data/structured-profiles/taxonomy.csv",
+    "version": "v0.2-pilot",
+    "blob_sha": "bf74eae4fc63a6679331dc6d14d16b3404b4c076"
+  },
+  "contract_version": "0.2.0",
+  "types": {
+    "EQUIVALENT": {
+      "direction": "symmetric",
+      "effect": "canonicalize_only"
+    },
+    "COMPLEMENTS": {
+      "direction": "symmetric",
+      "effect": "functional_hypothesis"
+    },
+    "ENABLES": {
+      "direction": "source_to_target",
+      "effect": "functional_hypothesis"
+    },
+    "SEMANTIC_RELATED": {
+      "direction": "symmetric",
+      "effect": "semantic_signal_only"
+    },
+    "SUBSTITUTES": {
+      "direction": "symmetric",
+      "effect": "competition_risk_only"
+    }
+  },
+  "policy": {
+    "taxonomy_matching": "Точное совпадение kind+code либо нормализованный однозначный alias исходной таксономии; неоднозначный alias неизвестен.",
+    "equivalent": "Нет подтверждённых разных эквивалентных активных кодов: ноль явных EQUIVALENT правил, равенство кода/alias не отдельный положительный балл.",
+    "conditions": "Оба endpoint требуют допустимого основания в профилях разных проектов; проверить актуальность, ограничения и отдельно партнёрскую доступность ресурса. Неизвестное условие — только условная гипотеза с unknowns; подтверждённый жёсткий запрет исключает сценарий. Условия текстовые для ревью; автоматизированное вычисление OPEN MB-03/05.",
+    "deduplication": "Одно правило на неупорядоченную пару кодов; не суммировать проявления одного основания или функциональный и семантический сигнал за один сценарий. ENABLES направление не обращать автоматически. Нет транзитивного вывода.",
+    "risk": "SUBSTITUTES только риск, не доказательство прямого конкурента и не автоматический запрет.",
+    "scoring": "No weights; MB-03 OPEN. HYPOTHESIS не fact_ref и не намерение/согласие."
+  },
+  "relations": [
+    {
+      "id": "REL-001",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:cosmetics"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:designer_jewelry"
+      },
+      "direction": "symmetric",
+      "format_ids": [
+        "gift_set"
+      ],
+      "potential_benefit": {
+        "source": "Новая ценность набора",
+        "target": "Представление украшений покупателям набора"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Согласовать состав, ценовой диапазон, упаковку и поставки"
+        }
+      ],
+      "rationale": "Дополнение косметического набора украшением",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-002",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:art_print_edition"
+      },
+      "direction": "symmetric",
+      "format_ids": [
+        "limited_collection"
+      ],
+      "potential_benefit": {
+        "source": "Визуальная концепция аромата",
+        "target": "Новый носитель художественного проекта"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Согласовать кураторскую идею, тираж и права"
+        }
+      ],
+      "rationale": "Аромат и художественный тираж как серия",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-003",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:cosmetics"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:scented_candle"
+      },
+      "direction": "symmetric",
+      "format_ids": [
+        "gift_set"
+      ],
+      "potential_benefit": {
+        "source": "Расширение сценария использования",
+        "target": "Новый канал знакомства с продукцией"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Подтвердить безопасность, упаковку и экономику набора"
+        }
+      ],
+      "rationale": "Уход и аромат для дома в общем наборе",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-004",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:temporary_tattoo"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:designer_jewelry"
+      },
+      "direction": "symmetric",
+      "format_ids": [
+        "joint_product"
+      ],
+      "potential_benefit": {
+        "source": "Новый дизайнерский контекст",
+        "target": "Дополнительный визуальный аксессуар"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Согласовать дизайн, материалы, права и кожу как область применения"
+        }
+      ],
+      "rationale": "Совместная серия телесных аксессуаров",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-005",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:books"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:art_print_edition"
+      },
+      "direction": "symmetric",
+      "format_ids": [
+        "limited_collection"
+      ],
+      "potential_benefit": {
+        "source": "Коллекционная ценность издания",
+        "target": "Контекст и распространение тиража"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Лицензии, издание, вложение и тираж согласованы"
+        }
+      ],
+      "rationale": "Книга с отдельным авторским принтом",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-006",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:designer_jewelry"
+      },
+      "direction": "symmetric",
+      "format_ids": [
+        "gift_set"
+      ],
+      "potential_benefit": {
+        "source": "Новый подарочный сценарий",
+        "target": "Дополнительный продукт в наборе"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Согласовать аудиторию, упаковку и коммерческие условия"
+        }
+      ],
+      "rationale": "Аромат и украшение в подарочном наборе",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-007",
+      "type": "ENABLES",
+      "source": {
+        "kind": "competency",
+        "code": "ART_PRINT_EDITION"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:cosmetics"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "limited_collection"
+      ],
+      "potential_benefit": {
+        "source": "Лицензирование художественного мотива",
+        "target": "Авторская визуальная концепция"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Отдельно согласовать права; печать упаковки не подразумевается"
+        }
+      ],
+      "rationale": "Художественное оформление коллекции ухода",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-008",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:custom_temporary_tattoo_printing"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "ART_CURATION"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "exhibition"
+      ],
+      "potential_benefit": {
+        "source": "Заказ на печать",
+        "target": "Интерактивный сувенир выставки"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Макет, права, минимум партии и безопасность согласованы"
+        }
+      ],
+      "rationale": "Временные татуировки как носитель выставочного мотива",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-009",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:business_fragrance_development"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "ART_CURATION"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "installation"
+      ],
+      "potential_benefit": {
+        "source": "Новый творческий бриф",
+        "target": "Дополнительный сенсорный слой выставки"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Допуск площадки, вентиляция, аллергии и художественный замысел согласованы"
+        }
+      ],
+      "rationale": "Разработка аромата в рамках выставочного проекта",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-010",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:exhibition_space"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:perfume_bar"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "joint_event"
+      ],
+      "potential_benefit": {
+        "source": "Дополнительная программа площадки",
+        "target": "Место для интерактивной услуги"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Доступность пространства, разрешение ароматов и проведение подтверждены"
+        }
+      ],
+      "rationale": "Парфюмерный бар на выставочной площадке",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-011",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:exhibition_space"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:designer_jewelry"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "pop_up"
+      ],
+      "potential_benefit": {
+        "source": "Дополнительный выставочный формат",
+        "target": "Пространство для демонстрации"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Доступ, охрана, витрины и коммерческие условия согласованы"
+        }
+      ],
+      "rationale": "Показ дизайнерских украшений на площадке",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-012",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:bookstore_network"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:art_print_edition"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "joint_distribution"
+      ],
+      "potential_benefit": {
+        "source": "Дополнительный ассортимент при согласии",
+        "target": "Потенциальный канал продаж"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Подтвердить готовность продавать сторонний товар, логистику и договор"
+        }
+      ],
+      "rationale": "Художественные тиражи в книжной рознице",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-013",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:bookstore_network"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:creative_workshops"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "workshop"
+      ],
+      "potential_benefit": {
+        "source": "Дополнительная программа магазина",
+        "target": "Площадка и потенциальные участники"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Подтвердить подходящее помещение, вместимость и согласие"
+        }
+      ],
+      "rationale": "Мастер-класс в книжном пространстве",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-014",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:corporate_gifts_turnkey"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:designer_jewelry"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "gift_set"
+      ],
+      "potential_benefit": {
+        "source": "Дополнение предложения подарков",
+        "target": "Потенциальный заказ на изделия"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Согласовать закупку стороннего продукта, тираж и цену"
+        }
+      ],
+      "rationale": "Включение украшений в корпоративный подарок",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-015",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:private_label_cosmetics_launch"
+      },
+      "target": {
+        "kind": "tag",
+        "code": "format:cultural_center"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "joint_product"
+      ],
+      "potential_benefit": {
+        "source": "Бриф на брендированную линейку",
+        "target": "Потенциальный новый вид мерча"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Подтвердить потребность центра, права на бренд и условия производства"
+        }
+      ],
+      "rationale": "Косметический мерч культурного центра",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-016",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:art_print_workshop"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "BOOK_PUBLISHING"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "limited_collection"
+      ],
+      "potential_benefit": {
+        "source": "Заказ на использование мастерской",
+        "target": "Художественное дополнение книги"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Доступ мастерской, техника и допустимый тираж подтверждены"
+        }
+      ],
+      "rationale": "Печатный художественный вкладыш к изданию",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-017",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:art_screen_printing"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:books"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "limited_collection"
+      ],
+      "potential_benefit": {
+        "source": "Заказ на художественную печать",
+        "target": "Специальное оформление издания"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Подтвердить совместимость бумаги, формата и техники печати"
+        }
+      ],
+      "rationale": "Шелкографический элемент специального издания",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-018",
+      "type": "ENABLES",
+      "source": {
+        "kind": "competency",
+        "code": "ART_CURATION"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:art_print_edition"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "exhibition"
+      ],
+      "potential_benefit": {
+        "source": "Экспозиционный материал",
+        "target": "Контекст и представление работ"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Кураторский отбор, права и возможность экспонирования подтверждены"
+        }
+      ],
+      "rationale": "Кураторский отбор художественных тиражей",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-019",
+      "type": "ENABLES",
+      "source": {
+        "kind": "competency",
+        "code": "CULTURAL_EVENTS"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:creative_workshops"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "joint_event"
+      ],
+      "potential_benefit": {
+        "source": "Новый элемент программы",
+        "target": "Площадка для реализации занятия"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Согласовать программу, ведущих, место и время"
+        }
+      ],
+      "rationale": "Мастер-класс как часть культурной программы",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-020",
+      "type": "ENABLES",
+      "source": {
+        "kind": "competency",
+        "code": "CREATIVE_EDUCATION"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:soap_factory_tours_workshops"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "education_program"
+      ],
+      "potential_benefit": {
+        "source": "Практический модуль",
+        "target": "Образовательный контекст экскурсии"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Проверить актуальность услуги, язык, безопасность и географию"
+        }
+      ],
+      "rationale": "Образовательная программа вокруг ремесленной практики мыловарения",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-021",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "service",
+        "code": "service:custom_fragrance_creation"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:custom_jewelry_design"
+      },
+      "direction": "symmetric",
+      "format_ids": [
+        "joint_service"
+      ],
+      "potential_benefit": {
+        "source": "Дополнительная услуга персонализации",
+        "target": "Расширенный индивидуальный сценарий"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Проверить реальную потребность клиентов и координацию заказов"
+        }
+      ],
+      "rationale": "Парфюмерная и ювелирная персонализация",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-022",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:contract_cosmetics_manufacturing"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "ART_CURATION"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "joint_product"
+      ],
+      "potential_benefit": {
+        "source": "Потенциальный производственный заказ",
+        "target": "Новый носитель выставочной идеи"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Согласовать рецептуру, маркировку, объем, бренд и закупку"
+        }
+      ],
+      "rationale": "Производство косметического арт-мерча под выставочный проект",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-023",
+      "type": "ENABLES",
+      "source": {
+        "kind": "competency",
+        "code": "ART_PRINT_EDITION"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:temporary_tattoo"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "limited_collection"
+      ],
+      "potential_benefit": {
+        "source": "Лицензионный носитель авторской работы",
+        "target": "Художественная коллекция татуировок"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Подтвердить права, адаптацию рисунка, технологию и тираж"
+        }
+      ],
+      "rationale": "Авторская графика для серии переводных татуировок",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-024",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:cultural_event_production"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "presentation"
+      ],
+      "potential_benefit": {
+        "source": "Потенциальный заказ на продюсирование",
+        "target": "Событийный формат презентации"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Согласовать бриф, бюджет, площадку и безопасность ароматов"
+        }
+      ],
+      "rationale": "Организация презентации нового аромата",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-025",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:perfume_lab_access"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "ARTIST_PROJECT_SUPPORT"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "art_project"
+      ],
+      "potential_benefit": {
+        "source": "Потенциальный творческий бриф",
+        "target": "Возможность исследовать аромат как материал"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Подтвердить согласие лаборатории, сопровождение специалиста и безопасность"
+        }
+      ],
+      "rationale": "Лабораторный доступ для сенсорного художественного проекта",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-026",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:made_to_measure_jewelry"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "ART_CURATION"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "design_project"
+      ],
+      "potential_benefit": {
+        "source": "Новый дизайн-бриф",
+        "target": "Материальный объект для проекта"
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Согласовать авторство, возможность производства, размеры и бюджет"
+        }
+      ],
+      "rationale": "Индивидуальное украшение по выставочной концепции",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-027",
+      "type": "SEMANTIC_RELATED",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:scented_candle"
+      },
+      "direction": "symmetric",
+      "format_ids": [],
+      "potential_benefit": {
+        "source": null,
+        "target": null
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Только тематический сигнал, не общность потребителей"
+        }
+      ],
+      "rationale": "Общая ароматическая тематика",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-028",
+      "type": "SEMANTIC_RELATED",
+      "source": {
+        "kind": "tag",
+        "code": "format:art_gallery"
+      },
+      "target": {
+        "kind": "tag",
+        "code": "format:cultural_center"
+      },
+      "direction": "symmetric",
+      "format_ids": [],
+      "potential_benefit": {
+        "source": null,
+        "target": null
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Не выводить общность аудитории или доступность площадки"
+        }
+      ],
+      "rationale": "Общая культурная тематика",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-029",
+      "type": "SEMANTIC_RELATED",
+      "source": {
+        "kind": "tag",
+        "code": "sector:jewelry"
+      },
+      "target": {
+        "kind": "tag",
+        "code": "positioning:handmade"
+      },
+      "direction": "symmetric",
+      "format_ids": [],
+      "potential_benefit": {
+        "source": null,
+        "target": null
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Не утверждать, что все украшения ручной работы"
+        }
+      ],
+      "rationale": "Потенциально близкая ремесленная тематика",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-030",
+      "type": "SEMANTIC_RELATED",
+      "source": {
+        "kind": "competency",
+        "code": "ART_PRINT_EDITION"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:books"
+      },
+      "direction": "symmetric",
+      "format_ids": [],
+      "potential_benefit": {
+        "source": null,
+        "target": null
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Не выводить способность издательства выпускать художественные тиражи"
+        }
+      ],
+      "rationale": "Визуальная и издательская культура",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-031",
+      "type": "SEMANTIC_RELATED",
+      "source": {
+        "kind": "product",
+        "code": "product:cosmetics"
+      },
+      "target": {
+        "kind": "tag",
+        "code": "positioning:minimalist"
+      },
+      "direction": "symmetric",
+      "format_ids": [],
+      "potential_benefit": {
+        "source": null,
+        "target": null
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Не утверждать минималистичность любой косметики или эстетическую совместимость"
+        }
+      ],
+      "rationale": "Возможная тема минималистичного ухода",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-032",
+      "type": "SUBSTITUTES",
+      "source": {
+        "kind": "service",
+        "code": "service:custom_jewelry_design"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:made_to_measure_jewelry"
+      },
+      "direction": "symmetric",
+      "format_ids": [],
+      "potential_benefit": {
+        "source": null,
+        "target": null
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Проверить конкретное предложение, аудиторию, рынок и явное ограничение; не считать конкурентами автоматически"
+        }
+      ],
+      "rationale": "Частичное пересечение индивидуального изготовления",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-033",
+      "type": "SUBSTITUTES",
+      "source": {
+        "kind": "service",
+        "code": "service:private_label_cosmetics_launch"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:contract_cosmetics_manufacturing"
+      },
+      "direction": "symmetric",
+      "format_ids": [],
+      "potential_benefit": {
+        "source": null,
+        "target": null
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Проверить состав услуг, рынок и клиентский запрос; не считать конкурентами автоматически"
+        }
+      ],
+      "rationale": "Возможное пересечение B2B предложения",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    },
+    {
+      "id": "REL-034",
+      "type": "SUBSTITUTES",
+      "source": {
+        "kind": "service",
+        "code": "service:creative_workshops"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:art_education_courses"
+      },
+      "direction": "symmetric",
+      "format_ids": [],
+      "potential_benefit": {
+        "source": null,
+        "target": null
+      },
+      "conditions": [
+        {
+          "kind": "scenario_specific",
+          "description": "Проверить содержание, длительность, аудиторию и рынок; не считать конкурентами автоматически"
+        }
+      ],
+      "rationale": "Возможное частичное пересечение обучения",
+      "status": "HYPOTHESIS",
+      "provenance": "expert_hypothesis_from_taxonomy_definitions_and_D66"
+    }
+  ]
+}
