@@ -1,0 +1,73 @@
+{
+  "version": "0.1.0",
+  "decision": "D67-D69",
+  "contract_version": "0.2.0",
+  "status": "REVIEW",
+  "weights": {
+    "exploration": {
+      "functional": 60,
+      "semantic": 25,
+      "context": 15
+    },
+    "intent_based": {
+      "functional": 40,
+      "intent": 40,
+      "semantic": 10,
+      "context": 10
+    }
+  },
+  "functional": {
+    "relation_scores": {
+      "ENABLES": 100,
+      "COMPLEMENTS": 80
+    },
+    "extra_factor": 0.2,
+    "extra_cap": 3
+  },
+  "intent": {
+    "format": 40,
+    "goals": 30,
+    "interests": 15,
+    "geography": 10,
+    "audience": 5
+  },
+  "semantic": {
+    "theme": 70,
+    "aesthetic": 30,
+    "exact": 100,
+    "related": 60
+  },
+  "context": {
+    "organization": 40,
+    "geography": 35,
+    "audience": 25
+  },
+  "scale": {
+    "full": 100,
+    "partial": 50,
+    "mismatch": 0
+  },
+  "coverage": {
+    "intercept": 0.5,
+    "slope": 0.5
+  },
+  "risk": {
+    "no_signal": 1,
+    "low": 0.9,
+    "medium": 0.75,
+    "high": 0.5
+  },
+  "thresholds": {
+    "high": 80,
+    "promising": 60,
+    "exploratory": 40,
+    "low": 0
+  },
+  "unknown_side": "no_bilateral_score",
+  "condition_states": [
+    "met",
+    "not_met",
+    "unknown"
+  ],
+  "llm_calls": 0
+}
