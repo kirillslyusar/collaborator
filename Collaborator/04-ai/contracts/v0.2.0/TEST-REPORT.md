@@ -1,6 +1,6 @@
 # AI-02 v0.2.0 — отчёт offline проверок AC-03
 
-18.12.2026. **72/72 unittest cases PASS**, из них 52 регрессионных сценария v0.1.0 и 20 новых CT-01–CT-06; 7 ошибочных full payloads внутри test_40. Запуск `python test_contracts.py`, Python + jsonschema/referencing (см. requirements.txt). Полный вывод: test-results.txt. Набор — синтетические contract fixtures, не Golden Dataset, не независимые Evals.
+18.12.2026. **72/72 unittest cases PASS**, из них 52 регрессионных сценария v0.1.0 и 20 новых CT-01–CT-06; 7 ошибочных full payloads внутри test_40. Запуск `python test_contracts.py`, Python + jsonschema/referencing (см. requirements.txt). Полный исторический вывод 72 тестов: [коммит AC-03](https://github.com/kirillslyusar/collaborator/blob/af5d805cb853bdc2c7bf7d614ce8c6b41836874a/Collaborator/04-ai/contracts/v0.2.0/test-results.txt). Набор — синтетические contract fixtures, не Golden Dataset, не независимые Evals.
 
 | Решение | Проверено |
 |---|---|
@@ -11,5 +11,41 @@
 | CT-05 | Полная цепочка request/response перепроверяется; неправильный prior, подмена snapshot content, отсутствующая история, только response — отклонены. |
 | CT-06 | Проверены ссылки на evidence/constraint, обязательное поле recommendation (nullable), согласованность вердикта. |
 
-Предыдущий отчёт [v0.1.0](../v0.1.0/TEST-REPORT.md) содержит read-only сверку AI-01 и ограничения. Никаких реальных исследовательских данных не изменено; не выполнялись реальные мэтчи, LLM-вызовы, внешние действия, миграция или Evals. Семантическое разнообразие идей, истинность свободного текста, полнота ограничений и доверенность источников/хранилища не доказаны. Hybrid реальные профили + синтетические intentions не реализован, production orchestration и persistent permission/version service вне scope. AC-03 REVIEW, Q16 OPEN.
+Предыдущий отчёт [v0.1.0](../v0.1.0/TEST-REPORT.md) содержит read-only сверку AI-01 и ограничения. Никаких реальных исследовательских данных не изменено; не выполнялись реальные мэтчи, LLM-вызовы, внешние действия, миграция или Evals. Семантическое разнообразие идей, истинность свободного текста, полнота ограничений и доверенность источников/хранилища не доказаны. Hybrid реальные профили + синтетические intentions не реализован, production orchestration и persistent permission/version service вне scope. На момент этого запуска AC-03 REVIEW; затем принят по D62. Q16 OPEN.
 
+
+## AC-04 — финальная техническая проверка, 18.12.2026
+
+**COMPLETED (technical) / REVIEW (owner)**. Источники: Issue #2, D53–D62, AI Evaluation Framework D51, Runbook и Stage 3. Повторный запуск исходного v0.2.0: 72/72 PASS, 13 файлов до исправлений совпали с main по Git blob SHA. Python 3.12.16, jsonschema 4.26.0, referencing 0.37.0 (точные зависимости requirements.txt). 
+
+При аудите обнаружены 4 обхода проверок. До исправления 4 из 5 новых тестов падали, всего 73/77 PASS; test_74 (связанное refutes) проходил. Технические исправления по действующим инвариантам D58/D60/D61, без изменения JSON Schema, payloads и продуктовых решений:
+
+| Тест | Исправление |
+|---|---|
+| 73–74 | Двусторонняя полнота Claim/Evidence в переданном контексте: несвязанное опровержение нельзя проигнорировать; связанное refutes исключает факт. |
+| 75 | Неизвестная evidence-ссылка в error/needs_input отклоняется; разрешение по входному snapshot. |
+| 76 | Pending Research Review привязан к версии результата; новая pending версия не получает technical_equivalence. |
+| 77 | QA результата и профиля полностью совпадает, включая critical issues, а не только название статуса. |
+
+После исправлений: **77/77 unittest cases PASS**, включая 72 предыдущих и 5 регрессионных; 7 негативных full payloads проверяются внутри test_40. Команда `python test_contracts.py`; актуальный вывод [test-results.txt](test-results.txt). Схемы и fixtures неизменны; v0.1.0 сохранена. Не Evals и не семантическая оценка.
+
+### Read-only сверка с AI-01
+Свежие шесть CSV Stage 3 сверены по Git blob SHA, прочитаны локальные копии. Результат:
+
+| Проверка | Факт |
+|---|---|
+| projects | 19 уникальных ID; 7 PASS, 12 NEEDS_REVIEW; 19 «Принято» |
+| attributes / evidence | 150 / 150; 145 атрибутов без пяти исключённых/исторических строк (136 ready_for_owner_review + 9 needs_owner_review); не означает 145 verified claims |
+| Legacy evidence | 137 official_verified, 10 partner_verified, 1 historical_report, 2 unverified |
+| Доступность | 150 not_confirmed; нет установленного подтверждения доступности партнёру |
+| taxonomy / segments / cases | 70 / 19 / 0 |
+| FK / статусы | 0 пропусков project_id в attributes/segments; 0 отсутствующих/чужих evidence_id для attributes; 0 несовпадений legacy evidence_status между attributes/evidence; 150 уникальных evidence_id |
+
+Совместимость — на уровне логической модели и mapping; отсутствует claim-level QA, не подтверждён lineage версии каждого legacy gate. Нельзя автоматически преобразовать данные в допустимые fact_refs. Исторические P1–P3 сохраняются, Network Contribution по D57 отдельно, UNKNOWN не превращается в ноль. D53 физическая миграция, полное преобразование, E2E с Dashboard и новый runtime не выполнены и не заявлены.
+
+### Проверка критериев Issue #2
+Четыре схемы/примеры/offline checks — PASS; негативные identity/evidence/unknown/конфликты/версии/gates — PASS; контрактные поля побочных действий исключены — PASS в проверенных сценариях; версии/ограничения/OPEN/результаты зафиксированы — PASS; логическая совместимость с AI-01 сверена. Финальная приёмка владельцем остаётся открытой.
+
+Ограничения: validator не удостоверяет семантическую истинность, полноту источников/ограничений, авторизацию и подлинность внешнего хранилища; TTL OPEN, независимая QA/Evals не проводилась. Контракт допускает синтетические fixtures, не создавался новый dataset. Не выполнялись LLM-запуски, реальные мэтчи, приглашения, публикации или запись в рабочие реестры.
+
+**Рекомендация:** принять AI-02 как проверенные offline контракты, не как готовый AI Engine. AI-03 после приёмки: baseline Matching на контракте v0.2.0, явно разделить тестовые fixtures и входы из AI-01; перед использованием конкретных реальных фактов проверить mapping/claim-level QA и актуальный gate, без повышения QA или физической миграции. Q16 и Issue #2 остаются открыты до решения владельца.
