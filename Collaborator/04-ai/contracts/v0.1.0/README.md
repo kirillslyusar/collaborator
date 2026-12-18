@@ -1,5 +1,7 @@
 # AI-02 — AI Collaboration Engine: offline contracts v0.1.0
 
+Историческая версия, по которой приняты AC-01/02. Актуальный кандидат на приёмку AC-03: [v0.2.0](../v0.2.0/README.md).
+
 Статус: **IMPLEMENTED / REVIEW**, договорённости D53–D58 AGREED; AC-01 (общая модель данных) принят владельцем по [D59](../../../09-decisions/decision-log.md#d59--частичная-приёмка-ai-02-ac-01-общая-модель-данных), AC-02 (доказательность и статусы) принят по [D60](../../../09-decisions/decision-log.md#d60--частичная-приёмка-ai-02-ac-02-доказательность-и-статусы-проверяемости), AC-03 на ревью; версия схем передана на поэтапную приёмку владельцу; Q16 OPEN до приёмки. Не production API и не реализация AI, синхронизации, runner, Matching/Ideation/Validation baseline. Issue [#2](https://github.com/kirillslyusar/collaborator/issues/2).
 
 ## 1. Модель и источники истины

@@ -1,0 +1,239 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:collaborator:ai-02:ideation:0.2.0",
+  "$defs": {
+    "request": {
+      "type": "object",
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "component": {
+          "const": "ideation"
+        },
+        "version": {
+          "$ref": "urn:collaborator:ai-02:common:0.2.0#/$defs/version"
+        },
+        "message_type": {
+          "const": "request"
+        },
+        "input": {
+          "type": "object",
+          "properties": {
+            "context": {
+              "$ref": "urn:collaborator:ai-02:common:0.2.0#/$defs/context"
+            },
+            "participant_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 2,
+              "uniqueItems": true,
+              "maxItems": 2
+            },
+            "matching_run_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "mode": {
+              "enum": [
+                "exploration",
+                "intent_based"
+              ]
+            }
+          },
+          "required": [
+            "context",
+            "participant_ids",
+            "matching_run_id",
+            "mode"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "run_id",
+        "component",
+        "version",
+        "message_type",
+        "input"
+      ],
+      "additionalProperties": false
+    },
+    "response": {
+      "type": "object",
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "component": {
+          "const": "ideation"
+        },
+        "version": {
+          "$ref": "urn:collaborator:ai-02:common:0.2.0#/$defs/version"
+        },
+        "message_type": {
+          "const": "response"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "needs_input",
+            "error"
+          ]
+        },
+        "result": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "concepts": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "urn:collaborator:ai-02:common:0.2.0#/$defs/concept"
+                  },
+                  "maxItems": 3
+                }
+              },
+              "required": [
+                "concepts"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:collaborator:ai-02:common:0.2.0#/$defs/issue"
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:collaborator:ai-02:common:0.2.0#/$defs/issue"
+          }
+        }
+      },
+      "required": [
+        "run_id",
+        "component",
+        "version",
+        "message_type",
+        "status",
+        "result",
+        "evidence",
+        "assumptions",
+        "warnings",
+        "errors"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "ok"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "type": "object",
+                "properties": {
+                  "concepts": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "urn:collaborator:ai-02:common:0.2.0#/$defs/concept"
+                    },
+                    "maxItems": 3
+                  }
+                },
+                "required": [
+                  "concepts"
+                ],
+                "additionalProperties": false
+              },
+              "errors": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "result": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "error"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "errors": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "needs_input"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "warnings": {
+                "minItems": 1
+              },
+              "errors": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/request"
+    },
+    {
+      "$ref": "#/$defs/response"
+    }
+  ]
+}
