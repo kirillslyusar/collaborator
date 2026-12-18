@@ -16,3 +16,5 @@ description: Анализ покрытия сети Collaborator, дефицит
 7. Отчёт: snapshot, входы, метрики, гипотезы, проверки, ограничения, ссылки. COMPLETED только по DoD; при сбое BLOCKED для аудита. Перед Stage 1 передать актуальный Brief; после Stage 3 выполнить до Gate 3. Без фонового runner и owner writes.
 
 **D51 (AGREED):** [AI Evaluation Framework](../../../Collaborator/04-ai/ai-evaluation.md). Evals отдельно оценивает детерминированные расчёты и качество LLM Brief; операционная сверка Dashboard и readback сохраняются. Без расширения спринта, новых выборок или инфраструктуры в текущих операционных задачах.
+
+**D55 (AGREED, граница целевого workflow):** Тестовое управление Human Gates не является источником метрик Dashboard. До отдельного переключения D53 использовать текущие Stage 2/3 источники и действующие правила readback; [Runbook](../../../Collaborator/02-research/research-automation-runbook.md).
