@@ -155,7 +155,8 @@ def validate_exchange(req,res,prior=None):
     else:
         refs(res["evidence"],es,"RESULT_EVIDENCE")
         factual_refs = [f for b in ([a["basis"] for a in o["candidates"]] if name=="matching" else [a["basis"] for a in o["concepts"]] if name=="ideation" else [o["basis"]]) for f in b["fact_refs"]]
-        require(all(f in cs and any(e in res["evidence"] and es[e]["relation"]=="supports" for e in cs[f]["evidence_ids"]) for f in factual_refs),"OUTPUT_EVIDENCE_LINK")
+        source_types={s["source_id"]:s["type"] for s in i["context"]["sources"]}
+        require(all(f in cs and any(e in res["evidence"] and es[e]["relation"]=="supports" and es[e]["checked_at"] and (cs[f]["nature"]!="fact" or source_types[es[e]["source_id"]] not in ("user_statement","synthetic_fixture")) for e in cs[f]["evidence_ids"]) for f in factual_refs),"OUTPUT_EVIDENCE_LINK")
         if name=="matching":
             require(o["requester_id"]==i["requester_id"],"REQUESTER_SCOPE")
             candidates=index(o["candidates"],"project_id"); refs(candidates,i["candidate_ids"],"CANDIDATE_SCOPE")
