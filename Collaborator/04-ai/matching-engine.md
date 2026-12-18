@@ -43,3 +43,7 @@ MB-02 v0.1.0 принят владельцем; 34 связи остаются H
 
 ## MB-03.F–L (D68, AGREED)
 Стартовые численные параметры приняты: [D68](../09-decisions/decision-log.md). Окончательная исполнимая спецификация, Goal × Format и scoring-config ещё не готовы; Q03 OPEN. D68 уточняет D67; исторические предложения не применяются.
+
+
+## D69 — финализация MB-03
+M–R и план 30 fixtures согласованы. [Спецификация](matching-baseline/v0.1.0/scoring-spec.md), [конфигурация](matching-baseline/v0.1.0/scoring-config.json), [матрица](matching-baseline/v0.1.0/goal-format-matrix.json) подготовлены REVIEW; технические уточнения PROPOSED, матрица HYPOTHESIS. Fixtures и runtime ещё не созданы.
