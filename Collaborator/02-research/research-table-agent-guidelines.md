@@ -30,3 +30,5 @@
 
 ## D47/D48 — единые сегменты (AGREED)
 Обязательный контракт: `Collaborator/02-research/data/structured-profiles/README-segments.md`. Читать актуальные segments.csv, segment-groups.csv, segment-attribute-links.csv и segment-proposals.csv. Reuse-first; основной по фактической деятельности, дополнительные только подтверждённые; NULL при неопределённости, при отсутствии подходящего кода также предложение. Новый активный сегмент только после утверждения владельцем, в отличие от D33 для атрибутов. Stage 2: уточнять сегмент по источникам и передавать основания в отчёте Research без расширения Google Sheet.
+
+**D57 (AGREED):** описанное S/T — совместимый legacy формат до миграции D53. Целевая оценка Research уточняет предварительный Network Contribution Discovery по доказательствам; сохранять предыдущую версию, не конвертировать P1–P3. См. [Runbook](research-automation-runbook.md).
