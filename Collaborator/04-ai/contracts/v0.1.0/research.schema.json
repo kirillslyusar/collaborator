@@ -255,6 +255,25 @@
               }
             }
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "needs_input"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "warnings": {
+                "minItems": 1
+              },
+              "errors": {
+                "maxItems": 0
+              }
+            }
+          }
         }
       ]
     }

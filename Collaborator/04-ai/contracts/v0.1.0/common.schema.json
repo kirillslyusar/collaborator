@@ -309,6 +309,17 @@
               "type": "null"
             }
           ]
+        },
+        "legacy_source_type": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
@@ -391,6 +402,20 @@
             "type": "string",
             "minLength": 1
           }
+        },
+        "observed_stage": {
+          "anyOf": [
+            {
+              "enum": [
+                "discovery",
+                "research",
+                "structured_profiles"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
@@ -427,6 +452,7 @@
             "audience",
             "activity",
             "channel",
+            "partner_availability",
             "competency",
             "resource",
             "product",
@@ -514,6 +540,17 @@
             "not_applicable"
           ]
         },
+        "availability_claim_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
         "constraints": {
           "type": "array",
           "items": {
@@ -560,6 +597,7 @@
         "qa",
         "evidence_ids",
         "partner_availability",
+        "availability_claim_id",
         "constraints",
         "legacy_status",
         "taxonomy_proposal_id"
@@ -669,6 +707,28 @@
                   "result"
                 ],
                 "additionalProperties": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "partner_availability"
+              },
+              "knowledge": {
+                "const": "known"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "enum": [
+                  "confirmed",
+                  "unavailable"
+                ]
               }
             }
           }
@@ -1079,6 +1139,50 @@
       ],
       "additionalProperties": false
     },
+    "readiness": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "enum": [
+            "high",
+            "medium",
+            "low",
+            "not_evaluated"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "checked_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "level",
+        "reason",
+        "source_refs",
+        "checked_at"
+      ],
+      "additionalProperties": false
+    },
     "profile": {
       "type": "object",
       "properties": {
@@ -1128,6 +1232,16 @@
             }
           ]
         },
+        "research_readiness": {
+          "anyOf": [
+            {
+              "$ref": "urn:collaborator:ai-02:common:0.1.0#/$defs/readiness"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
         "icp": {
           "anyOf": [
             {
@@ -1148,6 +1262,7 @@
         "gate",
         "claim_ids",
         "network_assessment_id",
+        "research_readiness",
         "icp"
       ],
       "additionalProperties": false

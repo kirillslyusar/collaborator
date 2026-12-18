@@ -41,8 +41,13 @@ test_40_invalid_payload_files (__main__.ContractTests.test_40_invalid_payload_fi
 test_41_research_stage2 (__main__.ContractTests.test_41_research_stage2) ... ok
 test_42_research_stage3 (__main__.ContractTests.test_42_research_stage3) ... ok
 test_43_validation_pass (__main__.ContractTests.test_43_validation_pass) ... ok
+test_44_availability_without_separate_claim (__main__.ContractTests.test_44_availability_without_separate_claim) ... ok
+test_45_availability_separate_claim (__main__.ContractTests.test_45_availability_separate_claim) ... ok
+test_46_readiness_requires_source (__main__.ContractTests.test_46_readiness_requires_source) ... ok
+test_47_needs_input_reason (__main__.ContractTests.test_47_needs_input_reason) ... ok
+test_48_declaration_not_fact (__main__.ContractTests.test_48_declaration_not_fact) ... ok
 
 ----------------------------------------------------------------------
-Ran 43 tests in 0.253s
+Ran 48 tests in 0.367s
 
 OK

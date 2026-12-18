@@ -47,8 +47,13 @@ def context(c,version,check_snapshot=True):
         require((a["nature"]=="synthetic")==(a["origin"]=="synthetic") or a["nature"] in ("hypothesis","user_statement"),"CLAIM_NATURE")
         if a["verification"]=="verified":
             require(any(es[i]["relation"]=="supports" and es[i]["checked_at"] for i in a["evidence_ids"]),"MISSING_CHECKED_SUPPORT")
+            if a["nature"]=="fact": require(any(es[i]["relation"]=="supports" and es[i]["checked_at"] and ss[es[i]["source_id"]]["type"] not in ("user_statement","synthetic_fixture") for i in a["evidence_ids"]),"DECLARATION_NOT_FACT")
         if a["kind"] in ("competency","resource","product","service","tag") and a["classification_status"]=="active" and a["knowledge"]=="known":
             require(a["code"]=="OTHER" and a["taxonomy_proposal_id"] is not None or (a["kind"],a["code"]) in tax and tax[(a["kind"],a["code"])]["status"]!="deprecated","TAXONOMY_CODE")
+        if a["partner_availability"] in ("confirmed","unavailable"):
+            b=cs.get(a["availability_claim_id"])
+            require(a["kind"]=="resource" and b is not None and b["kind"]=="partner_availability" and b["project_id"]==a["project_id"] and b["value"]==a["partner_availability"] and usable(b,es,version["dataset_mode"]),"AVAILABILITY_SEPARATE_EVIDENCE")
+        else: require(a["availability_claim_id"] is None,"AVAILABILITY_REF_STATE")
         if a["kind"]=="segment" and a["knowledge"]=="known" and a["classification_status"]=="active":
             require(a["code"] in c["segment_codes"],"SEGMENT_CODE")
     for p in ps.values():
@@ -57,6 +62,10 @@ def context(c,version,check_snapshot=True):
         require(p["gate"]["current_version"]==p["snapshot_id"],"PROFILE_VERSION")
         if p["network_assessment_id"] is not None:
             require(p["network_assessment_id"] in ns and ns[p["network_assessment_id"]]["project_id"]==p["project_id"],"ASSESSMENT_FK")
+        if p["research_readiness"] is not None:
+            rr=p["research_readiness"]; refs(rr["source_refs"],ss,"READINESS_SOURCE")
+            require(all(ss[i]["origin"]==p["origin"] for i in rr["source_refs"]),"READINESS_ORIGIN")
+            if rr["level"]!="not_evaluated": require(rr["source_refs"] and rr["checked_at"],"READINESS_BASIS")
         if p["icp"] is not None:
             ic=p["icp"]; require(len({x["criterion"] for x in ic["criteria"]})==4,"ICP_CRITERIA")
             vals=[x["value"] for x in ic["criteria"] if x["value"] is not None]

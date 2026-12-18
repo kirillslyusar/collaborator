@@ -1,6 +1,6 @@
 # AI-02 v0.1.0 — отчёт offline проверок
 
-18.12.2026. **43 unittest cases PASS**, включая 4 отрицательных full payloads внутри одного parameterized test. Запуск: Python + jsonschema 4.26.0 / referencing 0.37.0, `python test_contracts.py`. Полный вывод: test-results.txt. Это self_check на детерминированных синтетических contract fixtures, не независимые Evals и не семантическая QA.
+18.12.2026. **48 unittest cases PASS**, включая 4 отрицательных full payloads внутри одного parameterized test. Запуск: Python + jsonschema 4.26.0 / referencing 0.37.0, `python test_contracts.py`. Полный вывод: test-results.txt. Это self_check на детерминированных синтетических contract fixtures, не независимые Evals и не семантическая QA. Дополнительно проверены отдельный факт доступности, основания Research Readiness, причина needs_input и запрет повышения пользовательского заявления до факта.
 
 Покрыто: четыре схемы, валидные exchange research (Discovery, Research, Structured Profiles), Matching, Ideation, Validation pass/revise/reject; error/needs_input/empty candidates; структурная проверка схем; stale/missing gate, critical QA, identity, foreign/duplicate IDs, source/evidence links, null и неполный ICP, historical/excluded/refuted statements, taxonomy, синтетика, несовместимые версии, допуск NEEDS_REVIEW, доказательство выхода, запрет side effect, неизвестные намерения, доступность, fabricated consent, lineage, техническая эквивалентность.
 

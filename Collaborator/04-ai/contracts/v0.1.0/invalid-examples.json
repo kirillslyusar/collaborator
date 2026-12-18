@@ -93,7 +93,8 @@
                 "fixture-claim-A"
               ],
               "network_assessment_id": null,
-              "icp": null
+              "icp": null,
+              "research_readiness": null
             }
           ],
           "claims": [
@@ -121,7 +122,8 @@
               "partner_availability": "not_confirmed",
               "constraints": [],
               "legacy_status": null,
-              "taxonomy_proposal_id": null
+              "taxonomy_proposal_id": null,
+              "availability_claim_id": null
             }
           ],
           "sources": [
@@ -232,7 +234,8 @@
                 "fixture-claim-A"
               ],
               "network_assessment_id": null,
-              "icp": null
+              "icp": null,
+              "research_readiness": null
             },
             {
               "project_id": "SYN-B",
@@ -262,7 +265,8 @@
                 "fixture-claim-B"
               ],
               "network_assessment_id": null,
-              "icp": null
+              "icp": null,
+              "research_readiness": null
             }
           ],
           "claims": [
@@ -290,7 +294,8 @@
               "partner_availability": "not_confirmed",
               "constraints": [],
               "legacy_status": null,
-              "taxonomy_proposal_id": null
+              "taxonomy_proposal_id": null,
+              "availability_claim_id": null
             },
             {
               "claim_id": "fixture-claim-B",
@@ -316,7 +321,8 @@
               "partner_availability": "not_confirmed",
               "constraints": [],
               "legacy_status": null,
-              "taxonomy_proposal_id": null
+              "taxonomy_proposal_id": null,
+              "availability_claim_id": null
             }
           ],
           "sources": [
@@ -491,7 +497,8 @@
                 "fixture-claim-A"
               ],
               "network_assessment_id": null,
-              "icp": null
+              "icp": null,
+              "research_readiness": null
             },
             {
               "project_id": "SYN-B",
@@ -521,7 +528,8 @@
                 "fixture-claim-B"
               ],
               "network_assessment_id": null,
-              "icp": null
+              "icp": null,
+              "research_readiness": null
             }
           ],
           "claims": [
@@ -549,7 +557,8 @@
               "partner_availability": "not_confirmed",
               "constraints": [],
               "legacy_status": null,
-              "taxonomy_proposal_id": null
+              "taxonomy_proposal_id": null,
+              "availability_claim_id": null
             },
             {
               "claim_id": "fixture-claim-B",
@@ -575,7 +584,8 @@
               "partner_availability": "not_confirmed",
               "constraints": [],
               "legacy_status": null,
-              "taxonomy_proposal_id": null
+              "taxonomy_proposal_id": null,
+              "availability_claim_id": null
             }
           ],
           "sources": [
@@ -821,7 +831,8 @@
                 "fixture-claim-A"
               ],
               "network_assessment_id": null,
-              "icp": null
+              "icp": null,
+              "research_readiness": null
             },
             {
               "project_id": "SYN-B",
@@ -851,7 +862,8 @@
                 "fixture-claim-B"
               ],
               "network_assessment_id": null,
-              "icp": null
+              "icp": null,
+              "research_readiness": null
             }
           ],
           "claims": [
@@ -879,7 +891,8 @@
               "partner_availability": "not_confirmed",
               "constraints": [],
               "legacy_status": null,
-              "taxonomy_proposal_id": null
+              "taxonomy_proposal_id": null,
+              "availability_claim_id": null
             },
             {
               "claim_id": "fixture-claim-B",
@@ -905,7 +918,8 @@
               "partner_availability": "not_confirmed",
               "constraints": [],
               "legacy_status": null,
-              "taxonomy_proposal_id": null
+              "taxonomy_proposal_id": null,
+              "availability_claim_id": null
             }
           ],
           "sources": [

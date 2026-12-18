@@ -90,6 +90,7 @@
                 "fixture-claim-A"
               ],
               "network_assessment_id": null,
+              "research_readiness": null,
               "icp": null
             }
           ],
@@ -116,6 +117,7 @@
                 "fixture-evidence-A"
               ],
               "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
               "constraints": [],
               "legacy_status": null,
               "taxonomy_proposal_id": null
@@ -226,6 +228,7 @@
                 "fixture-claim-A"
               ],
               "network_assessment_id": null,
+              "research_readiness": null,
               "icp": null
             },
             {
@@ -256,6 +259,7 @@
                 "fixture-claim-B"
               ],
               "network_assessment_id": null,
+              "research_readiness": null,
               "icp": null
             }
           ],
@@ -282,6 +286,7 @@
                 "fixture-evidence-A"
               ],
               "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
               "constraints": [],
               "legacy_status": null,
               "taxonomy_proposal_id": null
@@ -308,6 +313,7 @@
                 "fixture-evidence-B"
               ],
               "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
               "constraints": [],
               "legacy_status": null,
               "taxonomy_proposal_id": null
@@ -482,6 +488,7 @@
                 "fixture-claim-A"
               ],
               "network_assessment_id": null,
+              "research_readiness": null,
               "icp": null
             },
             {
@@ -512,6 +519,7 @@
                 "fixture-claim-B"
               ],
               "network_assessment_id": null,
+              "research_readiness": null,
               "icp": null
             }
           ],
@@ -538,6 +546,7 @@
                 "fixture-evidence-A"
               ],
               "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
               "constraints": [],
               "legacy_status": null,
               "taxonomy_proposal_id": null
@@ -564,6 +573,7 @@
                 "fixture-evidence-B"
               ],
               "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
               "constraints": [],
               "legacy_status": null,
               "taxonomy_proposal_id": null
@@ -759,6 +769,7 @@
                 "fixture-claim-A"
               ],
               "network_assessment_id": null,
+              "research_readiness": null,
               "icp": null
             },
             {
@@ -789,6 +800,7 @@
                 "fixture-claim-B"
               ],
               "network_assessment_id": null,
+              "research_readiness": null,
               "icp": null
             }
           ],
@@ -815,6 +827,7 @@
                 "fixture-evidence-A"
               ],
               "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
               "constraints": [],
               "legacy_status": null,
               "taxonomy_proposal_id": null
@@ -841,6 +854,7 @@
                 "fixture-evidence-B"
               ],
               "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
               "constraints": [],
               "legacy_status": null,
               "taxonomy_proposal_id": null

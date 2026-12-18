@@ -15,8 +15,8 @@ def ctx():
  c=empty();c["taxonomy_entries"]=[{"kind":"resource","code":"fixture:resource","status":"pilot"}]
  for n in ("A","B"):
   pid="SYN-"+n; snap="fixture-profile-"+n; cid="fixture-claim-"+n; eid="fixture-evidence-"+n; sid="fixture-source-"+n
-  c["profiles"].append({"project_id":pid,"snapshot_id":snap,"origin":"synthetic","identity_status":"confirmed","qa":q(),"gate":gate(pid,snap),"claim_ids":[cid],"network_assessment_id":None,"icp":None})
-  c["claims"].append({"claim_id":cid,"project_id":pid,"kind":"resource","code":"fixture:resource","label":"Fictional resource "+n,"value":"synthetic resource "+n,"knowledge":"known","nature":"synthetic","origin":"synthetic","verification":"verified","temporal":"current","classification_status":"active","qa":q(),"evidence_ids":[eid],"partner_availability":"not_confirmed","constraints":[],"legacy_status":None,"taxonomy_proposal_id":None})
+  c["profiles"].append({"project_id":pid,"snapshot_id":snap,"origin":"synthetic","identity_status":"confirmed","qa":q(),"gate":gate(pid,snap),"claim_ids":[cid],"network_assessment_id":None,"research_readiness":None,"icp":None})
+  c["claims"].append({"claim_id":cid,"project_id":pid,"kind":"resource","code":"fixture:resource","label":"Fictional resource "+n,"value":"synthetic resource "+n,"knowledge":"known","nature":"synthetic","origin":"synthetic","verification":"verified","temporal":"current","classification_status":"active","qa":q(),"evidence_ids":[eid],"partner_availability":"not_confirmed","availability_claim_id":None,"constraints":[],"legacy_status":None,"taxonomy_proposal_id":None})
   c["evidence"].append({"evidence_id":eid,"claim_id":cid,"project_id":pid,"source_id":sid,"locator":"fixture row "+n,"relation":"supports","observed_at":T,"checked_at":T,"legacy_status":None,"limitations":["Synthetic"]})
   c["sources"].append({"source_id":sid,"origin":"synthetic","type":"synthetic_fixture","uri":"urn:fixture:"+n,"name":"Fictional fixture"})
  return c
@@ -73,7 +73,7 @@ class ContractTests(unittest.TestCase):
  def test_17_unknown_intent(self):
   self.x["ideation"][0]["input"]["mode"]="intent_based";self.fail("ideation")
  def test_18_needs_input(self):
-  self.x["ideation"][0]["input"]["mode"]="intent_based";self.x["ideation"][1].update(status="needs_input",result=None);self.check("ideation")
+  self.x["ideation"][0]["input"]["mode"]="intent_based";self.x["ideation"][1].update(status="needs_input",result=None,warnings=[{"code":"MISSING_INTENT","message":"Supply intent","severity":"warning","object_refs":[]}]);self.check("ideation")
  def test_19_unconditional_pass(self):
   self.x["validation"][1]["result"]["verdict"]="pass";self.fail("validation")
  def test_20_fake_availability(self):
@@ -140,6 +140,24 @@ class ContractTests(unittest.TestCase):
  def test_43_validation_pass(self):
   co=self.x["ideation"][1]["result"]["concepts"][0];co["required_resources"]=[]
   v=self.x["validation"];v[0]["input"]["concept"]=copy.deepcopy(co);v[1]["result"]["findings"]=[];v[1]["result"]["verdict"]="pass";self.check("validation")
+ def test_44_availability_without_separate_claim(self):
+  self.x["matching"][0]["input"]["context"]["claims"][0]["partner_availability"]="confirmed";self.fail("matching")
+ def test_45_availability_separate_claim(self):
+  c=self.x["matching"][0]["input"]["context"];a=c["claims"][0];b=copy.deepcopy(a)
+  b.update(claim_id="availability-proof-A",kind="partner_availability",code=None,value="confirmed",label="Fixture availability",partner_availability="not_applicable",availability_claim_id=None,evidence_ids=["availability-evidence-A"])
+  e=copy.deepcopy(c["evidence"][0]);e.update(evidence_id="availability-evidence-A",claim_id="availability-proof-A",locator="fixture explicit availability")
+  a.update(partner_availability="confirmed",availability_claim_id="availability-proof-A");c["claims"].append(b);c["evidence"].append(e);c["profiles"][0]["claim_ids"].append("availability-proof-A");self.check("matching")
+ def test_46_readiness_requires_source(self):
+  self.x["matching"][0]["input"]["context"]["profiles"][0]["research_readiness"]={"level":"high","reason":"fixture","source_refs":[],"checked_at":None};self.fail("matching")
+ def test_47_needs_input_reason(self):
+  self.x["ideation"][0]["input"]["mode"]="intent_based";self.x["ideation"][1].update(status="needs_input",result=None);self.fail("ideation")
+ def test_48_declaration_not_fact(self):
+  req,res=self.x["matching"];c=req["input"]["context"]
+  for msg in (req,res): msg["version"]["dataset_mode"]="real"
+  for p in c["profiles"]: p["origin"]="real"
+  for a in c["claims"]: a.update(origin="real",nature="fact")
+  for s in c["sources"]: s.update(origin="real",type="user_statement")
+  self.fail("matching")
 if __name__=="__main__":
  if not F.exists(): F.write_text(json.dumps(examples(),indent=2,ensure_ascii=False)+"\n")
  unittest.main(verbosity=2)
