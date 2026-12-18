@@ -1,0 +1,500 @@
+{
+  "version": "0.1.0",
+  "status": "REVIEW",
+  "contract_version": "0.2.0",
+  "note": "Local component-level test vectors, not AI-02 envelopes; expected values fixed before runtime. Not independent Evals.",
+  "cases": [
+    {
+      "id": "F1",
+      "group": "functional",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "relation_id": "REL-001",
+        "attributes": [
+          {
+            "kind": "product",
+            "code": "product:cosmetics"
+          },
+          {
+            "kind": "product",
+            "code": "product:designer_jewelry"
+          }
+        ],
+        "condition_state": "met"
+      },
+      "expected": {
+        "functional": 80,
+        "hypothesis": false,
+        "scenario_excluded": false
+      }
+    },
+    {
+      "id": "F2",
+      "group": "functional",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "relation_id": "REL-002",
+        "attributes": [
+          {
+            "kind": "product",
+            "code": "product:fragrance"
+          },
+          {
+            "kind": "product",
+            "code": "product:art_print_edition"
+          }
+        ],
+        "condition_state": "met"
+      },
+      "expected": {
+        "functional": 80,
+        "hypothesis": false,
+        "scenario_excluded": false
+      }
+    },
+    {
+      "id": "F3",
+      "group": "functional",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "relation_id": "REL-003",
+        "attributes": [
+          {
+            "kind": "product",
+            "code": "product:cosmetics"
+          },
+          {
+            "kind": "product",
+            "code": "product:scented_candle"
+          }
+        ],
+        "condition_state": "met"
+      },
+      "expected": {
+        "functional": 80,
+        "hypothesis": false,
+        "scenario_excluded": false
+      }
+    },
+    {
+      "id": "F4",
+      "group": "functional",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "relation_id": "REL-004",
+        "attributes": [
+          {
+            "kind": "product",
+            "code": "product:temporary_tattoo"
+          },
+          {
+            "kind": "product",
+            "code": "product:designer_jewelry"
+          }
+        ],
+        "condition_state": "met"
+      },
+      "expected": {
+        "functional": 80,
+        "hypothesis": false,
+        "scenario_excluded": false
+      }
+    },
+    {
+      "id": "F5",
+      "group": "functional",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "relation_id": "REL-005",
+        "attributes": [
+          {
+            "kind": "product",
+            "code": "product:books"
+          },
+          {
+            "kind": "product",
+            "code": "product:art_print_edition"
+          }
+        ],
+        "condition_state": "unknown"
+      },
+      "expected": {
+        "functional": null,
+        "hypothesis": true,
+        "scenario_excluded": false
+      }
+    },
+    {
+      "id": "F6",
+      "group": "functional",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "relation_id": "REL-006",
+        "attributes": [
+          {
+            "kind": "product",
+            "code": "product:fragrance"
+          },
+          {
+            "kind": "product",
+            "code": "product:designer_jewelry"
+          }
+        ],
+        "condition_state": "not_met"
+      },
+      "expected": {
+        "functional": null,
+        "hypothesis": false,
+        "scenario_excluded": true
+      }
+    },
+    {
+      "id": "I1",
+      "group": "intent",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "goal_id": "new_audience",
+        "format_id": "joint_product"
+      },
+      "expected": {
+        "goal_score": 100
+      }
+    },
+    {
+      "id": "I2",
+      "group": "intent",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "goal_id": "awareness",
+        "format_id": "limited_collection"
+      },
+      "expected": {
+        "goal_score": 100
+      }
+    },
+    {
+      "id": "I3",
+      "group": "intent",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "goal_id": "positioning",
+        "format_id": "gift_set"
+      },
+      "expected": {
+        "goal_score": 50
+      }
+    },
+    {
+      "id": "I4",
+      "group": "intent",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "goal_id": "community",
+        "format_id": "customization"
+      },
+      "expected": {
+        "goal_score": 50
+      }
+    },
+    {
+      "id": "I5",
+      "group": "intent",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "goal_id": "sales",
+        "format_id": "cross_promotion"
+      },
+      "expected": {
+        "goal_score": 50
+      }
+    },
+    {
+      "id": "I6",
+      "group": "intent",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "goal_id": "new_markets",
+        "format_id": "joint_campaign"
+      },
+      "expected": {
+        "goal_score": 50
+      }
+    },
+    {
+      "id": "S1",
+      "group": "semantic",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "relation_id": "REL-027",
+        "attributes": [
+          {
+            "kind": "product",
+            "code": "product:fragrance"
+          },
+          {
+            "kind": "product",
+            "code": "product:scented_candle"
+          }
+        ]
+      },
+      "expected": {
+        "theme": 60
+      }
+    },
+    {
+      "id": "S2",
+      "group": "semantic",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "theme_state": "exact"
+      },
+      "expected": {
+        "theme": 100
+      }
+    },
+    {
+      "id": "S3",
+      "group": "semantic",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "theme_state": "unknown"
+      },
+      "expected": {
+        "theme": null
+      }
+    },
+    {
+      "id": "C1",
+      "group": "context",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "geography_state": "full"
+      },
+      "expected": {
+        "geography": 100
+      }
+    },
+    {
+      "id": "C2",
+      "group": "context",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "geography_state": "partial"
+      },
+      "expected": {
+        "geography": 50
+      }
+    },
+    {
+      "id": "C3",
+      "group": "context",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "geography_state": "mismatch"
+      },
+      "expected": {
+        "geography": 0
+      }
+    },
+    {
+      "id": "R1",
+      "group": "constraints_risk",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "hard_violation": true
+      },
+      "expected": {
+        "excluded": true
+      }
+    },
+    {
+      "id": "R2",
+      "group": "constraints_risk",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "substitutes": true
+      },
+      "expected": {
+        "risk": "low",
+        "factor": 0.9
+      }
+    },
+    {
+      "id": "R3",
+      "group": "constraints_risk",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "substitutes": true,
+        "audience_overlap": true
+      },
+      "expected": {
+        "risk": "medium",
+        "factor": 0.75
+      }
+    },
+    {
+      "id": "R4",
+      "group": "constraints_risk",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "substitutes": true,
+        "audience_overlap": true,
+        "market_overlap": true
+      },
+      "expected": {
+        "risk": "high",
+        "factor": 0.5
+      }
+    },
+    {
+      "id": "U1",
+      "group": "unknown",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "a": 80,
+        "b": null
+      },
+      "expected": {
+        "compatibility": null,
+        "rank": null
+      }
+    },
+    {
+      "id": "U2",
+      "group": "unknown",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "a": null,
+        "b": null
+      },
+      "expected": {
+        "compatibility": null,
+        "rank": null
+      }
+    },
+    {
+      "id": "U3",
+      "group": "unknown",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "weights": [
+          60,
+          25,
+          15
+        ],
+        "scores": [
+          80,
+          null,
+          null
+        ]
+      },
+      "expected": {
+        "score": 80,
+        "coverage": 0.6
+      }
+    },
+    {
+      "id": "U4",
+      "group": "unknown",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "weights": [
+          60,
+          25,
+          15
+        ],
+        "scores": [
+          null,
+          null,
+          null
+        ]
+      },
+      "expected": {
+        "score": null,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "E1",
+      "group": "edge",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "query_id": "synthetic_a",
+        "candidate_id": "synthetic_a"
+      },
+      "expected": {
+        "excluded": true
+      }
+    },
+    {
+      "id": "E2",
+      "group": "edge",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "candidate_ids": [
+          "synthetic_b",
+          "synthetic_b"
+        ]
+      },
+      "expected": {
+        "unique_count": 1
+      }
+    },
+    {
+      "id": "E3",
+      "group": "edge",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "candidate_id": "synthetic_missing",
+        "known_ids": [
+          "synthetic_a"
+        ]
+      },
+      "expected": {
+        "rejected": true
+      }
+    },
+    {
+      "id": "E4",
+      "group": "edge",
+      "origin": "synthetic",
+      "split": "dev",
+      "input": {
+        "candidate_id": "synthetic_b",
+        "available": false
+      },
+      "expected": {
+        "excluded": true
+      }
+    }
+  ]
+}
