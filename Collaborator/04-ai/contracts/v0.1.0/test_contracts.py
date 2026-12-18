@@ -158,6 +158,32 @@ class ContractTests(unittest.TestCase):
   for a in c["claims"]: a.update(origin="real",nature="fact")
   for s in c["sources"]: s.update(origin="real",type="user_statement")
   self.fail("matching")
+ def add_alternate_support(self,real=False,checked=False):
+  req,res=self.x["matching"]; c=req["input"]["context"]
+  if real:
+   for msg in (req,res): msg["version"]["dataset_mode"]="real"
+   for p in c["profiles"]: p["origin"]="real"
+   for a in c["claims"]: a.update(origin="real",nature="fact")
+   for s in c["sources"]: s.update(origin="real",type="official")
+  a=c["claims"][0]; e=copy.deepcopy(c["evidence"][0]); source=copy.deepcopy(c["sources"][0])
+  source.update(source_id="alternate-source",type="user_statement" if real else "synthetic_fixture")
+  e.update(evidence_id="alternate-evidence",source_id=source["source_id"],checked_at=T if checked else None)
+  c["sources"].append(source);c["evidence"].append(e);a["evidence_ids"].append(e["evidence_id"])
+  res["evidence"]=["alternate-evidence","fixture-evidence-B"]
+  return res
+ def test_49_unchecked_output_support(self):
+  self.add_alternate_support()
+  with self.assertRaisesRegex(ValueError,"OUTPUT_EVIDENCE_LINK"): self.check("matching")
+ def test_50_declaration_only_output_support(self):
+  self.add_alternate_support(real=True,checked=True)
+  with self.assertRaisesRegex(ValueError,"OUTPUT_EVIDENCE_LINK"): self.check("matching")
+ def test_51_checked_output_support(self):
+  self.add_alternate_support(checked=True)
+  self.check("matching")
+ def test_52_real_checked_output_support_also_cited(self):
+  res=self.add_alternate_support(real=True,checked=True)
+  res["evidence"].append("fixture-evidence-A")
+  self.check("matching")
 if __name__=="__main__":
  if not F.exists(): F.write_text(json.dumps(examples(),indent=2,ensure_ascii=False)+"\n")
  unittest.main(verbosity=2)
