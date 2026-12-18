@@ -36,3 +36,5 @@ description: Проверка Research Registry Collaborator (25 колонок 
 **D55 (AGREED, граница целевого workflow):** Целевая очередь QA & Review описана в [Runbook](../../../Collaborator/02-research/research-automation-runbook.md). До миграции D53 действуют A:Y и U/V/W; тестовая копия не заменяет Research QA, источник или решение владельца.
 
 **D57 (AGREED):** до миграции D53 проверять S/T по текущему контракту. Для целевого Network Contribution проверять lineage, этап, единый словарь D38, основания, snapshot ID и отсутствие автоматического преобразования P1–P3; унаследованные оценки не считать новыми проверками. [Runbook](../../../Collaborator/02-research/research-automation-runbook.md).
+
+**D58 (AGREED):** NEEDS_REVIEW допускает только некритические, допустимые факты; BLOCKED запрещает передачу. Отчёт QA связать с версией; не выводить PASS из U.
