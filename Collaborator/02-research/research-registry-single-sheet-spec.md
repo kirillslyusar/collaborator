@@ -35,3 +35,5 @@
 **История:** до D29 схема имела 26 колонок A:Z с V для решения владельца и финансовым F/G. Её снимки остаются в истории GitHub и в резервной копии. Ссылки на D23, V=«Проверено», P/Q для ICP, T/U для приоритета применимы **только к старой версии**. Не переносить старые координаты в текущие операции.
 
 Дальнейшие этапы: [Stage 3](structured-project-registry-stage3.md) · [ручной workflow](research-workflow-human-gates.md) · [Issue #2](https://github.com/kirillslyusar/collaborator/issues/2).
+
+**D57 (AGREED):** S/T по D22 остаются рабочим совместимым форматом до приёмки миграции D53. Целевой приоритет — единый Network Contribution, уточнение Discovery в Research, с версиями и основаниями; P1–P3 архивируются. Тестовая копия не переключает A:Y. [Runbook](research-automation-runbook.md).
