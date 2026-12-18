@@ -246,6 +246,21 @@ class ContractTests(unittest.TestCase):
   self.x["matching"][0]["input"]["mode"]="automatic";self.fail("matching")
  def test_72_missing_risks(self):
   del self.x["ideation"][1]["result"]["concepts"][0]["risks"];self.fail("ideation")
+ def test_73_unlinked_refutation(self):
+  c=self.x["matching"][0]["input"]["context"]; e=copy.deepcopy(c["evidence"][0]);e.update(evidence_id="fixture-unlinked-refutation",relation="refutes");c["evidence"].append(e)
+  with self.assertRaisesRegex(ValueError,"CLAIM_EVIDENCE_SCOPE"):self.check("matching")
+ def test_74_linked_refutation(self):
+  c=self.x["matching"][0]["input"]["context"]; e=copy.deepcopy(c["evidence"][0]);e.update(evidence_id="fixture-linked-refutation",relation="refutes");c["evidence"].append(e);c["claims"][0]["evidence_ids"].append(e["evidence_id"])
+  with self.assertRaisesRegex(ValueError,"INADMISSIBLE_FACT"):self.check("matching")
+ def test_75_non_ok_unknown_evidence(self):
+  self.x["matching"][1].update(status="error",result=None,evidence=["unknown-evidence"],errors=[{"code":"SOURCE_UNAVAILABLE","message":"Fixture error","severity":"warning","object_refs":[]}])
+  with self.assertRaisesRegex(ValueError,"RESULT_EVIDENCE"):self.check("matching")
+ def test_76_research_pending_gate_wrong_version(self):
+  self.x["research"][1]["result"]["context"]["profiles"][0]["gate"]["review"]["subject_version"]="unrelated-version"
+  with self.assertRaisesRegex(ValueError,"REVIEW_VERSION"):self.check("research")
+ def test_77_research_qa_conflict_same_status(self):
+  out=self.x["research"][1]["result"];out["qa"]=q("NEEDS_REVIEW",[{"code":"identity","message":"Fixture conflict","severity":"critical","object_refs":[]}]);out["context"]["profiles"][0]["qa"]=q("NEEDS_REVIEW")
+  with self.assertRaisesRegex(ValueError,"RESEARCH_QA_MISMATCH"):self.check("research")
 if __name__=="__main__":
  if not F.exists(): F.write_text(json.dumps(examples(),indent=2,ensure_ascii=False)+"\n")
  unittest.main(verbosity=2)
