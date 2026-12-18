@@ -16,3 +16,5 @@ description: Stage 3 Collaborator — подбор и запись атрибу�
 7. Передать оркестратору отчёт: ID, атрибуты по kind, evidence, reuse/new/OTHER, gaps, QA, diff и readback. Не выдавать self_check за независимую QA. Аудит сети до Gate 3 выполняется по Runbook.
 
 **D51 (AGREED):** [AI Evaluation Framework](../../../Collaborator/04-ai/ai-evaluation.md). Операционный QA не заменяет независимую оценку классификатора; для Evals проверять пять kind/code, evidence, NULL/OTHER, reuse-first и сегментацию по действующему контракту. Без расширения спринта, новых выборок или инфраструктуры в текущих операционных задачах.
+
+**D55 (AGREED, граница целевого workflow):** Целевой интерфейс Review описан в [Runbook](../../../Collaborator/02-research/research-automation-runbook.md). До принятой миграции читать live U=«Проверено» и сохранять действующий Stage 3 owner_review_status; решения тестовой копии не дают допуск и не повышают доказательность.
