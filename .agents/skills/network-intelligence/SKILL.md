@@ -18,3 +18,5 @@ description: Анализ покрытия сети Collaborator, дефицит
 **D51 (AGREED):** [AI Evaluation Framework](../../../Collaborator/04-ai/ai-evaluation.md). Evals отдельно оценивает детерминированные расчёты и качество LLM Brief; операционная сверка Dashboard и readback сохраняются. Без расширения спринта, новых выборок или инфраструктуры в текущих операционных задачах.
 
 **D55 (AGREED, граница целевого workflow):** Тестовое управление Human Gates не является источником метрик Dashboard. До отдельного переключения D53 использовать текущие Stage 2/3 источники и действующие правила readback; [Runbook](../../../Collaborator/02-research/research-automation-runbook.md).
+
+**D57 (AGREED):** единый Network Contribution D38; Discovery предварительно, Research уточняет, Stage 3 наследует. Сохранять историю и версии снимков, не пересчитывать исторический Dashboard по новой логике. До миграции D53 действующие потребители неизменны. [Runbook](../../../Collaborator/02-research/research-automation-runbook.md).
