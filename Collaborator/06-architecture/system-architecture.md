@@ -23,3 +23,5 @@ flowchart TD
 
 ## Сквозное требование AI Evaluation (D51, AGREED)
 Проектировать AI-компоненты, детерминированную логику и их взаимодействие с проверяемыми контрактами и возможностью воспроизводимой оценки версий по [AI Evaluation Framework](../04-ai/ai-evaluation.md). Независимая оценка отделена от операционного QA и продукта; фиксация benchmark заранее, изоляция holdout, критические стоп-сигналы и версионирование результатов обязательны в дальнейшем развитии. Физическое размещение, хранилище, runner, CI, judge, release-процессы и провайдеры Eval OPEN; D51 не утверждает новый production-сервис или стек и не расширяет Sprint 1.
+
+**D54/D55 (AGREED, граница целевого workflow):** В AI-02 учесть общий версионированный Review и разделение QA/owner/Evals по [Decision Log](../09-decisions/decision-log.md). Целевой интерфейс Google Sheets — согласованное операционное направление D55, не production runtime и не физическая миграция; [Research Runbook](../02-research/research-automation-runbook.md).
