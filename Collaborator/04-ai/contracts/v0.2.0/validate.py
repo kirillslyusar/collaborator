@@ -44,6 +44,7 @@ def context(c,version,check_snapshot=True):
         require(a["project_id"] in ps and a["origin"]==ps[a["project_id"]]["origin"],"CLAIM_PROJECT")
         qa(a["qa"]); refs(a["evidence_ids"],es,"CLAIM_EVIDENCE_FK")
         require(all(es[e]["claim_id"]==a["claim_id"] for e in a["evidence_ids"]),"WRONG_CLAIM_EVIDENCE")
+        require(set(a["evidence_ids"])=={e["evidence_id"] for e in es.values() if e["claim_id"]==a["claim_id"]},"CLAIM_EVIDENCE_SCOPE")
         require((a["nature"]=="synthetic")==(a["origin"]=="synthetic") or a["nature"] in ("hypothesis","user_statement"),"CLAIM_NATURE")
         if a["verification"]=="verified":
             require(any(es[i]["relation"]=="supports" and es[i]["checked_at"] for i in a["evidence_ids"]),"MISSING_CHECKED_SUPPORT")
@@ -163,14 +164,17 @@ def validate_exchange(req,res,prior=None):
         if name in ("matching","ideation") and i["mode"]=="intent_based":
             needed=[i["requester_id"]] if name=="matching" else participants
             if not all(any(t["project_id"]==pid and t["state"]=="declared" for t in i["context"]["intents"]) for pid in needed): require(res["status"]=="needs_input","MISSING_INTENT")
-    if res["status"]!="ok": return
+    if res["status"]!="ok":
+        refs(res["evidence"],es,"RESULT_EVIDENCE")
+        return
     o=res["result"]
     require(not any(x["severity"]=="critical" for x in res["warnings"]) or name=="validation" and o["verdict"]=="reject","CRITICAL_OUTPUT")
     if name=="research":
         require(o["project_id"]==i["project_id"] and o["stage"]==i["stage"],"RESEARCH_SCOPE")
         pp,cc,ee=context(o["context"],v,False); require(set(pp)=={i["project_id"]},"RESEARCH_OUTPUT_SCOPE")
         require(all(p["gate"]["review"]["decision"]=="pending" and p["gate"]["review"]["actor"]=="none" and p["gate"]["review"]["stage"]==i["stage"] and p["gate"]["review"]["project_id"]==p["project_id"] for p in pp.values()),"AI_OWNER_APPROVAL")
-        require(o["qa"]["status"]==pp[i["project_id"]]["qa"]["status"],"RESEARCH_QA_MISMATCH")
+        require(all(p["gate"]["review"]["subject_version"]==p["snapshot_id"] and p["gate"]["technical_equivalence"] is None for p in pp.values()),"REVIEW_VERSION")
+        require(o["qa"]==pp[i["project_id"]]["qa"],"RESEARCH_QA_MISMATCH")
         qa(o["qa"]); refs(res["evidence"],ee,"RESULT_EVIDENCE")
         for r in o["review_items"]:
             require(r["project_id"]==i["project_id"] and r["stage"]==i["stage"] and r["subject_version"]==pp[i["project_id"]]["snapshot_id"],"REVIEW_VERSION")
