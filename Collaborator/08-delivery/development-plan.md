@@ -1,13 +1,13 @@
 # Дорожная карта Collaborator
 
-Актуализация 15.12.2026. Дорожная карта — PROPOSED в части будущих фаз; Sprint 1 и ограничения D40, D41–D49 действуют. Источник статусов задач — [GitHub Issues](https://github.com/kirillslyusar/collaborator/issues) и [Project](https://github.com/users/kirillslyusar/projects/1). Сроки и production стек не утверждены.
+Актуализация 18.12.2026. Дорожная карта — PROPOSED в части будущих фаз; Sprint 1 и ограничения D40, D41–D49 действуют. Источник статусов задач — [GitHub Issues](https://github.com/kirillslyusar/collaborator/issues) и [Project](https://github.com/users/kirillslyusar/projects/1). Сроки и production стек не утверждены.
 
-## Фаза 1. Research & Network Intelligence — текущая
+## Фаза 1. Research & Network Intelligence — пилот принят
 Цель: доказательные, расширяемые профили и функционально разнообразная сеть для offline экспериментов.
-AI-01 [#1](https://github.com/kirillslyusar/collaborator/issues/1): Discovery → Research → Structured Profiles, аудит сети и Discovery Brief. Dashboard и 19 текущих профилей приняты 15.12.2026. До закрытия сверить критерий 20 профилей, выполнение контролируемого теста Brief → Stage 1 и остаточные QA-ограничения. Приёмка не заменяет доказательную QA.
+AI-01 [#1](https://github.com/kirillslyusar/collaborator/issues/1): Discovery → Research → Structured Profiles, аудит сети и Discovery Brief. Пилот принят D52: 19 профилей вместо первоначальных 20, Dashboard и тестовая партия 10+10. Остаточная QA и ограничения частичной функциональной проверки сохранены; приёмка не заменяет доказательную QA.
 Автономный Research Automation [#6](https://github.com/kirillslyusar/collaborator/issues/6) отложен; текущий workflow выполняется по явным командам.
 
-## Фаза 2. Offline AI Collaboration Engine — оставшаяся часть Sprint 1
+## Фаза 2. Offline AI Collaboration Engine — текущая часть Sprint 1
 | Issue | Результат | Зависимости |
 |---|---|---|
 | AI-02 / #2 | Машинно-проверяемые контракты Research, Matching, Ideation, Validation; примеры и негативные тесты | AI-01 для fixtures; возможна параллельная подготовка |
