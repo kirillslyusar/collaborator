@@ -49,3 +49,7 @@ See [implementation-notes.md](implementation-notes.md) for the read-only AI-02 r
 ## MB-05.5 — ranking (REVIEW)
 
 [Implementation notes](implementation-notes.md): defensive scoring, deterministic ranks/bands, coefficient breakdown and run fingerprints. 46 test methods PASS; 30 dev vectors without skips; 77 AI-02 tests PASS. Existing weights unchanged. Noncompetition soft numeric policy and empirical effectiveness remain OPEN; MB-05.6 next.
+
+## MB-05.6 — strict response / reporting (REVIEW)
+
+`python matching_output.py <request.json> <new_output_directory>` produces validated AI-02 response.json, diagnostics.json and matching-report.csv. See [implementation notes](implementation-notes.md) and [synthetic sample](examples/synthetic-mb05-6/). 59/59 Matching test methods and 77/77 contract tests PASS. No actual user actions or real-profile runs. Next MB-06.

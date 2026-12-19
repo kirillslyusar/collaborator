@@ -1,4 +1,4 @@
-"""Offline diagnostics on strict AI-02 requests. Strict response/CSV in MB-05.6."""
+"""Offline scoring diagnostics; matching_output.run_matching builds the AI-02 exchange."""
 from data_adapter import Snapshot
 from constraints import disposition, evaluate
 from relation_resolver import resolve
@@ -11,7 +11,10 @@ def match(request):
     """Only validated, evidence-backed requests; no arbitrary pairs/score input.
     Invalid contract requests raise validation errors; MB-05.6 owns envelope mapping.
     """
-    snapshot = Snapshot(request)
+    return _match_snapshot(Snapshot(request))
+
+
+def _match_snapshot(snapshot):
     a = snapshot.requester
     result = {"algorithm_version": CONFIG["version"], "run_id": snapshot.request["run_id"],
               "snapshot_id": snapshot.context["snapshot_id"], "mode": snapshot.mode,

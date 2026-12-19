@@ -8,7 +8,7 @@ CONTRACT = ROOT.parents[1] / "contracts" / "v0.2.0"
 CONFIG_NAMES = ("scoring-config.json", "goal-format-matrix.json", "dictionaries.json",
                 "tag-classification.json", "attribute-relations.json")
 CODE_NAMES = ("data_adapter.py", "constraints.py", "relation_resolver.py", "fit_calculator.py",
-              "scoring.py", "matching_engine.py", "provenance.py")
+              "scoring.py", "matching_engine.py", "matching_output.py", "provenance.py")
 
 
 def digest(data):

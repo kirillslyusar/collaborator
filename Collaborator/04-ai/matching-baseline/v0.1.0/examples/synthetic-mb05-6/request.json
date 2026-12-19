@@ -1,0 +1,452 @@
+{
+  "component": "matching",
+  "run_id": "synthetic-mb05-6-demo-v1",
+  "version": {
+    "schema_version": "0.2.0",
+    "input_snapshot_id": "fixture-context-v1",
+    "algorithm_version": "0.1.0",
+    "model_id": null,
+    "model_version": null,
+    "prompt_version": null,
+    "execution_mode": "deterministic",
+    "dataset_mode": "synthetic",
+    "taxonomy_version": "fixture-taxonomy-v1",
+    "segment_version": "fixture-segments-v1"
+  },
+  "message_type": "request",
+  "input": {
+    "context": {
+      "snapshot_id": "fixture-context-v1",
+      "profiles": [
+        {
+          "project_id": "SYN-A",
+          "snapshot_id": "fixture-profile-A",
+          "origin": "synthetic",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "gate": {
+            "review": {
+              "review_id": "fixture-review-SYN-A",
+              "project_id": "SYN-A",
+              "stage": "structured_profiles",
+              "subject_version": "fixture-profile-A",
+              "decision": "approved",
+              "reviewed_at": "2026-12-18T00:00:00Z",
+              "comment": null,
+              "actor": "owner"
+            },
+            "current_version": "fixture-profile-A",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "fixture-claim-A",
+            "test-claim-3",
+            "test-claim-5"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "SYN-B",
+          "snapshot_id": "fixture-profile-B",
+          "origin": "synthetic",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "gate": {
+            "review": {
+              "review_id": "fixture-review-SYN-B",
+              "project_id": "SYN-B",
+              "stage": "structured_profiles",
+              "subject_version": "fixture-profile-B",
+              "decision": "approved",
+              "reviewed_at": "2026-12-18T00:00:00Z",
+              "comment": null,
+              "actor": "owner"
+            },
+            "current_version": "fixture-profile-B",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "fixture-claim-B",
+            "test-claim-4"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "SYN-C",
+          "snapshot_id": "fixture-profile-B-SYN-C",
+          "origin": "synthetic",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "gate": {
+            "review": {
+              "review_id": "fixture-review-SYN-B-SYN-C",
+              "project_id": "SYN-C",
+              "stage": "structured_profiles",
+              "subject_version": "fixture-profile-B-SYN-C",
+              "decision": "approved",
+              "reviewed_at": "2026-12-18T00:00:00Z",
+              "comment": null,
+              "actor": "owner"
+            },
+            "current_version": "fixture-profile-B-SYN-C",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "fixture-claim-B-SYN-C"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "fixture-claim-A",
+          "project_id": "SYN-A",
+          "kind": "resource",
+          "code": "fixture:resource",
+          "label": "Fictional resource A",
+          "value": "synthetic resource A",
+          "knowledge": "known",
+          "nature": "synthetic",
+          "origin": "synthetic",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "fixture-evidence-A"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [],
+          "legacy_status": null,
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "fixture-claim-B",
+          "project_id": "SYN-B",
+          "kind": "resource",
+          "code": "fixture:resource",
+          "label": "Fictional resource B",
+          "value": "synthetic resource B",
+          "knowledge": "known",
+          "nature": "synthetic",
+          "origin": "synthetic",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "fixture-evidence-B"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [],
+          "legacy_status": null,
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "fixture-claim-B-SYN-C",
+          "project_id": "SYN-C",
+          "kind": "resource",
+          "code": "fixture:resource",
+          "label": "Fictional resource B",
+          "value": "synthetic resource B",
+          "knowledge": "known",
+          "nature": "synthetic",
+          "origin": "synthetic",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "fixture-evidence-B-SYN-C"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [],
+          "legacy_status": null,
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "test-claim-3",
+          "project_id": "SYN-A",
+          "kind": "product",
+          "code": "product:cosmetics",
+          "label": "test-claim-3",
+          "value": "product:cosmetics",
+          "knowledge": "known",
+          "nature": "synthetic",
+          "origin": "synthetic",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "test-evidence-3"
+          ],
+          "partner_availability": "not_applicable",
+          "availability_claim_id": null,
+          "constraints": [],
+          "legacy_status": null,
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "test-claim-4",
+          "project_id": "SYN-B",
+          "kind": "product",
+          "code": "product:designer_jewelry",
+          "label": "test-claim-4",
+          "value": "product:designer_jewelry",
+          "knowledge": "known",
+          "nature": "synthetic",
+          "origin": "synthetic",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "test-evidence-4"
+          ],
+          "partner_availability": "not_applicable",
+          "availability_claim_id": null,
+          "constraints": [],
+          "legacy_status": null,
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "test-claim-5",
+          "project_id": "SYN-A",
+          "kind": "description",
+          "code": null,
+          "label": "test-claim-5",
+          "value": {
+            "matching_observation": {
+              "participants": [
+                "SYN-A",
+                "SYN-B"
+              ],
+              "predicate": "condition",
+              "subject": "REL-001:gift_set:0",
+              "owner": "SYN-A",
+              "value": "met"
+            }
+          },
+          "knowledge": "known",
+          "nature": "synthetic",
+          "origin": "synthetic",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "test-evidence-5"
+          ],
+          "partner_availability": "not_applicable",
+          "availability_claim_id": null,
+          "constraints": [],
+          "legacy_status": null,
+          "taxonomy_proposal_id": null
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "fixture-source-A",
+          "origin": "synthetic",
+          "type": "synthetic_fixture",
+          "uri": "urn:fixture:A",
+          "name": "Fictional fixture"
+        },
+        {
+          "source_id": "fixture-source-B",
+          "origin": "synthetic",
+          "type": "synthetic_fixture",
+          "uri": "urn:fixture:B",
+          "name": "Fictional fixture"
+        },
+        {
+          "source_id": "fixture-source-B-SYN-C",
+          "origin": "synthetic",
+          "type": "synthetic_fixture",
+          "uri": "urn:fixture:B",
+          "name": "Fictional fixture"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "fixture-evidence-A",
+          "claim_id": "fixture-claim-A",
+          "project_id": "SYN-A",
+          "source_id": "fixture-source-A",
+          "locator": "fixture row A",
+          "relation": "supports",
+          "observed_at": "2026-12-18T00:00:00Z",
+          "checked_at": "2026-12-18T00:00:00Z",
+          "legacy_status": null,
+          "limitations": [
+            "Synthetic"
+          ]
+        },
+        {
+          "evidence_id": "fixture-evidence-B",
+          "claim_id": "fixture-claim-B",
+          "project_id": "SYN-B",
+          "source_id": "fixture-source-B",
+          "locator": "fixture row B",
+          "relation": "supports",
+          "observed_at": "2026-12-18T00:00:00Z",
+          "checked_at": "2026-12-18T00:00:00Z",
+          "legacy_status": null,
+          "limitations": [
+            "Synthetic"
+          ]
+        },
+        {
+          "evidence_id": "fixture-evidence-B-SYN-C",
+          "claim_id": "fixture-claim-B-SYN-C",
+          "project_id": "SYN-C",
+          "source_id": "fixture-source-B-SYN-C",
+          "locator": "fixture row B",
+          "relation": "supports",
+          "observed_at": "2026-12-18T00:00:00Z",
+          "checked_at": "2026-12-18T00:00:00Z",
+          "legacy_status": null,
+          "limitations": [
+            "Synthetic"
+          ]
+        },
+        {
+          "evidence_id": "test-evidence-3",
+          "claim_id": "test-claim-3",
+          "project_id": "SYN-A",
+          "source_id": "fixture-source-A",
+          "locator": "fixture row A",
+          "relation": "supports",
+          "observed_at": "2026-12-18T00:00:00Z",
+          "checked_at": "2026-12-18T00:00:00Z",
+          "legacy_status": null,
+          "limitations": [
+            "Synthetic"
+          ]
+        },
+        {
+          "evidence_id": "test-evidence-4",
+          "claim_id": "test-claim-4",
+          "project_id": "SYN-B",
+          "source_id": "fixture-source-B",
+          "locator": "fixture row B",
+          "relation": "supports",
+          "observed_at": "2026-12-18T00:00:00Z",
+          "checked_at": "2026-12-18T00:00:00Z",
+          "legacy_status": null,
+          "limitations": [
+            "Synthetic"
+          ]
+        },
+        {
+          "evidence_id": "test-evidence-5",
+          "claim_id": "test-claim-5",
+          "project_id": "SYN-A",
+          "source_id": "fixture-source-A",
+          "locator": "fixture row A",
+          "relation": "supports",
+          "observed_at": "2026-12-18T00:00:00Z",
+          "checked_at": "2026-12-18T00:00:00Z",
+          "legacy_status": null,
+          "limitations": [
+            "Synthetic"
+          ]
+        }
+      ],
+      "network_assessments": [],
+      "intents": [
+        {
+          "intent_id": "test-intent-0",
+          "project_id": "SYN-A",
+          "origin": "synthetic",
+          "source_ref": "fixture-source-A",
+          "goal": "awareness",
+          "state": "declared"
+        }
+      ],
+      "interests": [],
+      "preferences": [
+        {
+          "preference_id": "test-preference-0",
+          "project_id": "SYN-A",
+          "origin": "synthetic",
+          "source_ref": "fixture-source-A",
+          "description": "format:gift_set"
+        }
+      ],
+      "constraints": [],
+      "behavior_events": [],
+      "behavior_inferences": [],
+      "taxonomy_entries": [
+        {
+          "kind": "resource",
+          "code": "fixture:resource",
+          "status": "pilot"
+        },
+        {
+          "kind": "product",
+          "code": "product:cosmetics",
+          "status": "pilot"
+        },
+        {
+          "kind": "product",
+          "code": "product:designer_jewelry",
+          "status": "pilot"
+        }
+      ],
+      "segment_codes": []
+    },
+    "requester_id": "SYN-A",
+    "candidate_ids": [
+      "SYN-B",
+      "SYN-C"
+    ],
+    "mode": "intent_based"
+  }
+}

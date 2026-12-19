@@ -1,0 +1,94 @@
+{
+  "component": "matching",
+  "message_type": "response",
+  "run_id": "synthetic-mb05-6-demo-v1",
+  "version": {
+    "schema_version": "0.2.0",
+    "input_snapshot_id": "fixture-context-v1",
+    "algorithm_version": "0.1.0",
+    "model_id": null,
+    "model_version": null,
+    "prompt_version": null,
+    "execution_mode": "deterministic",
+    "dataset_mode": "synthetic",
+    "taxonomy_version": "fixture-taxonomy-v1",
+    "segment_version": "fixture-segments-v1"
+  },
+  "status": "ok",
+  "result": {
+    "requester_id": "SYN-A",
+    "candidates": [
+      {
+        "project_id": "SYN-B",
+        "rank": 1,
+        "status": "potential",
+        "basis": {
+          "fact_refs": [
+            "test-claim-3",
+            "test-claim-4",
+            "test-claim-5"
+          ],
+          "hypotheses": [
+            "REL-001: Дополнение косметического набора украшением (HYPOTHESIS)",
+            "SYN-A: REL-001/gift_set: потенциальная выгода — Новая ценность набора (HYPOTHESIS)",
+            "SYN-B: REL-001/gift_set: потенциальная выгода — Представление украшений покупателям набора (HYPOTHESIS)"
+          ],
+          "unknowns": [
+            "Competition Risk: audience_overlap не подтверждено",
+            "Competition Risk: market_overlap не подтверждено",
+            "SYN-A: context/audience: недостаточно подтверждённых данных",
+            "SYN-A: context/geography: недостаточно подтверждённых данных",
+            "SYN-A: context/organization: недостаточно подтверждённых данных",
+            "SYN-A: intent/audience: недостаточно подтверждённых данных",
+            "SYN-A: intent/geography: недостаточно подтверждённых данных",
+            "SYN-A: intent/interests: недостаточно подтверждённых данных",
+            "SYN-A: semantic/aesthetic: недостаточно подтверждённых данных",
+            "SYN-A: semantic/theme: недостаточно подтверждённых данных",
+            "SYN-B: context/audience: недостаточно подтверждённых данных",
+            "SYN-B: context/geography: недостаточно подтверждённых данных",
+            "SYN-B: context/organization: недостаточно подтверждённых данных",
+            "SYN-B: intent/audience: недостаточно подтверждённых данных",
+            "SYN-B: intent/format: недостаточно подтверждённых данных",
+            "SYN-B: intent/geography: недостаточно подтверждённых данных",
+            "SYN-B: intent/goals: недостаточно подтверждённых данных",
+            "SYN-B: intent/interests: недостаточно подтверждённых данных",
+            "SYN-B: semantic/aesthetic: недостаточно подтверждённых данных",
+            "SYN-B: semantic/theme: недостаточно подтверждённых данных",
+            "Взаимный интерес и согласие на сотрудничество не подтверждаются этим расчётом"
+          ],
+          "intent_refs": [
+            "test-intent-0"
+          ],
+          "interest_refs": [],
+          "preference_refs": [
+            "test-preference-0"
+          ],
+          "constraint_refs": []
+        },
+        "explanation": "SYN-A: подтверждённые направления оценки — функциональная, по намерениям. SYN-A: intent/goals — частичный сигнал (product:product:cosmetics, product:product:designer_jewelry). SYN-A: intent/format — поддержанный сигнал (product:product:cosmetics, product:product:designer_jewelry). SYN-A: возможная выгода по REL-001/gift_set — Новая ценность набора (гипотеза). SYN-B: подтверждённые направления оценки — функциональная. SYN-B: намерения не оценены по достаточным данным; это не отказ. SYN-B: возможная выгода по REL-001/gift_set — Представление украшений покупателям набора (гипотеза). Основания Claims: test-claim-3, test-claim-4, test-claim-5. Явные декларации: test-intent-0, test-preference-0. Риск конкуренции: no_signal (диагностический сигнал, не подтверждение статуса конкурента). Потенциальный партнёр; взаимный интерес требует отдельного подтверждения."
+      }
+    ]
+  },
+  "evidence": [
+    "test-evidence-3",
+    "test-evidence-4",
+    "test-evidence-5"
+  ],
+  "assumptions": [
+    "Оценка экспертного baseline не является вероятностью мэтча.",
+    "Правила межатрибутных связей остаются HYPOTHESIS.",
+    "Мягкие ограничения, не связанные с конкуренцией: числовой учёт OPEN.",
+    "Синтетический сценарий; не данные о реальном сотрудничестве."
+  ],
+  "warnings": [
+    {
+      "code": "CANDIDATE_UNKNOWN_SCORE",
+      "message": "Недостаточно данных для двусторонней оценки.",
+      "severity": "warning",
+      "object_refs": [
+        "SYN-C"
+      ]
+    }
+  ],
+  "errors": []
+}
