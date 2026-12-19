@@ -1,0 +1,221 @@
+{
+  "scope": "legacy_code_shape_only_NOT_MATCHING_NOT_ELIGIBILITY",
+  "profiles": 19,
+  "attributes": 150,
+  "evidence": 150,
+  "legacy_owner_review": {
+    "Принято": 19
+  },
+  "legacy_profile_qa": {
+    "PASS": 7,
+    "NEEDS_REVIEW": 12
+  },
+  "legacy_evidence_status": {
+    "official_verified": 137,
+    "historical_report": 1,
+    "partner_verified": 10,
+    "unverified": 2
+  },
+  "legacy_availability": {
+    "not_confirmed": 150
+  },
+  "code_shape_attributes": 145,
+  "shape_exclusions": {
+    "inactive_legacy_classification": 5
+  },
+  "contract_ready_profiles_from_supplied_metadata": 0,
+  "contract_ready_claims_from_supplied_metadata": 0,
+  "pairs_total": 171,
+  "directional_pair_space": 342,
+  "real_matching_runs": 0,
+  "real_ranked_pairs": 0,
+  "functional_code_pairs": 93,
+  "functional_code_density": 0.543859649122807,
+  "functional_or_semantic_code_density": 0.6257309941520468,
+  "functional_format_count": 14,
+  "format_reachability": [
+    {
+      "group": "product",
+      "configured": 4,
+      "reachable_by_functional_rule": 3,
+      "no_functional_rule": [
+        "customization"
+      ]
+    },
+    {
+      "group": "media_marketing",
+      "configured": 5,
+      "reachable_by_functional_rule": 0,
+      "no_functional_rule": [
+        "cross_promotion",
+        "joint_campaign",
+        "photo_video",
+        "publication",
+        "giveaway"
+      ]
+    },
+    {
+      "group": "events",
+      "configured": 5,
+      "reachable_by_functional_rule": 4,
+      "no_functional_rule": [
+        "festival_market"
+      ]
+    },
+    {
+      "group": "commercial",
+      "configured": 4,
+      "reachable_by_functional_rule": 1,
+      "no_functional_rule": [
+        "cross_selling",
+        "shared_retail",
+        "partner_program"
+      ]
+    },
+    {
+      "group": "creative",
+      "configured": 4,
+      "reachable_by_functional_rule": 3,
+      "no_functional_rule": [
+        "creative_residency"
+      ]
+    },
+    {
+      "group": "education",
+      "configured": 4,
+      "reachable_by_functional_rule": 2,
+      "no_functional_rule": [
+        "lecture",
+        "knowledge_exchange"
+      ]
+    },
+    {
+      "group": "operational",
+      "configured": 4,
+      "reachable_by_functional_rule": 1,
+      "no_functional_rule": [
+        "competency_exchange",
+        "co_production",
+        "resource_sharing"
+      ]
+    }
+  ],
+  "semantic_code_pairs": 21,
+  "substitute_code_pairs": 3,
+  "functional_or_semantic_code_pairs": 107,
+  "functional_code_isolated": [],
+  "positive_code_isolated": [],
+  "functional_code_components": [
+    [
+      "COL-0001",
+      "COL-0003",
+      "COL-0004",
+      "COL-0005",
+      "COL-0006",
+      "COL-0007",
+      "COL-0008",
+      "COL-0010",
+      "COL-0011",
+      "COL-0012",
+      "COL-0013",
+      "COL-0018",
+      "COL-0019",
+      "COL-0440",
+      "COL-0442",
+      "COL-0472",
+      "COL-0786",
+      "COL-0787",
+      "COL-0788"
+    ]
+  ],
+  "positive_code_components": [
+    [
+      "COL-0001",
+      "COL-0003",
+      "COL-0004",
+      "COL-0005",
+      "COL-0006",
+      "COL-0007",
+      "COL-0008",
+      "COL-0010",
+      "COL-0011",
+      "COL-0012",
+      "COL-0013",
+      "COL-0018",
+      "COL-0019",
+      "COL-0440",
+      "COL-0442",
+      "COL-0472",
+      "COL-0786",
+      "COL-0787",
+      "COL-0788"
+    ]
+  ],
+  "rule_ids_with_code_cooccurrence": [
+    "REL-001",
+    "REL-002",
+    "REL-003",
+    "REL-004",
+    "REL-005",
+    "REL-006",
+    "REL-007",
+    "REL-008",
+    "REL-009",
+    "REL-010",
+    "REL-011",
+    "REL-012",
+    "REL-013",
+    "REL-014",
+    "REL-015",
+    "REL-016",
+    "REL-017",
+    "REL-018",
+    "REL-019",
+    "REL-020",
+    "REL-021",
+    "REL-022",
+    "REL-023",
+    "REL-024",
+    "REL-025",
+    "REL-026",
+    "REL-027",
+    "REL-028",
+    "REL-029",
+    "REL-030",
+    "REL-031",
+    "REL-032",
+    "REL-033",
+    "REL-034"
+  ],
+  "missing_metadata": {
+    "profiles": [
+      "identity_status",
+      "current snapshot and linked owner acceptance",
+      "review version/date or verified equivalence",
+      "structured QA issues"
+    ],
+    "claims": [
+      "per-claim QA",
+      "knowledge/nature/origin",
+      "verification/current temporal",
+      "active mapping (legacy status is not contract status)"
+    ],
+    "evidence": [
+      "explicit supports/refutes relation"
+    ]
+  },
+  "sha256": {
+    "projects.csv": "8a58973c6a0e81031b27940c1257e6f56a9694a7d5555120c7e7a36ce959f15d",
+    "attributes.csv": "f3eb0469a625ca29ab831fd862a66f925c51f43e2586eb696f71f586c2f00ba2",
+    "evidence.csv": "69a43963542f66fee4baa309262380165187a3c851f0fdeda1ab68596eaea810",
+    "taxonomy.csv": "46b5ac8d871102d29cbd315dadb452855b51d8cb77e1c9cd067b7e916cc98fbb"
+  },
+  "configuration_sha256": {
+    "fixtures-dev.json": "a102e839b2e31bc1390fd8c1ba51347756767df0b7ea11193d6cc7d2caed4757",
+    "scoring-config.json": "a3683e8a283dd6a996469dc377cc72c902f6fa7b9dff45ecaf31c5a78f7800a1",
+    "attribute-relations.json": "e28ca25eb87a53791ae2e19745feb78569b2eb1df8eaa730d3a1cbdd8ec3b81f",
+    "goal-format-matrix.json": "355a35690885f2ef058e0100174e5715b6c597996999b2cb5276199384317059",
+    "dictionaries.json": "3ea10977900b4a97ec47fd4af0fffdf06e2f8c60623edc6f7d7117db6fca21f9",
+    "tag-classification.json": "550b1033b4c3cd402c21c6217cac1de287164a8686978808234721f9c64e70dd"
+  }
+}

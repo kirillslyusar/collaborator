@@ -70,3 +70,7 @@ Local output artifacts:
 CLI from this directory: `python matching_output.py <request.json> <new_output_directory>` (new directory only, no overwrite). Example input and actual outputs: [synthetic sample](examples/synthetic-mb05-6/). Synthetic example has one ranked candidate and one unknown candidate; not real brands or independent Evals.
 
 Verification: 59/59 unittest methods PASS (13 new output tests; 30 dev vectors executed), 77/77 unchanged AI-02 tests PASS; validate_config PASS. Tests cover ranked exchange and checked evidence, declared references and rank order, mixed states, unknown/empty/excluded candidates, missing intent, invalid requests, failure closed, CSV safety and file readback/no overwrite. No real-data runs. Q03 soft policy/effectiveness and real-data mapping remain OPEN; Q17 independent evaluation OPEN. Next MB-06 testing/analysis, owner review before close.
+
+## MB-06 — developer replay + real readiness (REVIEW/BLOCKED)
+
+See [MB-06 report](reports/mb06-dev-v0.1.0/README.md). 60/60 test methods incl. 30 vector replay, 77/77 AI-02; structural inventory 171 pairs, 93 with functional code co-occurrence, not eligible matching output. Only 14/30 formats have functional rules (media 0/5). Real ranking blocked by legacy metadata, no scores fabricated. D70 accepts MB-R01–R04; no weight changes. Independent Evals not conducted; Q03/Q17 OPEN.

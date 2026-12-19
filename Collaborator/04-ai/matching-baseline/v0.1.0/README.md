@@ -53,3 +53,7 @@ See [implementation-notes.md](implementation-notes.md) for the read-only AI-02 r
 ## MB-05.6 — strict response / reporting (REVIEW)
 
 `python matching_output.py <request.json> <new_output_directory>` produces validated AI-02 response.json, diagnostics.json and matching-report.csv. See [implementation notes](implementation-notes.md) and [synthetic sample](examples/synthetic-mb05-6/). 59/59 Matching test methods and 77/77 contract tests PASS. No actual user actions or real-profile runs. Next MB-06.
+
+## MB-06 — verification / readiness
+
+[Report and artifacts](reports/mb06-dev-v0.1.0/README.md): 60 developer test methods including all 30 replay outcomes, 77 contract tests, real-data readiness and non-ranked code-shape inventory. MB-06.2 real run BLOCKED by missing contractual metadata; no actual matches or ranks. Format coverage 14/30 (media 0/5), needs review. Issue open.

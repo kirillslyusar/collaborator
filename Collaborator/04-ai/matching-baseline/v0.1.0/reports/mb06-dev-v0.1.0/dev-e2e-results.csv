@@ -1,0 +1,31 @@
+case_id,group,result,response_status,candidate_state,rank_score,note
+F1,functional,PASS,ok,potential,64.0,direct end-to-end replay
+F2,functional,PASS,ok,potential,64.0,direct end-to-end replay
+F3,functional,PASS,ok,potential,64.0,direct end-to-end replay
+F4,functional,PASS,ok,potential,64.0,direct end-to-end replay
+F5,functional,PASS,needs_input,unknown,,direct end-to-end replay
+F6,functional,PASS,needs_input,unknown,,direct end-to-end replay
+I1,intent,PASS,ok,potential,57.570093457943926,direct end-to-end replay
+I2,intent,PASS,ok,potential,57.570093457943926,direct end-to-end replay
+I3,intent,PASS,ok,potential,53.46733668341708,direct end-to-end replay
+I4,intent,PASS,needs_input,unknown,,"matrix-only score verified; no configured reachable functional format, runtime unknown"
+I5,intent,PASS,needs_input,unknown,,"matrix-only score verified; no configured reachable functional format, runtime unknown"
+I6,intent,PASS,needs_input,unknown,,"matrix-only score verified; no configured reachable functional format, runtime unknown"
+S1,semantic,PASS,ok,potential,35.25,direct end-to-end replay
+S2,semantic,PASS,ok,potential,58.75,direct end-to-end replay
+S3,semantic,PASS,needs_input,unknown,,direct end-to-end replay
+C1,context,PASS,ok,potential,52.625,direct end-to-end replay
+C2,context,PASS,ok,potential,26.3125,direct end-to-end replay
+C3,context,PASS,ok,potential,0.0,direct end-to-end replay
+R1,constraints_risk,PASS,ok,excluded,,direct end-to-end replay
+R2,constraints_risk,PASS,ok,potential,57.6,direct end-to-end replay
+R3,constraints_risk,PASS,ok,potential,48.0,direct end-to-end replay
+R4,constraints_risk,PASS,ok,potential,32.0,direct end-to-end replay
+U1,unknown,PASS,needs_input,unknown,,"one directional known, the other unknown; numeric vector verified by existing primitive tests"
+U2,unknown,PASS,needs_input,unknown,,direct end-to-end replay
+U3,unknown,PASS,ok,potential,64.0,direct end-to-end replay
+U4,unknown,PASS,needs_input,unknown,,direct end-to-end replay
+E1,edge,PASS,rejected_request,,,AI-02 rejects before output
+E2,edge,PASS,rejected_request,,,AI-02 rejects before output
+E3,edge,PASS,rejected_request,,,AI-02 rejects before output
+E4,edge,PASS,rejected_request,,,AI-02 rejects before output; E4 maps legacy unavailable to blocked gate
