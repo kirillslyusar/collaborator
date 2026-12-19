@@ -98,6 +98,9 @@ def main():
     d,t,r = [read_json(BASE / n) for n in ("dictionaries.json","tag-classification.json","attribute-relations.json")]
     taxonomy, projects, attrs, evidence = [read_csv(n) for n in ("taxonomy.csv","projects.csv","attributes.csv","evidence.csv")]
     reusable = validate(d,t,r,taxonomy)
+    from scoring import validate_scoring_config
+    validate_scoring_config(read_json(BASE / "scoring-config.json"),
+                            read_json(BASE / "goal-format-matrix.json"), d)
     pids = unique(p["project_id"] for p in projects)
     assert len(pids) == 19
     unique(a["attribute_id"] for a in attrs)
@@ -142,7 +145,7 @@ def main():
         except AssertionError:
             continue
         raise AssertionError("Corruption was accepted")
-    print("PASS: structural configuration and source references")
+    print("PASS: structural configuration, scoring matrix and source references")
     print("taxonomy",len(taxonomy),"reusable",len(reusable),"tags",len(t["tags"]),"selectable",sum(x["selectable_as_interest"] for x in t["tags"]))
     print("profiles",len(projects),"QA",dict(Counter(p["classification_qa_status"] for p in projects)),"attributes",len(attrs),"evidence",len(evidence))
     print("relations",len(r["relations"]),dict(Counter(x["type"] for x in r["relations"])))

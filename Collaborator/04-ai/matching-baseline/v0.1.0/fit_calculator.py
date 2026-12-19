@@ -1,13 +1,13 @@
 """MB-05.4: compute directional Fit from scoped admissible evidence, not supplied scores."""
 import json
 from pathlib import Path
-from scoring import CONFIG, RELATIONS, goal_score
+from scoring import CONFIG, RELATIONS, goal_score, weighted_covered
 from constraints import DICTIONARIES, formats_for
 
 _TAGS = json.loads((Path(__file__).parent / "tag-classification.json").read_text(encoding="utf-8"))
 SELECTABLE = {x["code"]: x["category_id"] for x in _TAGS["tags"] if x["selectable_as_interest"]}
 GOALS = {i["id"] for g in DICTIONARIES["goals"] for i in g["items"]}
-SCALE = {"full": 100, "partial": 50, "mismatch": 0}
+SCALE = CONFIG["scale"]
 
 
 def signal(value=None, refs=(), declarations=(), rules=(), reason=None):
@@ -18,17 +18,14 @@ def signal(value=None, refs=(), declarations=(), rules=(), reason=None):
 
 def aggregate(items, weights=None):
     """Fractional coverage propagated; explicit no preference not applicable."""
-    weights = weights or [1] * len(items)
-    applicable = sum(w for w, x in zip(weights, items) if x["coverage"] is not None)
-    known = sum(w * x["coverage"] for w, x in zip(weights, items)
-                if x["coverage"] is not None and x["score"] is not None)
-    total = sum(w * x["coverage"] * x["score"] for w, x in zip(weights, items)
-                if x["coverage"] and isinstance(x["score"], (int, float)))
-    out = signal(total / known if known else None,
+    weights = [1] * len(items) if weights is None else weights
+    score, coverage = weighted_covered(weights, [x["score"] for x in items],
+                                       [x["coverage"] for x in items])
+    out = signal(score,
                  [r for x in items for r in x["fact_refs"]],
                  [r for x in items for r in x["declaration_refs"]],
                  [r for x in items for r in x["rule_ids"]])
-    out["coverage"] = known / applicable if applicable else None
+    out["coverage"] = coverage
     return out
 
 

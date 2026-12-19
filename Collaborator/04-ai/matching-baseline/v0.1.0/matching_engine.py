@@ -3,7 +3,8 @@ from data_adapter import Snapshot
 from constraints import disposition, evaluate
 from relation_resolver import resolve
 from fit_calculator import calculate
-from scoring import CONFIG, bilateral, competition, rank_score
+from scoring import CONFIG, competition, pair_scores, rank_rows
+from provenance import run_fingerprints
 
 
 def match(request):
@@ -15,7 +16,7 @@ def match(request):
     result = {"algorithm_version": CONFIG["version"], "run_id": snapshot.request["run_id"],
               "snapshot_id": snapshot.context["snapshot_id"], "mode": snapshot.mode,
               "dataset_mode": snapshot.version["dataset_mode"], "ranked": [], "diagnostics": [],
-              "status": "diagnostics_only"}
+              "status": "diagnostics_only", "provenance": run_fingerprints(snapshot.request)}
     if snapshot.mode == "intent_based" and not snapshot.declared_intents(a):
         result.update(status="needs_input", reason="MISSING_INTENT")
         return result
@@ -41,21 +42,25 @@ def match(request):
         first, second = calculate(snapshot, a, b, resolved), calculate(snapshot, b, a, resolved)
         audience, audience_refs = snapshot.observation((a, b), "audience_overlap", "", (True, False))
         market, market_refs = snapshot.observation((a, b), "market_overlap", "", (True, False))
-        risk, factor = competition(bool(resolved["substitutes"]), audience is True, market is True)
-        score = rank_score(first["score"], second["score"], first["coverage"], second["coverage"], risk)
+        risk, _ = competition(bool(resolved["substitutes"]), audience, market)
+        scores = pair_scores(first["score"], second["score"], first["coverage"], second["coverage"], risk)
         refs = sorted(set(first["fact_refs"] + second["fact_refs"] + audience_refs + market_refs
                           + [r for s in resolved["substitutes"] for r in s["fact_refs"]]
                           + [r for c in base["constraints"] for r in c["fact_refs"]]))
-        row = dict(base, a=first, b=second, compatibility=bilateral(first["score"], second["score"]),
-                   coverage=min(first["coverage"], second["coverage"]) if None not in
-                   (first["coverage"], second["coverage"]) else None,
-                   risk=risk, risk_factor=factor, risk_inputs={"substitutes_signal": bool(resolved["substitutes"]),
+        soft_checks = [c for c in base["constraints"] if not c["hard"]]
+        soft_checks += [c for s in resolved["scenarios"] if s["condition_state"] == "met"
+                        for c in s["constraints"] if not c["hard"] and c["format_id"] is not None]
+        # No new soft coefficient or tie breaker approved. Surface confirmed/unresolved
+        # soft restrictions separately instead of silently inventing a penalty.
+        soft_violations = sorted({c["constraint_id"] for c in soft_checks if c["state"] == "violated"})
+        soft_unknowns = sorted({c["constraint_id"] for c in soft_checks if c["state"] == "unknown"})
+        row = dict(base, a=first, b=second, **scores,
+                   soft_constraints={"violated_ids": soft_violations, "unknown_ids": soft_unknowns,
+                                     "numeric_policy": "OPEN_NOT_APPLIED"},
+                   risk=risk, risk_inputs={"substitutes_signal": bool(resolved["substitutes"]),
                    "audience_overlap": audience, "market_overlap": market},
-                   rank_score=score, fact_refs=refs, evidence_refs=snapshot.evidence_for(refs),
-                   state="potential" if score is not None else "unknown")
+                   fact_refs=refs, evidence_refs=snapshot.evidence_for(refs),
+                   state="potential" if scores["rank_score"] is not None else "unknown")
         result["diagnostics"].append(row)
-        if score is not None:
-            result["ranked"].append(row)
-    result["ranked"].sort(key=lambda x: (-x["rank_score"], x["project_id"]))
-    result["ranked"] = [dict(x, rank=i+1) for i, x in enumerate(result["ranked"])]
+    result["ranked"] = rank_rows(result["diagnostics"])
     return result

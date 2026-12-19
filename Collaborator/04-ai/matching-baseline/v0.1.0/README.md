@@ -45,3 +45,7 @@
 ## MB-05.1–05.4 — implementation (REVIEW)
 
 See [implementation-notes.md](implementation-notes.md) for the read-only AI-02 request adapter, scoped hard constraints, inter-attribute resolver, four directional Fits and executed local regression checks. `matching_engine.match(request)` now accepts an AI-02 request, not arbitrary normalized pairs. No strict response/CSV yet; real CSV mapping/claim QA/gates and independent Evals remain open. Technical structured evidence mapping is PROPOSED; rules remain HYPOTHESIS.
+
+## MB-05.5 — ranking (REVIEW)
+
+[Implementation notes](implementation-notes.md): defensive scoring, deterministic ranks/bands, coefficient breakdown and run fingerprints. 46 test methods PASS; 30 dev vectors without skips; 77 AI-02 tests PASS. Existing weights unchanged. Noncompetition soft numeric policy and empirical effectiveness remain OPEN; MB-05.6 next.

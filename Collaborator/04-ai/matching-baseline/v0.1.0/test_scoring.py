@@ -29,7 +29,7 @@ class TestFixtures(unittest.TestCase):
                         self.assertEqual(weighted(x["weights"],x["scores"]),(e["score"],e["coverage"]))
                     else:
                         self.assertIsNone(bilateral(x["a"],x["b"]))
-                        self.assertIsNone(rank_score(x["a"],x["b"],1,1))
+                        self.assertIsNone(rank_score(x["a"],x["b"],int(x["a"] is not None),int(x["b"] is not None)))
                 elif g=="edge":
                     if "candidate_ids" in x:
                         req = new_request()
