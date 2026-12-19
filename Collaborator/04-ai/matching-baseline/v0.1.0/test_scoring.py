@@ -1,6 +1,9 @@
 import unittest
 import json
 from scoring import ROOT, weighted, bilateral, functional, goal_score, competition, rank_score, eligible, RELATIONS
+from test_matching_pipeline import new_request, rule_case, add_claim, observe, A, B
+from matching_engine import match
+from jsonschema.exceptions import ValidationError
 
 class TestFixtures(unittest.TestCase):
     def test_dev_vectors(self):
@@ -29,10 +32,27 @@ class TestFixtures(unittest.TestCase):
                         self.assertIsNone(rank_score(x["a"],x["b"],1,1))
                 elif g=="edge":
                     if "candidate_ids" in x:
-                        self.skipTest("Deduplication requires matching engine")
+                        req = new_request()
+                        req["input"]["candidate_ids"] = [B for _ in x["candidate_ids"]]
+                        self.assertTrue(e["rejected"])
+                        with self.assertRaises((ValidationError, ValueError)):
+                            match(req)
+                        continue
                     self.assertFalse(eligible(x.get("query_id","synthetic_a"),x["candidate_id"],set(x.get("known_ids",["synthetic_a","synthetic_b"])),x.get("available",True)))
-                elif g in ("semantic","context"):
-                    self.skipTest("Fit calculator not implemented")
+                elif g == "semantic":
+                    req = new_request()
+                    if "relation_id" in x:
+                        rule_case(req, x["relation_id"], False)
+                    elif x.get("theme_state") == "exact":
+                        for pid in (A, B):
+                            add_claim(req, pid, "tag", "sector:beauty", "synthetic tag")
+                    row = match(req)["diagnostics"][0]
+                    self.assertEqual(row["a"]["fits"]["semantic"]["criteria"]["theme"]["score"], e["theme"])
+                elif g == "context":
+                    req = new_request()
+                    observe(req, "geography", "", x["geography_state"])
+                    row = match(req)["diagnostics"][0]
+                    self.assertEqual(row["a"]["fits"]["context"]["criteria"]["geography"]["score"], e["geography"])
                 else:
                     self.fail("Unknown fixture group")
 

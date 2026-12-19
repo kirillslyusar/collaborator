@@ -1,43 +1,61 @@
-"""Offline ranking on trusted normalized pair inputs, not an AI-02 adapter."""
-from scoring import CONFIG, bilateral, competition, eligible, rank_score
+"""Offline diagnostics on strict AI-02 requests. Strict response/CSV in MB-05.6."""
+from data_adapter import Snapshot
+from constraints import disposition, evaluate
+from relation_resolver import resolve
 from fit_calculator import calculate
+from scoring import CONFIG, bilateral, competition, rank_score
 
-def match(query_id, profiles, pairs, mode="exploration"):
-    if mode not in CONFIG["weights"]:
-        raise ValueError("unknown mode")
-    registry = {}
-    for profile in profiles:
-        pid = profile["project_id"]
-        if pid in registry:
-            raise ValueError("duplicate profile ID")
-        registry[pid] = profile
-    if query_id not in registry or registry[query_id].get("available") is not True:
-        raise ValueError("query not eligible")
-    ranked, diagnostics = [], []
-    seen = set()
-    for pair in pairs:
-        pid = pair["project_id"]
-        if pid in seen:
-            raise ValueError("duplicate pair ID")
-        seen.add(pid)
-        if not eligible(query_id,pid,registry,registry.get(pid,{}).get("available"),
-                        pair.get("hard_violation",False)):
-            diagnostics.append({"project_id":pid,"state":"excluded"})
+
+def match(request):
+    """Only validated, evidence-backed requests; no arbitrary pairs/score input.
+    Invalid contract requests raise validation errors; MB-05.6 owns envelope mapping.
+    """
+    snapshot = Snapshot(request)
+    a = snapshot.requester
+    result = {"algorithm_version": CONFIG["version"], "run_id": snapshot.request["run_id"],
+              "snapshot_id": snapshot.context["snapshot_id"], "mode": snapshot.mode,
+              "dataset_mode": snapshot.version["dataset_mode"], "ranked": [], "diagnostics": [],
+              "status": "diagnostics_only"}
+    if snapshot.mode == "intent_based" and not snapshot.declared_intents(a):
+        result.update(status="needs_input", reason="MISSING_INTENT")
+        return result
+    for b in snapshot.candidates:
+        base = {"project_id": b, "constraints": evaluate(snapshot, a, b),
+                "rejected_claims": {pid: snapshot.rejected_claims[pid] for pid in (a, b)}}
+        gate = disposition(base["constraints"])
+        if gate != "clear":
+            result["diagnostics"].append(dict(base, state=gate))
             continue
-        if pair.get("hard_unknown",False):
-            diagnostics.append({"project_id":pid,"state":"needs_input"})
+        resolved = resolve(snapshot, a, b)
+        base.update(resolved)
+        # Scoped hard restrictions may rule out particular formats/resources, not
+        # unrelated scenarios. Don't rank without any proven surviving scenario
+        # when such an explicit hard restriction exists.
+        scoped = [x for pid in (a, b) for x in snapshot.declarations["constraints"][pid]
+                  if x["hard"] and x["description"].partition(":")[0]
+                  in ("forbidden_formats", "resource_unavailable")]
+        if scoped and not any(s["condition_state"] == "met" for s in resolved["scenarios"]):
+            result["diagnostics"].append(dict(base, state="needs_input",
+                reason="no confirmed admissible scenario", scoped_constraint_ids=[x["constraint_id"] for x in scoped]))
             continue
-        a,b = calculate(pair["a"],mode),calculate(pair["b"],mode)
-        risk,factor = competition(**pair.get("risk",{}))
-        score = rank_score(a["score"],b["score"],a["coverage"],b["coverage"],risk)
-        row = {"project_id":pid,"a":a,"b":b,"compatibility":bilateral(a["score"],b["score"]),
-               "coverage":min(a["coverage"],b["coverage"]) if None not in (a["coverage"],b["coverage"]) else None,
-               "risk":risk,"risk_factor":factor,"rank_score":score,
-               "basis":pair.get("basis",{}),"state":"potential" if score is not None else "unknown"}
-        diagnostics.append(row)
+        first, second = calculate(snapshot, a, b, resolved), calculate(snapshot, b, a, resolved)
+        audience, audience_refs = snapshot.observation((a, b), "audience_overlap", "", (True, False))
+        market, market_refs = snapshot.observation((a, b), "market_overlap", "", (True, False))
+        risk, factor = competition(bool(resolved["substitutes"]), audience is True, market is True)
+        score = rank_score(first["score"], second["score"], first["coverage"], second["coverage"], risk)
+        refs = sorted(set(first["fact_refs"] + second["fact_refs"] + audience_refs + market_refs
+                          + [r for s in resolved["substitutes"] for r in s["fact_refs"]]
+                          + [r for c in base["constraints"] for r in c["fact_refs"]]))
+        row = dict(base, a=first, b=second, compatibility=bilateral(first["score"], second["score"]),
+                   coverage=min(first["coverage"], second["coverage"]) if None not in
+                   (first["coverage"], second["coverage"]) else None,
+                   risk=risk, risk_factor=factor, risk_inputs={"substitutes_signal": bool(resolved["substitutes"]),
+                   "audience_overlap": audience, "market_overlap": market},
+                   rank_score=score, fact_refs=refs, evidence_refs=snapshot.evidence_for(refs),
+                   state="potential" if score is not None else "unknown")
+        result["diagnostics"].append(row)
         if score is not None:
-            ranked.append(row)
-    ranked.sort(key=lambda x:(-x["rank_score"],x["project_id"]))
-    return {"algorithm_version":CONFIG["version"],"mode":mode,
-            "ranked":[dict(x,rank=i+1) for i,x in enumerate(ranked)],
-            "diagnostics":diagnostics}
+            result["ranked"].append(row)
+    result["ranked"].sort(key=lambda x: (-x["rank_score"], x["project_id"]))
+    result["ranked"] = [dict(x, rank=i+1) for i, x in enumerate(result["ranked"])]
+    return result

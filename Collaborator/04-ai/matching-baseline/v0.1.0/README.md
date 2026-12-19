@@ -41,3 +41,7 @@
 ## Приёмка владельцем — D67, 19.12.2026
 
 Наполнение MB-02.A–C и технические решения приняты. Связи остаются HYPOTHESIS; результаты проверок и ограничения выше неизменны. Следующий этап MB-03, предварительная модель согласована, детализация OPEN Q03.
+
+## MB-05.1–05.4 — implementation (REVIEW)
+
+See [implementation-notes.md](implementation-notes.md) for the read-only AI-02 request adapter, scoped hard constraints, inter-attribute resolver, four directional Fits and executed local regression checks. `matching_engine.match(request)` now accepts an AI-02 request, not arbitrary normalized pairs. No strict response/CSV yet; real CSV mapping/claim QA/gates and independent Evals remain open. Technical structured evidence mapping is PROPOSED; rules remain HYPOTHESIS.

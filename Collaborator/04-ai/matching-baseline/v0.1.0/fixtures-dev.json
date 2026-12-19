@@ -465,7 +465,7 @@
         ]
       },
       "expected": {
-        "unique_count": 1
+        "rejected": true
       }
     },
     {
