@@ -1,0 +1,2935 @@
+{
+  "algorithm_version": "0.1.0",
+  "run_id": "d72-synthetic-dev-v01",
+  "snapshot_id": "d72-synthetic-context-v01",
+  "mode": "intent_based",
+  "dataset_mode": "synthetic",
+  "ranked": [
+    {
+      "project_id": "SYN-C",
+      "constraints": [
+        {
+          "constraint_id": "test-constraint-0",
+          "owner": "SYN-A",
+          "hard": true,
+          "state": "clear",
+          "format_id": null,
+          "fact_refs": [
+            "test-claim-19"
+          ]
+        }
+      ],
+      "rejected_claims": {
+        "SYN-A": [],
+        "SYN-C": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-010",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "SYN-C",
+          "target_project": "SYN-A",
+          "attribute_codes": [
+            "resource:exhibition_space",
+            "service:perfume_bar"
+          ],
+          "attribute_keys": [
+            [
+              "SYN-C",
+              "resource",
+              "resource:exhibition_space"
+            ],
+            [
+              "SYN-A",
+              "service",
+              "service:perfume_bar"
+            ]
+          ],
+          "fact_refs": [
+            "test-claim-19",
+            "test-claim-20",
+            "test-claim-21",
+            "test-claim-22",
+            "test-claim-23"
+          ],
+          "rationale": "Парфюмерный бар на выставочной площадке",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "format_id": "joint_event",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Доступность пространства, разрешение ароматов и проведение подтверждены",
+              "state": "met",
+              "fact_refs": [
+                "test-claim-23"
+              ]
+            },
+            {
+              "description": "partner_availability",
+              "state": "met",
+              "fact_refs": [
+                "test-claim-21"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "test-constraint-0",
+              "owner": "SYN-A",
+              "hard": true,
+              "state": "clear",
+              "format_id": "joint_event",
+              "fact_refs": [
+                "test-claim-19"
+              ]
+            }
+          ],
+          "benefit": {
+            "SYN-C": "Дополнительная программа площадки",
+            "SYN-A": "Место для интерактивной услуги"
+          }
+        },
+        {
+          "rule_id": "REL-024",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "SYN-C",
+          "target_project": "SYN-A",
+          "attribute_codes": [
+            "service:cultural_event_production",
+            "product:fragrance"
+          ],
+          "attribute_keys": [
+            [
+              "SYN-C",
+              "service",
+              "service:cultural_event_production"
+            ],
+            [
+              "SYN-A",
+              "product",
+              "product:fragrance"
+            ]
+          ],
+          "fact_refs": [
+            "test-claim-19",
+            "test-claim-24",
+            "test-claim-25",
+            "test-claim-26",
+            "test-claim-5"
+          ],
+          "rationale": "Организация презентации нового аромата",
+          "conditions": [
+            "Согласовать бриф, бюджет, площадку и безопасность ароматов"
+          ],
+          "format_id": "presentation",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Согласовать бриф, бюджет, площадку и безопасность ароматов",
+              "state": "met",
+              "fact_refs": [
+                "test-claim-26"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "test-constraint-0",
+              "owner": "SYN-A",
+              "hard": true,
+              "state": "clear",
+              "format_id": "presentation",
+              "fact_refs": [
+                "test-claim-19"
+              ]
+            }
+          ],
+          "benefit": {
+            "SYN-C": "Потенциальный заказ на продюсирование",
+            "SYN-A": "Событийный формат презентации"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 91.27906976744185,
+        "coverage": 0.774,
+        "fact_refs": [
+          "test-claim-19",
+          "test-claim-20",
+          "test-claim-21",
+          "test-claim-22",
+          "test-claim-23",
+          "test-claim-24",
+          "test-claim-25",
+          "test-claim-26",
+          "test-claim-27",
+          "test-claim-28",
+          "test-claim-29",
+          "test-claim-30",
+          "test-claim-31",
+          "test-claim-32",
+          "test-claim-5"
+        ],
+        "declaration_refs": [
+          "test-intent-0",
+          "test-intent-1",
+          "test-interest-0",
+          "test-preference-0",
+          "test-preference-1",
+          "test-preference-2",
+          "test-preference-3",
+          "test-preference-4",
+          "test-preference-5",
+          "test-preference-6"
+        ],
+        "rule_ids": [
+          "REL-010",
+          "REL-024"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 100.0,
+            "coverage": 1.0,
+            "fact_refs": [
+              "test-claim-19",
+              "test-claim-20",
+              "test-claim-21",
+              "test-claim-22",
+              "test-claim-23",
+              "test-claim-24",
+              "test-claim-25",
+              "test-claim-26",
+              "test-claim-5"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 83.60655737704919,
+            "coverage": 0.61,
+            "fact_refs": [
+              "test-claim-19",
+              "test-claim-20",
+              "test-claim-21",
+              "test-claim-22",
+              "test-claim-23",
+              "test-claim-24",
+              "test-claim-25",
+              "test-claim-26",
+              "test-claim-31",
+              "test-claim-32",
+              "test-claim-5"
+            ],
+            "declaration_refs": [
+              "test-intent-0",
+              "test-intent-1",
+              "test-interest-0",
+              "test-preference-0",
+              "test-preference-1",
+              "test-preference-2",
+              "test-preference-3",
+              "test-preference-4",
+              "test-preference-5",
+              "test-preference-6"
+            ],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 75.0,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-19",
+                  "test-claim-20",
+                  "test-claim-21",
+                  "test-claim-22",
+                  "test-claim-23"
+                ],
+                "declaration_refs": [
+                  "test-intent-0",
+                  "test-intent-1"
+                ],
+                "rule_ids": [
+                  "REL-010"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [
+                  "test-interest-0"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "coverage": 0.4,
+                "fact_refs": [
+                  "test-claim-19",
+                  "test-claim-20",
+                  "test-claim-21",
+                  "test-claim-22",
+                  "test-claim-23",
+                  "test-claim-24",
+                  "test-claim-25",
+                  "test-claim-26",
+                  "test-claim-5"
+                ],
+                "declaration_refs": [
+                  "test-preference-0",
+                  "test-preference-1",
+                  "test-preference-2",
+                  "test-preference-3",
+                  "test-preference-4"
+                ],
+                "rule_ids": [
+                  "REL-010",
+                  "REL-024"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-31"
+                ],
+                "declaration_refs": [
+                  "test-preference-5"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-32"
+                ],
+                "declaration_refs": [
+                  "test-preference-6"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "coverage": 0.3,
+            "fact_refs": [
+              "test-claim-30"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-30"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "coverage": 1,
+            "fact_refs": [
+              "test-claim-27",
+              "test-claim-28",
+              "test-claim-29"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-27"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-28"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-29"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-010",
+            "format_id": "joint_event",
+            "benefit": "Место для интерактивной услуги"
+          },
+          {
+            "rule_id": "REL-024",
+            "format_id": "presentation",
+            "benefit": "Событийный формат презентации"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 95.40816326530613,
+        "coverage": 0.8166666666666665,
+        "fact_refs": [
+          "test-claim-19",
+          "test-claim-20",
+          "test-claim-21",
+          "test-claim-22",
+          "test-claim-23",
+          "test-claim-24",
+          "test-claim-25",
+          "test-claim-26",
+          "test-claim-27",
+          "test-claim-28",
+          "test-claim-29",
+          "test-claim-30",
+          "test-claim-33",
+          "test-claim-34",
+          "test-claim-5"
+        ],
+        "declaration_refs": [
+          "test-intent-4",
+          "test-intent-5",
+          "test-interest-2",
+          "test-preference-11",
+          "test-preference-12",
+          "test-preference-13",
+          "test-preference-14",
+          "test-preference-15"
+        ],
+        "rule_ids": [
+          "REL-010",
+          "REL-024"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 100.0,
+            "coverage": 1.0,
+            "fact_refs": [
+              "test-claim-19",
+              "test-claim-20",
+              "test-claim-21",
+              "test-claim-22",
+              "test-claim-23",
+              "test-claim-24",
+              "test-claim-25",
+              "test-claim-26",
+              "test-claim-5"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 96.51162790697674,
+            "coverage": 0.7166666666666666,
+            "fact_refs": [
+              "test-claim-19",
+              "test-claim-20",
+              "test-claim-21",
+              "test-claim-22",
+              "test-claim-23",
+              "test-claim-24",
+              "test-claim-25",
+              "test-claim-26",
+              "test-claim-33",
+              "test-claim-34",
+              "test-claim-5"
+            ],
+            "declaration_refs": [
+              "test-intent-4",
+              "test-intent-5",
+              "test-interest-2",
+              "test-preference-11",
+              "test-preference-12",
+              "test-preference-13",
+              "test-preference-14",
+              "test-preference-15"
+            ],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-19",
+                  "test-claim-20",
+                  "test-claim-21",
+                  "test-claim-22",
+                  "test-claim-23"
+                ],
+                "declaration_refs": [
+                  "test-intent-4",
+                  "test-intent-5"
+                ],
+                "rule_ids": [
+                  "REL-010"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [
+                  "test-interest-2"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "coverage": 0.6666666666666666,
+                "fact_refs": [
+                  "test-claim-19",
+                  "test-claim-20",
+                  "test-claim-21",
+                  "test-claim-22",
+                  "test-claim-23",
+                  "test-claim-24",
+                  "test-claim-25",
+                  "test-claim-26",
+                  "test-claim-5"
+                ],
+                "declaration_refs": [
+                  "test-preference-11",
+                  "test-preference-12",
+                  "test-preference-13"
+                ],
+                "rule_ids": [
+                  "REL-010",
+                  "REL-024"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-33"
+                ],
+                "declaration_refs": [
+                  "test-preference-14"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-34"
+                ],
+                "declaration_refs": [
+                  "test-preference-15"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "coverage": 0.3,
+            "fact_refs": [
+              "test-claim-30"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-30"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "coverage": 1,
+            "fact_refs": [
+              "test-claim-27",
+              "test-claim-28",
+              "test-claim-29"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-27"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-28"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-29"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-010",
+            "format_id": "joint_event",
+            "benefit": "Дополнительная программа площадки"
+          },
+          {
+            "rule_id": "REL-024",
+            "format_id": "presentation",
+            "benefit": "Потенциальный заказ на продюсирование"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 93.29795347654759,
+      "coverage": 0.774,
+      "coverage_factor": 0.887,
+      "risk_factor": 1,
+      "rank_score": 82.7552847336977,
+      "rank_band": "high",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "test-claim-19",
+        "test-claim-20",
+        "test-claim-21",
+        "test-claim-22",
+        "test-claim-23",
+        "test-claim-24",
+        "test-claim-25",
+        "test-claim-26",
+        "test-claim-27",
+        "test-claim-28",
+        "test-claim-29",
+        "test-claim-30",
+        "test-claim-31",
+        "test-claim-32",
+        "test-claim-33",
+        "test-claim-34",
+        "test-claim-5"
+      ],
+      "evidence_refs": [
+        "test-evidence-19",
+        "test-evidence-20",
+        "test-evidence-21",
+        "test-evidence-22",
+        "test-evidence-23",
+        "test-evidence-24",
+        "test-evidence-25",
+        "test-evidence-26",
+        "test-evidence-27",
+        "test-evidence-28",
+        "test-evidence-29",
+        "test-evidence-30",
+        "test-evidence-31",
+        "test-evidence-32",
+        "test-evidence-33",
+        "test-evidence-34",
+        "test-evidence-5"
+      ],
+      "state": "potential",
+      "rank": 1
+    },
+    {
+      "project_id": "SYN-B",
+      "constraints": [
+        {
+          "constraint_id": "test-constraint-0",
+          "owner": "SYN-A",
+          "hard": true,
+          "state": "clear",
+          "format_id": null,
+          "fact_refs": [
+            "test-claim-4"
+          ]
+        }
+      ],
+      "rejected_claims": {
+        "SYN-A": [],
+        "SYN-B": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-006",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "SYN-A",
+          "target_project": "SYN-B",
+          "attribute_codes": [
+            "product:fragrance",
+            "product:designer_jewelry"
+          ],
+          "attribute_keys": [
+            [
+              "SYN-A",
+              "product",
+              "product:fragrance"
+            ],
+            [
+              "SYN-B",
+              "product",
+              "product:designer_jewelry"
+            ]
+          ],
+          "fact_refs": [
+            "test-claim-25",
+            "test-claim-4",
+            "test-claim-5",
+            "test-claim-6",
+            "test-claim-7"
+          ],
+          "rationale": "Аромат и украшение в подарочном наборе",
+          "conditions": [
+            "Согласовать аудиторию, упаковку и коммерческие условия"
+          ],
+          "format_id": "gift_set",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Согласовать аудиторию, упаковку и коммерческие условия",
+              "state": "met",
+              "fact_refs": [
+                "test-claim-7"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "test-constraint-0",
+              "owner": "SYN-A",
+              "hard": true,
+              "state": "clear",
+              "format_id": "gift_set",
+              "fact_refs": [
+                "test-claim-4"
+              ]
+            }
+          ],
+          "benefit": {
+            "SYN-A": "Новый подарочный сценарий",
+            "SYN-B": "Дополнительный продукт в наборе"
+          }
+        },
+        {
+          "rule_id": "REL-021",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "SYN-A",
+          "target_project": "SYN-B",
+          "attribute_codes": [
+            "service:custom_fragrance_creation",
+            "service:custom_jewelry_design"
+          ],
+          "attribute_keys": [
+            [
+              "SYN-A",
+              "service",
+              "service:custom_fragrance_creation"
+            ],
+            [
+              "SYN-B",
+              "service",
+              "service:custom_jewelry_design"
+            ]
+          ],
+          "fact_refs": [
+            "test-claim-10",
+            "test-claim-4",
+            "test-claim-8",
+            "test-claim-9"
+          ],
+          "rationale": "Парфюмерная и ювелирная персонализация",
+          "conditions": [
+            "Проверить реальную потребность клиентов и координацию заказов"
+          ],
+          "format_id": "joint_service",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Проверить реальную потребность клиентов и координацию заказов",
+              "state": "met",
+              "fact_refs": [
+                "test-claim-10"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "test-constraint-0",
+              "owner": "SYN-A",
+              "hard": true,
+              "state": "clear",
+              "format_id": "joint_service",
+              "fact_refs": [
+                "test-claim-4"
+              ]
+            }
+          ],
+          "benefit": {
+            "SYN-A": "Дополнительная услуга персонализации",
+            "SYN-B": "Расширенный индивидуальный сценарий"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 86.88630490956072,
+        "coverage": 0.774,
+        "fact_refs": [
+          "test-claim-10",
+          "test-claim-11",
+          "test-claim-12",
+          "test-claim-13",
+          "test-claim-14",
+          "test-claim-15",
+          "test-claim-16",
+          "test-claim-25",
+          "test-claim-4",
+          "test-claim-5",
+          "test-claim-6",
+          "test-claim-7",
+          "test-claim-8",
+          "test-claim-9"
+        ],
+        "declaration_refs": [
+          "test-intent-0",
+          "test-intent-1",
+          "test-interest-0",
+          "test-preference-0",
+          "test-preference-1",
+          "test-preference-2",
+          "test-preference-3",
+          "test-preference-4",
+          "test-preference-5",
+          "test-preference-6"
+        ],
+        "rule_ids": [
+          "REL-006",
+          "REL-021"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 84.0,
+            "coverage": 1.0,
+            "fact_refs": [
+              "test-claim-10",
+              "test-claim-25",
+              "test-claim-4",
+              "test-claim-5",
+              "test-claim-6",
+              "test-claim-7",
+              "test-claim-8",
+              "test-claim-9"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 95.90163934426229,
+            "coverage": 0.61,
+            "fact_refs": [
+              "test-claim-10",
+              "test-claim-15",
+              "test-claim-16",
+              "test-claim-25",
+              "test-claim-4",
+              "test-claim-5",
+              "test-claim-6",
+              "test-claim-7",
+              "test-claim-8",
+              "test-claim-9"
+            ],
+            "declaration_refs": [
+              "test-intent-0",
+              "test-intent-1",
+              "test-interest-0",
+              "test-preference-0",
+              "test-preference-1",
+              "test-preference-2",
+              "test-preference-3",
+              "test-preference-4",
+              "test-preference-5",
+              "test-preference-6"
+            ],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-25",
+                  "test-claim-4",
+                  "test-claim-5",
+                  "test-claim-6",
+                  "test-claim-7"
+                ],
+                "declaration_refs": [
+                  "test-intent-0",
+                  "test-intent-1"
+                ],
+                "rule_ids": [
+                  "REL-006"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [
+                  "test-interest-0"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "coverage": 0.4,
+                "fact_refs": [
+                  "test-claim-10",
+                  "test-claim-25",
+                  "test-claim-4",
+                  "test-claim-5",
+                  "test-claim-6",
+                  "test-claim-7",
+                  "test-claim-8",
+                  "test-claim-9"
+                ],
+                "declaration_refs": [
+                  "test-preference-0",
+                  "test-preference-1",
+                  "test-preference-2",
+                  "test-preference-3",
+                  "test-preference-4"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-15"
+                ],
+                "declaration_refs": [
+                  "test-preference-5"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-16"
+                ],
+                "declaration_refs": [
+                  "test-preference-6"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "coverage": 0.3,
+            "fact_refs": [
+              "test-claim-14"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-14"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "coverage": 1,
+            "fact_refs": [
+              "test-claim-11",
+              "test-claim-12",
+              "test-claim-13"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-11"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-12"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-13"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-006",
+            "format_id": "gift_set",
+            "benefit": "Новый подарочный сценарий"
+          },
+          {
+            "rule_id": "REL-021",
+            "format_id": "joint_service",
+            "benefit": "Дополнительная услуга персонализации"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 88.33333333333333,
+        "coverage": 0.87,
+        "fact_refs": [
+          "test-claim-10",
+          "test-claim-11",
+          "test-claim-12",
+          "test-claim-13",
+          "test-claim-14",
+          "test-claim-17",
+          "test-claim-18",
+          "test-claim-25",
+          "test-claim-4",
+          "test-claim-5",
+          "test-claim-6",
+          "test-claim-7",
+          "test-claim-8",
+          "test-claim-9"
+        ],
+        "declaration_refs": [
+          "test-intent-2",
+          "test-intent-3",
+          "test-interest-1",
+          "test-preference-10",
+          "test-preference-7",
+          "test-preference-8",
+          "test-preference-9"
+        ],
+        "rule_ids": [
+          "REL-006",
+          "REL-021"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 84.0,
+            "coverage": 1.0,
+            "fact_refs": [
+              "test-claim-10",
+              "test-claim-25",
+              "test-claim-4",
+              "test-claim-5",
+              "test-claim-6",
+              "test-claim-7",
+              "test-claim-8",
+              "test-claim-9"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 97.05882352941177,
+            "coverage": 0.85,
+            "fact_refs": [
+              "test-claim-10",
+              "test-claim-17",
+              "test-claim-18",
+              "test-claim-25",
+              "test-claim-4",
+              "test-claim-5",
+              "test-claim-6",
+              "test-claim-7",
+              "test-claim-8",
+              "test-claim-9"
+            ],
+            "declaration_refs": [
+              "test-intent-2",
+              "test-intent-3",
+              "test-interest-1",
+              "test-preference-10",
+              "test-preference-7",
+              "test-preference-8",
+              "test-preference-9"
+            ],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-10",
+                  "test-claim-25",
+                  "test-claim-4",
+                  "test-claim-5",
+                  "test-claim-6",
+                  "test-claim-7",
+                  "test-claim-8",
+                  "test-claim-9"
+                ],
+                "declaration_refs": [
+                  "test-intent-2",
+                  "test-intent-3"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [
+                  "test-interest-1"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-10",
+                  "test-claim-25",
+                  "test-claim-4",
+                  "test-claim-5",
+                  "test-claim-6",
+                  "test-claim-7",
+                  "test-claim-8",
+                  "test-claim-9"
+                ],
+                "declaration_refs": [
+                  "test-preference-7",
+                  "test-preference-8"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-17"
+                ],
+                "declaration_refs": [
+                  "test-preference-9"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-18"
+                ],
+                "declaration_refs": [
+                  "test-preference-10"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "coverage": 0.3,
+            "fact_refs": [
+              "test-claim-14"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-14"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "coverage": 1,
+            "fact_refs": [
+              "test-claim-11",
+              "test-claim-12",
+              "test-claim-13"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-11"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-12"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-13"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-006",
+            "format_id": "gift_set",
+            "benefit": "Дополнительный продукт в наборе"
+          },
+          {
+            "rule_id": "REL-021",
+            "format_id": "joint_service",
+            "benefit": "Расширенный индивидуальный сценарий"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 87.60384407412869,
+      "coverage": 0.774,
+      "coverage_factor": 0.887,
+      "risk_factor": 1,
+      "rank_score": 77.70460969375215,
+      "rank_band": "promising",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "test-claim-10",
+        "test-claim-11",
+        "test-claim-12",
+        "test-claim-13",
+        "test-claim-14",
+        "test-claim-15",
+        "test-claim-16",
+        "test-claim-17",
+        "test-claim-18",
+        "test-claim-25",
+        "test-claim-4",
+        "test-claim-5",
+        "test-claim-6",
+        "test-claim-7",
+        "test-claim-8",
+        "test-claim-9"
+      ],
+      "evidence_refs": [
+        "test-evidence-10",
+        "test-evidence-11",
+        "test-evidence-12",
+        "test-evidence-13",
+        "test-evidence-14",
+        "test-evidence-15",
+        "test-evidence-16",
+        "test-evidence-17",
+        "test-evidence-18",
+        "test-evidence-25",
+        "test-evidence-4",
+        "test-evidence-5",
+        "test-evidence-6",
+        "test-evidence-7",
+        "test-evidence-8",
+        "test-evidence-9"
+      ],
+      "state": "potential",
+      "rank": 2
+    }
+  ],
+  "diagnostics": [
+    {
+      "project_id": "SYN-B",
+      "constraints": [
+        {
+          "constraint_id": "test-constraint-0",
+          "owner": "SYN-A",
+          "hard": true,
+          "state": "clear",
+          "format_id": null,
+          "fact_refs": [
+            "test-claim-4"
+          ]
+        }
+      ],
+      "rejected_claims": {
+        "SYN-A": [],
+        "SYN-B": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-006",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "SYN-A",
+          "target_project": "SYN-B",
+          "attribute_codes": [
+            "product:fragrance",
+            "product:designer_jewelry"
+          ],
+          "attribute_keys": [
+            [
+              "SYN-A",
+              "product",
+              "product:fragrance"
+            ],
+            [
+              "SYN-B",
+              "product",
+              "product:designer_jewelry"
+            ]
+          ],
+          "fact_refs": [
+            "test-claim-25",
+            "test-claim-4",
+            "test-claim-5",
+            "test-claim-6",
+            "test-claim-7"
+          ],
+          "rationale": "Аромат и украшение в подарочном наборе",
+          "conditions": [
+            "Согласовать аудиторию, упаковку и коммерческие условия"
+          ],
+          "format_id": "gift_set",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Согласовать аудиторию, упаковку и коммерческие условия",
+              "state": "met",
+              "fact_refs": [
+                "test-claim-7"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "test-constraint-0",
+              "owner": "SYN-A",
+              "hard": true,
+              "state": "clear",
+              "format_id": "gift_set",
+              "fact_refs": [
+                "test-claim-4"
+              ]
+            }
+          ],
+          "benefit": {
+            "SYN-A": "Новый подарочный сценарий",
+            "SYN-B": "Дополнительный продукт в наборе"
+          }
+        },
+        {
+          "rule_id": "REL-021",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "SYN-A",
+          "target_project": "SYN-B",
+          "attribute_codes": [
+            "service:custom_fragrance_creation",
+            "service:custom_jewelry_design"
+          ],
+          "attribute_keys": [
+            [
+              "SYN-A",
+              "service",
+              "service:custom_fragrance_creation"
+            ],
+            [
+              "SYN-B",
+              "service",
+              "service:custom_jewelry_design"
+            ]
+          ],
+          "fact_refs": [
+            "test-claim-10",
+            "test-claim-4",
+            "test-claim-8",
+            "test-claim-9"
+          ],
+          "rationale": "Парфюмерная и ювелирная персонализация",
+          "conditions": [
+            "Проверить реальную потребность клиентов и координацию заказов"
+          ],
+          "format_id": "joint_service",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Проверить реальную потребность клиентов и координацию заказов",
+              "state": "met",
+              "fact_refs": [
+                "test-claim-10"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "test-constraint-0",
+              "owner": "SYN-A",
+              "hard": true,
+              "state": "clear",
+              "format_id": "joint_service",
+              "fact_refs": [
+                "test-claim-4"
+              ]
+            }
+          ],
+          "benefit": {
+            "SYN-A": "Дополнительная услуга персонализации",
+            "SYN-B": "Расширенный индивидуальный сценарий"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 86.88630490956072,
+        "coverage": 0.774,
+        "fact_refs": [
+          "test-claim-10",
+          "test-claim-11",
+          "test-claim-12",
+          "test-claim-13",
+          "test-claim-14",
+          "test-claim-15",
+          "test-claim-16",
+          "test-claim-25",
+          "test-claim-4",
+          "test-claim-5",
+          "test-claim-6",
+          "test-claim-7",
+          "test-claim-8",
+          "test-claim-9"
+        ],
+        "declaration_refs": [
+          "test-intent-0",
+          "test-intent-1",
+          "test-interest-0",
+          "test-preference-0",
+          "test-preference-1",
+          "test-preference-2",
+          "test-preference-3",
+          "test-preference-4",
+          "test-preference-5",
+          "test-preference-6"
+        ],
+        "rule_ids": [
+          "REL-006",
+          "REL-021"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 84.0,
+            "coverage": 1.0,
+            "fact_refs": [
+              "test-claim-10",
+              "test-claim-25",
+              "test-claim-4",
+              "test-claim-5",
+              "test-claim-6",
+              "test-claim-7",
+              "test-claim-8",
+              "test-claim-9"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 95.90163934426229,
+            "coverage": 0.61,
+            "fact_refs": [
+              "test-claim-10",
+              "test-claim-15",
+              "test-claim-16",
+              "test-claim-25",
+              "test-claim-4",
+              "test-claim-5",
+              "test-claim-6",
+              "test-claim-7",
+              "test-claim-8",
+              "test-claim-9"
+            ],
+            "declaration_refs": [
+              "test-intent-0",
+              "test-intent-1",
+              "test-interest-0",
+              "test-preference-0",
+              "test-preference-1",
+              "test-preference-2",
+              "test-preference-3",
+              "test-preference-4",
+              "test-preference-5",
+              "test-preference-6"
+            ],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-25",
+                  "test-claim-4",
+                  "test-claim-5",
+                  "test-claim-6",
+                  "test-claim-7"
+                ],
+                "declaration_refs": [
+                  "test-intent-0",
+                  "test-intent-1"
+                ],
+                "rule_ids": [
+                  "REL-006"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [
+                  "test-interest-0"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "coverage": 0.4,
+                "fact_refs": [
+                  "test-claim-10",
+                  "test-claim-25",
+                  "test-claim-4",
+                  "test-claim-5",
+                  "test-claim-6",
+                  "test-claim-7",
+                  "test-claim-8",
+                  "test-claim-9"
+                ],
+                "declaration_refs": [
+                  "test-preference-0",
+                  "test-preference-1",
+                  "test-preference-2",
+                  "test-preference-3",
+                  "test-preference-4"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-15"
+                ],
+                "declaration_refs": [
+                  "test-preference-5"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-16"
+                ],
+                "declaration_refs": [
+                  "test-preference-6"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "coverage": 0.3,
+            "fact_refs": [
+              "test-claim-14"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-14"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "coverage": 1,
+            "fact_refs": [
+              "test-claim-11",
+              "test-claim-12",
+              "test-claim-13"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-11"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-12"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-13"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-006",
+            "format_id": "gift_set",
+            "benefit": "Новый подарочный сценарий"
+          },
+          {
+            "rule_id": "REL-021",
+            "format_id": "joint_service",
+            "benefit": "Дополнительная услуга персонализации"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 88.33333333333333,
+        "coverage": 0.87,
+        "fact_refs": [
+          "test-claim-10",
+          "test-claim-11",
+          "test-claim-12",
+          "test-claim-13",
+          "test-claim-14",
+          "test-claim-17",
+          "test-claim-18",
+          "test-claim-25",
+          "test-claim-4",
+          "test-claim-5",
+          "test-claim-6",
+          "test-claim-7",
+          "test-claim-8",
+          "test-claim-9"
+        ],
+        "declaration_refs": [
+          "test-intent-2",
+          "test-intent-3",
+          "test-interest-1",
+          "test-preference-10",
+          "test-preference-7",
+          "test-preference-8",
+          "test-preference-9"
+        ],
+        "rule_ids": [
+          "REL-006",
+          "REL-021"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 84.0,
+            "coverage": 1.0,
+            "fact_refs": [
+              "test-claim-10",
+              "test-claim-25",
+              "test-claim-4",
+              "test-claim-5",
+              "test-claim-6",
+              "test-claim-7",
+              "test-claim-8",
+              "test-claim-9"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 97.05882352941177,
+            "coverage": 0.85,
+            "fact_refs": [
+              "test-claim-10",
+              "test-claim-17",
+              "test-claim-18",
+              "test-claim-25",
+              "test-claim-4",
+              "test-claim-5",
+              "test-claim-6",
+              "test-claim-7",
+              "test-claim-8",
+              "test-claim-9"
+            ],
+            "declaration_refs": [
+              "test-intent-2",
+              "test-intent-3",
+              "test-interest-1",
+              "test-preference-10",
+              "test-preference-7",
+              "test-preference-8",
+              "test-preference-9"
+            ],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-10",
+                  "test-claim-25",
+                  "test-claim-4",
+                  "test-claim-5",
+                  "test-claim-6",
+                  "test-claim-7",
+                  "test-claim-8",
+                  "test-claim-9"
+                ],
+                "declaration_refs": [
+                  "test-intent-2",
+                  "test-intent-3"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [
+                  "test-interest-1"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-10",
+                  "test-claim-25",
+                  "test-claim-4",
+                  "test-claim-5",
+                  "test-claim-6",
+                  "test-claim-7",
+                  "test-claim-8",
+                  "test-claim-9"
+                ],
+                "declaration_refs": [
+                  "test-preference-7",
+                  "test-preference-8"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-17"
+                ],
+                "declaration_refs": [
+                  "test-preference-9"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-18"
+                ],
+                "declaration_refs": [
+                  "test-preference-10"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "coverage": 0.3,
+            "fact_refs": [
+              "test-claim-14"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-14"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "coverage": 1,
+            "fact_refs": [
+              "test-claim-11",
+              "test-claim-12",
+              "test-claim-13"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-11"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-12"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-13"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-006",
+            "format_id": "gift_set",
+            "benefit": "Дополнительный продукт в наборе"
+          },
+          {
+            "rule_id": "REL-021",
+            "format_id": "joint_service",
+            "benefit": "Расширенный индивидуальный сценарий"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 87.60384407412869,
+      "coverage": 0.774,
+      "coverage_factor": 0.887,
+      "risk_factor": 1,
+      "rank_score": 77.70460969375215,
+      "rank_band": "promising",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "test-claim-10",
+        "test-claim-11",
+        "test-claim-12",
+        "test-claim-13",
+        "test-claim-14",
+        "test-claim-15",
+        "test-claim-16",
+        "test-claim-17",
+        "test-claim-18",
+        "test-claim-25",
+        "test-claim-4",
+        "test-claim-5",
+        "test-claim-6",
+        "test-claim-7",
+        "test-claim-8",
+        "test-claim-9"
+      ],
+      "evidence_refs": [
+        "test-evidence-10",
+        "test-evidence-11",
+        "test-evidence-12",
+        "test-evidence-13",
+        "test-evidence-14",
+        "test-evidence-15",
+        "test-evidence-16",
+        "test-evidence-17",
+        "test-evidence-18",
+        "test-evidence-25",
+        "test-evidence-4",
+        "test-evidence-5",
+        "test-evidence-6",
+        "test-evidence-7",
+        "test-evidence-8",
+        "test-evidence-9"
+      ],
+      "state": "potential"
+    },
+    {
+      "project_id": "SYN-C",
+      "constraints": [
+        {
+          "constraint_id": "test-constraint-0",
+          "owner": "SYN-A",
+          "hard": true,
+          "state": "clear",
+          "format_id": null,
+          "fact_refs": [
+            "test-claim-19"
+          ]
+        }
+      ],
+      "rejected_claims": {
+        "SYN-A": [],
+        "SYN-C": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-010",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "SYN-C",
+          "target_project": "SYN-A",
+          "attribute_codes": [
+            "resource:exhibition_space",
+            "service:perfume_bar"
+          ],
+          "attribute_keys": [
+            [
+              "SYN-C",
+              "resource",
+              "resource:exhibition_space"
+            ],
+            [
+              "SYN-A",
+              "service",
+              "service:perfume_bar"
+            ]
+          ],
+          "fact_refs": [
+            "test-claim-19",
+            "test-claim-20",
+            "test-claim-21",
+            "test-claim-22",
+            "test-claim-23"
+          ],
+          "rationale": "Парфюмерный бар на выставочной площадке",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "format_id": "joint_event",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Доступность пространства, разрешение ароматов и проведение подтверждены",
+              "state": "met",
+              "fact_refs": [
+                "test-claim-23"
+              ]
+            },
+            {
+              "description": "partner_availability",
+              "state": "met",
+              "fact_refs": [
+                "test-claim-21"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "test-constraint-0",
+              "owner": "SYN-A",
+              "hard": true,
+              "state": "clear",
+              "format_id": "joint_event",
+              "fact_refs": [
+                "test-claim-19"
+              ]
+            }
+          ],
+          "benefit": {
+            "SYN-C": "Дополнительная программа площадки",
+            "SYN-A": "Место для интерактивной услуги"
+          }
+        },
+        {
+          "rule_id": "REL-024",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "SYN-C",
+          "target_project": "SYN-A",
+          "attribute_codes": [
+            "service:cultural_event_production",
+            "product:fragrance"
+          ],
+          "attribute_keys": [
+            [
+              "SYN-C",
+              "service",
+              "service:cultural_event_production"
+            ],
+            [
+              "SYN-A",
+              "product",
+              "product:fragrance"
+            ]
+          ],
+          "fact_refs": [
+            "test-claim-19",
+            "test-claim-24",
+            "test-claim-25",
+            "test-claim-26",
+            "test-claim-5"
+          ],
+          "rationale": "Организация презентации нового аромата",
+          "conditions": [
+            "Согласовать бриф, бюджет, площадку и безопасность ароматов"
+          ],
+          "format_id": "presentation",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Согласовать бриф, бюджет, площадку и безопасность ароматов",
+              "state": "met",
+              "fact_refs": [
+                "test-claim-26"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "test-constraint-0",
+              "owner": "SYN-A",
+              "hard": true,
+              "state": "clear",
+              "format_id": "presentation",
+              "fact_refs": [
+                "test-claim-19"
+              ]
+            }
+          ],
+          "benefit": {
+            "SYN-C": "Потенциальный заказ на продюсирование",
+            "SYN-A": "Событийный формат презентации"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 91.27906976744185,
+        "coverage": 0.774,
+        "fact_refs": [
+          "test-claim-19",
+          "test-claim-20",
+          "test-claim-21",
+          "test-claim-22",
+          "test-claim-23",
+          "test-claim-24",
+          "test-claim-25",
+          "test-claim-26",
+          "test-claim-27",
+          "test-claim-28",
+          "test-claim-29",
+          "test-claim-30",
+          "test-claim-31",
+          "test-claim-32",
+          "test-claim-5"
+        ],
+        "declaration_refs": [
+          "test-intent-0",
+          "test-intent-1",
+          "test-interest-0",
+          "test-preference-0",
+          "test-preference-1",
+          "test-preference-2",
+          "test-preference-3",
+          "test-preference-4",
+          "test-preference-5",
+          "test-preference-6"
+        ],
+        "rule_ids": [
+          "REL-010",
+          "REL-024"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 100.0,
+            "coverage": 1.0,
+            "fact_refs": [
+              "test-claim-19",
+              "test-claim-20",
+              "test-claim-21",
+              "test-claim-22",
+              "test-claim-23",
+              "test-claim-24",
+              "test-claim-25",
+              "test-claim-26",
+              "test-claim-5"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 83.60655737704919,
+            "coverage": 0.61,
+            "fact_refs": [
+              "test-claim-19",
+              "test-claim-20",
+              "test-claim-21",
+              "test-claim-22",
+              "test-claim-23",
+              "test-claim-24",
+              "test-claim-25",
+              "test-claim-26",
+              "test-claim-31",
+              "test-claim-32",
+              "test-claim-5"
+            ],
+            "declaration_refs": [
+              "test-intent-0",
+              "test-intent-1",
+              "test-interest-0",
+              "test-preference-0",
+              "test-preference-1",
+              "test-preference-2",
+              "test-preference-3",
+              "test-preference-4",
+              "test-preference-5",
+              "test-preference-6"
+            ],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 75.0,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-19",
+                  "test-claim-20",
+                  "test-claim-21",
+                  "test-claim-22",
+                  "test-claim-23"
+                ],
+                "declaration_refs": [
+                  "test-intent-0",
+                  "test-intent-1"
+                ],
+                "rule_ids": [
+                  "REL-010"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [
+                  "test-interest-0"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "coverage": 0.4,
+                "fact_refs": [
+                  "test-claim-19",
+                  "test-claim-20",
+                  "test-claim-21",
+                  "test-claim-22",
+                  "test-claim-23",
+                  "test-claim-24",
+                  "test-claim-25",
+                  "test-claim-26",
+                  "test-claim-5"
+                ],
+                "declaration_refs": [
+                  "test-preference-0",
+                  "test-preference-1",
+                  "test-preference-2",
+                  "test-preference-3",
+                  "test-preference-4"
+                ],
+                "rule_ids": [
+                  "REL-010",
+                  "REL-024"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-31"
+                ],
+                "declaration_refs": [
+                  "test-preference-5"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-32"
+                ],
+                "declaration_refs": [
+                  "test-preference-6"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "coverage": 0.3,
+            "fact_refs": [
+              "test-claim-30"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-30"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "coverage": 1,
+            "fact_refs": [
+              "test-claim-27",
+              "test-claim-28",
+              "test-claim-29"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-27"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-28"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-29"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-010",
+            "format_id": "joint_event",
+            "benefit": "Место для интерактивной услуги"
+          },
+          {
+            "rule_id": "REL-024",
+            "format_id": "presentation",
+            "benefit": "Событийный формат презентации"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 95.40816326530613,
+        "coverage": 0.8166666666666665,
+        "fact_refs": [
+          "test-claim-19",
+          "test-claim-20",
+          "test-claim-21",
+          "test-claim-22",
+          "test-claim-23",
+          "test-claim-24",
+          "test-claim-25",
+          "test-claim-26",
+          "test-claim-27",
+          "test-claim-28",
+          "test-claim-29",
+          "test-claim-30",
+          "test-claim-33",
+          "test-claim-34",
+          "test-claim-5"
+        ],
+        "declaration_refs": [
+          "test-intent-4",
+          "test-intent-5",
+          "test-interest-2",
+          "test-preference-11",
+          "test-preference-12",
+          "test-preference-13",
+          "test-preference-14",
+          "test-preference-15"
+        ],
+        "rule_ids": [
+          "REL-010",
+          "REL-024"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 100.0,
+            "coverage": 1.0,
+            "fact_refs": [
+              "test-claim-19",
+              "test-claim-20",
+              "test-claim-21",
+              "test-claim-22",
+              "test-claim-23",
+              "test-claim-24",
+              "test-claim-25",
+              "test-claim-26",
+              "test-claim-5"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 96.51162790697674,
+            "coverage": 0.7166666666666666,
+            "fact_refs": [
+              "test-claim-19",
+              "test-claim-20",
+              "test-claim-21",
+              "test-claim-22",
+              "test-claim-23",
+              "test-claim-24",
+              "test-claim-25",
+              "test-claim-26",
+              "test-claim-33",
+              "test-claim-34",
+              "test-claim-5"
+            ],
+            "declaration_refs": [
+              "test-intent-4",
+              "test-intent-5",
+              "test-interest-2",
+              "test-preference-11",
+              "test-preference-12",
+              "test-preference-13",
+              "test-preference-14",
+              "test-preference-15"
+            ],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-19",
+                  "test-claim-20",
+                  "test-claim-21",
+                  "test-claim-22",
+                  "test-claim-23"
+                ],
+                "declaration_refs": [
+                  "test-intent-4",
+                  "test-intent-5"
+                ],
+                "rule_ids": [
+                  "REL-010"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [
+                  "test-interest-2"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "coverage": 0.6666666666666666,
+                "fact_refs": [
+                  "test-claim-19",
+                  "test-claim-20",
+                  "test-claim-21",
+                  "test-claim-22",
+                  "test-claim-23",
+                  "test-claim-24",
+                  "test-claim-25",
+                  "test-claim-26",
+                  "test-claim-5"
+                ],
+                "declaration_refs": [
+                  "test-preference-11",
+                  "test-preference-12",
+                  "test-preference-13"
+                ],
+                "rule_ids": [
+                  "REL-010",
+                  "REL-024"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-33"
+                ],
+                "declaration_refs": [
+                  "test-preference-14"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "coverage": 1,
+                "fact_refs": [
+                  "test-claim-34"
+                ],
+                "declaration_refs": [
+                  "test-preference-15"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "coverage": 0.3,
+            "fact_refs": [
+              "test-claim-30"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-30"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "coverage": 1,
+            "fact_refs": [
+              "test-claim-27",
+              "test-claim-28",
+              "test-claim-29"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-27"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-28"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "test-claim-29"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-010",
+            "format_id": "joint_event",
+            "benefit": "Дополнительная программа площадки"
+          },
+          {
+            "rule_id": "REL-024",
+            "format_id": "presentation",
+            "benefit": "Потенциальный заказ на продюсирование"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 93.29795347654759,
+      "coverage": 0.774,
+      "coverage_factor": 0.887,
+      "risk_factor": 1,
+      "rank_score": 82.7552847336977,
+      "rank_band": "high",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "test-claim-19",
+        "test-claim-20",
+        "test-claim-21",
+        "test-claim-22",
+        "test-claim-23",
+        "test-claim-24",
+        "test-claim-25",
+        "test-claim-26",
+        "test-claim-27",
+        "test-claim-28",
+        "test-claim-29",
+        "test-claim-30",
+        "test-claim-31",
+        "test-claim-32",
+        "test-claim-33",
+        "test-claim-34",
+        "test-claim-5"
+      ],
+      "evidence_refs": [
+        "test-evidence-19",
+        "test-evidence-20",
+        "test-evidence-21",
+        "test-evidence-22",
+        "test-evidence-23",
+        "test-evidence-24",
+        "test-evidence-25",
+        "test-evidence-26",
+        "test-evidence-27",
+        "test-evidence-28",
+        "test-evidence-29",
+        "test-evidence-30",
+        "test-evidence-31",
+        "test-evidence-32",
+        "test-evidence-33",
+        "test-evidence-34",
+        "test-evidence-5"
+      ],
+      "state": "potential"
+    },
+    {
+      "project_id": "SYN-D",
+      "constraints": [
+        {
+          "constraint_id": "test-constraint-0",
+          "owner": "SYN-A",
+          "hard": true,
+          "state": "violated",
+          "format_id": null,
+          "fact_refs": [
+            "test-claim-35"
+          ]
+        }
+      ],
+      "rejected_claims": {
+        "SYN-A": [],
+        "SYN-D": []
+      },
+      "state": "excluded"
+    }
+  ],
+  "status": "diagnostics_only",
+  "provenance": {
+    "config_sha256": {
+      "scoring-config.json": "a3683e8a283dd6a996469dc377cc72c902f6fa7b9dff45ecaf31c5a78f7800a1",
+      "goal-format-matrix.json": "355a35690885f2ef058e0100174e5715b6c597996999b2cb5276199384317059",
+      "dictionaries.json": "3ea10977900b4a97ec47fd4af0fffdf06e2f8c60623edc6f7d7117db6fca21f9",
+      "tag-classification.json": "550b1033b4c3cd402c21c6217cac1de287164a8686978808234721f9c64e70dd",
+      "attribute-relations.json": "e28ca25eb87a53791ae2e19745feb78569b2eb1df8eaa730d3a1cbdd8ec3b81f"
+    },
+    "implementation_sha256": "4a9c91d4e6c7ee42fea095af230fa4ea857a5c82c5f7574556b476c19cc15d39",
+    "contract_sha256": "78002007a393e3ad2cdc59022a47938477532f478a3bbeb57e975bb8d253bbb4",
+    "request_sha256": "fdd004fa8695c8a42ae4d961faf51c1a395f100a397163633533d25e1917a82d",
+    "snapshot_sha256": "3c41e8ab049c3e5c0f8012a8974b92c5cb77bb1f21fc0842d0bb69c09399a31c",
+    "rank_policy": "D67-D69-v0.1.0; soft coefficient OPEN"
+  },
+  "response_status": "ok"
+}
