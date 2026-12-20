@@ -5,6 +5,8 @@ description: QA типизированных атрибутов Collaborator Sta
 
 # Classification QA — Stage 3
 
+**D71 (20.12.2026):** обязательный [контракт действующей таблицы и правила перехода](https://github.com/kirillslyusar/collaborator/blob/main/Collaborator/02-research/research-automation-runbook.md#d71--единая-рабочая-google-sheet-перенос-интерфейса-d55d58-20122026). Исторические координаты и указания до переноса ниже не применять; при конфликте STOP.
+
 Вход: [контракт CSV](../../../Collaborator/02-research/data/structured-profiles/README.md), [сегменты](../../../Collaborator/02-research/data/structured-profiles/README-segments.md), AGENTS, live Research, исходные и записанные CSV, отчёт Classification. Не повторять классификацию без проверки доказательств.
 
 ## Structural QA

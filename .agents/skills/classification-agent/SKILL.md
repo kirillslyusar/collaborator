@@ -5,6 +5,8 @@ description: Stage 3 Collaborator — подбор и запись атрибу�
 
 # Classification Agent — Stage 3
 
+**D71 (20.12.2026):** обязательный [контракт действующей таблицы и правила перехода](https://github.com/kirillslyusar/collaborator/blob/main/Collaborator/02-research/research-automation-runbook.md#d71--единая-рабочая-google-sheet-перенос-интерфейса-d55d58-20122026). Исторические координаты и указания до переноса ниже не применять; при конфликте STOP.
+
 Вход: AGENTS, Issue, [контракт CSV](../../../Collaborator/02-research/data/structured-profiles/README.md), [сегменты](../../../Collaborator/02-research/data/structured-profiles/README-segments.md), [Runbook](../../../Collaborator/02-research/research-automation-runbook.md). Правила kind, NULL/OTHER, D29–D34 и D47–48 определены там.
 
 1. Перечитать live Research U=Проверено, проверить identity и QA; иначе WAITING_OWNER. Для синхронизации выбрать только отсутствующие ID; обновление существующих — по отдельной команде.
@@ -17,6 +19,6 @@ description: Stage 3 Collaborator — подбор и запись атрибу�
 
 **D51 (AGREED):** [AI Evaluation Framework](../../../Collaborator/04-ai/ai-evaluation.md). Операционный QA не заменяет независимую оценку классификатора; для Evals проверять пять kind/code, evidence, NULL/OTHER, reuse-first и сегментацию по действующему контракту. Без расширения спринта, новых выборок или инфраструктуры в текущих операционных задачах.
 
-**D55 (AGREED, граница целевого workflow):** Целевой интерфейс Review описан в [Runbook](../../../Collaborator/02-research/research-automation-runbook.md). До принятой миграции читать live U=«Проверено» и сохранять действующий Stage 3 owner_review_status; решения тестовой копии не дают допуск и не повышают доказательность.
+**D55 (AGREED, граница целевого workflow):** Целевой интерфейс Review описан в [Runbook](../../../Collaborator/02-research/research-automation-runbook.md). После D71 читать live U=«Проверено» на «2. Проекты», сохранять Stage 3 owner_review_status как производное от явной обработки Gate 3; решения тестовой копии не дают допуск и не повышают доказательность.
 
 **D57 (AGREED):** в целевой модели Stage 3 наследует версию Network Contribution, не оценивает независимо и не пишет новое поле в действующий CSV до миграции D53. [Runbook](../../../Collaborator/02-research/research-automation-runbook.md).

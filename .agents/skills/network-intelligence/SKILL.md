@@ -5,6 +5,8 @@ description: Анализ покрытия сети Collaborator, дефицит
 
 # Network Intelligence
 
+**D71 (20.12.2026):** обязательный [контракт действующей таблицы и правила перехода](https://github.com/kirillslyusar/collaborator/blob/main/Collaborator/02-research/research-automation-runbook.md#d71--единая-рабочая-google-sheet-перенос-интерфейса-d55d58-20122026). Исторические координаты и указания до переноса ниже не применять; при конфликте STOP.
+
 Вход: AGENTS, Issue, [методология](../../../Collaborator/02-research/network-intelligence.md), [контракт CSV](../../../Collaborator/02-research/data/structured-profiles/README.md), [сегменты](../../../Collaborator/02-research/data/structured-profiles/README-segments.md). Требования и формулы определены методологией, не Skill.
 
 1. Прочитать live четыре CSV и четыре сегментных файла, SHA, Stage 2 owner statuses; проверить связи и QA/owner отдельно. Снять текущие диапазоны и metadata четырёх вкладок.

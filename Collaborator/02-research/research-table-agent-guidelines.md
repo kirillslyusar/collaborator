@@ -1,6 +1,8 @@
 # Research & Enrichment Agent — инструкция этапа 2
 
-**AGREED D29 (2026-12-15):** рабочий [Research Registry](https://docs.google.com/spreadsheets/d/1rW7egy4PH_GIvn83mwTzINbxNhWJTHVaMah3Y_CpP9M/edit) — один лист «Проекты» **A:Y (25 колонок)**. [Точный контракт](research-registry-single-sheet-spec.md). Прежняя финансовая оценка S1–S6 и столбец обоснования **выведены из текущего исследования**; F остаётся пустым, столбца G источника масштаба больше нет. Не проводить поиск финансов, не проставлять «Неизвестно» и не переносить оценку масштаба в Stage 3.
+**D71 (20.12.2026):** обязательный [контракт действующей таблицы и правила перехода](https://github.com/kirillslyusar/collaborator/blob/main/Collaborator/02-research/research-automation-runbook.md#d71--единая-рабочая-google-sheet-перенос-интерфейса-d55d58-20122026). Исторические координаты и указания до переноса ниже не применять; при конфликте STOP.
+
+**AGREED D29 (2026-12-15):** рабочий [Research Registry](https://docs.google.com/spreadsheets/d/1rW7egy4PH_GIvn83mwTzINbxNhWJTHVaMah3Y_CpP9M/edit) — лист «2. Проекты» **A:AC (29 колонок)**. [Точный контракт](research-registry-single-sheet-spec.md). Прежняя финансовая оценка S1–S6 и столбец обоснования **выведены из текущего исследования**; F остаётся пустым, столбца G источника масштаба больше нет. Не проводить поиск финансов, не проставлять «Неизвестно» и не переносить оценку масштаба в Stage 3.
 
 ## Вход
 
@@ -21,7 +23,7 @@
 
 ## QA и отчёт
 
-После каждого выбранного ID проверить уникальность A, семантику фактов, числовой O и обоснование P, источники M/N/X, приоритет S/T и сохранение U/V/W. Запустить [Research QA](../../.agents/skills/research-qa/SKILL.md): PASS/NEEDS_REVIEW/BLOCKED с замечаниями **в отчёте**; отдельное поле QA в Google Sheets не утверждено. Не выдавать самопроверку за независимый аудит.
+После каждого выбранного ID проверить уникальность A, семантику фактов, числовой O и обоснование P, источники M/N/X, Network Contribution S/T, неизменность Z/AA и сохранение U/V/W. Запустить [Research QA](../../.agents/skills/research-qa/SKILL.md): PASS/NEEDS_REVIEW/BLOCKED с замечаниями **в отчёте**; AC отображает снимок фактического QA. Не выдавать самопроверку за независимый аудит.
 
 **Human Gate 2:** владелец сам ставит **U=«Проверено»**; только такие ID потом передаются в [Stage 3](structured-project-registry-stage3.md). Отдельного фонового триггера пока нет.
 
@@ -31,4 +33,4 @@
 ## D47/D48 — единые сегменты (AGREED)
 Обязательный контракт: `Collaborator/02-research/data/structured-profiles/README-segments.md`. Читать актуальные segments.csv, segment-groups.csv, segment-attribute-links.csv и segment-proposals.csv. Reuse-first; основной по фактической деятельности, дополнительные только подтверждённые; NULL при неопределённости, при отсутствии подходящего кода также предложение. Новый активный сегмент только после утверждения владельцем, в отличие от D33 для атрибутов. Stage 2: уточнять сегмент по источникам и передавать основания в отчёте Research без расширения Google Sheet.
 
-**D57 (AGREED):** описанное S/T — совместимый legacy формат до миграции D53. Целевая оценка Research уточняет предварительный Network Contribution Discovery по доказательствам; сохранять предыдущую версию, не конвертировать P1–P3. См. [Runbook](research-automation-runbook.md).
+**D57 (AGREED):** S/T — Network Contribution; Z/AA — legacy только чтение. Целевая оценка Research уточняет предварительный Network Contribution Discovery по доказательствам; сохранять предыдущую версию, не конвертировать P1–P3. См. [Runbook](research-automation-runbook.md).
