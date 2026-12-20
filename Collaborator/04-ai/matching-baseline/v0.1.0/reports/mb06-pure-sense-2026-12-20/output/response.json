@@ -1,0 +1,315 @@
+{
+  "component": "matching",
+  "message_type": "response",
+  "run_id": "real-d52-pure-sense-2026-12-20-v1",
+  "version": {
+    "schema_version": "0.2.0",
+    "input_snapshot_id": "real-d52-pure-sense-2026-12-20-v1",
+    "algorithm_version": "0.1.0",
+    "model_id": null,
+    "model_version": null,
+    "prompt_version": null,
+    "execution_mode": "deterministic",
+    "dataset_mode": "real",
+    "taxonomy_version": "v0.2-pilot",
+    "segment_version": "v1"
+  },
+  "status": "ok",
+  "result": {
+    "requester_id": "COL-0012",
+    "candidates": [
+      {
+        "project_id": "COL-0001",
+        "rank": 1,
+        "status": "potential",
+        "basis": {
+          "fact_refs": [
+            "COL-0001-A04",
+            "COL-0012-A01"
+          ],
+          "hypotheses": [],
+          "unknowns": [
+            "COL-0001: context/audience: недостаточно подтверждённых данных",
+            "COL-0001: context/geography: недостаточно подтверждённых данных",
+            "COL-0001: context/organization: недостаточно подтверждённых данных",
+            "COL-0001: functional/functional: недостаточно подтверждённых данных",
+            "COL-0001: semantic/aesthetic: недостаточно подтверждённых данных",
+            "COL-0012: context/audience: недостаточно подтверждённых данных",
+            "COL-0012: context/geography: недостаточно подтверждённых данных",
+            "COL-0012: context/organization: недостаточно подтверждённых данных",
+            "COL-0012: functional/functional: недостаточно подтверждённых данных",
+            "COL-0012: semantic/aesthetic: недостаточно подтверждённых данных",
+            "Competition Risk: audience_overlap не подтверждено",
+            "Competition Risk: market_overlap не подтверждено",
+            "Взаимный интерес и согласие на сотрудничество не подтверждаются этим расчётом"
+          ],
+          "intent_refs": [],
+          "interest_refs": [],
+          "preference_refs": [],
+          "constraint_refs": []
+        },
+        "explanation": "COL-0012: подтверждённые направления оценки — семантическая. COL-0012: semantic/theme — поддержанный сигнал (tag:sector:beauty). COL-0001: подтверждённые направления оценки — семантическая. COL-0001: semantic/theme — поддержанный сигнал (tag:sector:beauty). Основания Claims: COL-0001-A04, COL-0012-A01. Риск конкуренции: no_signal (диагностический сигнал, не подтверждение статуса конкурента). Потенциальный партнёр; взаимный интерес требует отдельного подтверждения."
+      },
+      {
+        "project_id": "COL-0003",
+        "rank": 2,
+        "status": "potential",
+        "basis": {
+          "fact_refs": [
+            "COL-0003-A01",
+            "COL-0012-A01"
+          ],
+          "hypotheses": [],
+          "unknowns": [
+            "COL-0003: context/audience: недостаточно подтверждённых данных",
+            "COL-0003: context/geography: недостаточно подтверждённых данных",
+            "COL-0003: context/organization: недостаточно подтверждённых данных",
+            "COL-0003: functional/functional: недостаточно подтверждённых данных",
+            "COL-0003: semantic/aesthetic: недостаточно подтверждённых данных",
+            "COL-0012: context/audience: недостаточно подтверждённых данных",
+            "COL-0012: context/geography: недостаточно подтверждённых данных",
+            "COL-0012: context/organization: недостаточно подтверждённых данных",
+            "COL-0012: functional/functional: недостаточно подтверждённых данных",
+            "COL-0012: semantic/aesthetic: недостаточно подтверждённых данных",
+            "Competition Risk: audience_overlap не подтверждено",
+            "Competition Risk: market_overlap не подтверждено",
+            "Взаимный интерес и согласие на сотрудничество не подтверждаются этим расчётом"
+          ],
+          "intent_refs": [],
+          "interest_refs": [],
+          "preference_refs": [],
+          "constraint_refs": []
+        },
+        "explanation": "COL-0012: подтверждённые направления оценки — семантическая. COL-0012: semantic/theme — поддержанный сигнал (tag:sector:beauty). COL-0003: подтверждённые направления оценки — семантическая. COL-0003: semantic/theme — поддержанный сигнал (tag:sector:beauty). Основания Claims: COL-0003-A01, COL-0012-A01. Риск конкуренции: no_signal (диагностический сигнал, не подтверждение статуса конкурента). Потенциальный партнёр; взаимный интерес требует отдельного подтверждения."
+      },
+      {
+        "project_id": "COL-0004",
+        "rank": 3,
+        "status": "potential",
+        "basis": {
+          "fact_refs": [
+            "COL-0004-A04",
+            "COL-0012-A01"
+          ],
+          "hypotheses": [],
+          "unknowns": [
+            "COL-0004: context/audience: недостаточно подтверждённых данных",
+            "COL-0004: context/geography: недостаточно подтверждённых данных",
+            "COL-0004: context/organization: недостаточно подтверждённых данных",
+            "COL-0004: functional/functional: недостаточно подтверждённых данных",
+            "COL-0004: semantic/aesthetic: недостаточно подтверждённых данных",
+            "COL-0012: context/audience: недостаточно подтверждённых данных",
+            "COL-0012: context/geography: недостаточно подтверждённых данных",
+            "COL-0012: context/organization: недостаточно подтверждённых данных",
+            "COL-0012: functional/functional: недостаточно подтверждённых данных",
+            "COL-0012: semantic/aesthetic: недостаточно подтверждённых данных",
+            "Competition Risk: audience_overlap не подтверждено",
+            "Competition Risk: market_overlap не подтверждено",
+            "Взаимный интерес и согласие на сотрудничество не подтверждаются этим расчётом"
+          ],
+          "intent_refs": [],
+          "interest_refs": [],
+          "preference_refs": [],
+          "constraint_refs": []
+        },
+        "explanation": "COL-0012: подтверждённые направления оценки — семантическая. COL-0012: semantic/theme — поддержанный сигнал (tag:sector:beauty). COL-0004: подтверждённые направления оценки — семантическая. COL-0004: semantic/theme — поддержанный сигнал (tag:sector:beauty). Основания Claims: COL-0004-A04, COL-0012-A01. Риск конкуренции: no_signal (диагностический сигнал, не подтверждение статуса конкурента). Потенциальный партнёр; взаимный интерес требует отдельного подтверждения."
+      },
+      {
+        "project_id": "COL-0007",
+        "rank": 4,
+        "status": "potential",
+        "basis": {
+          "fact_refs": [
+            "COL-0007-A07",
+            "COL-0012-A01"
+          ],
+          "hypotheses": [],
+          "unknowns": [
+            "COL-0007: context/audience: недостаточно подтверждённых данных",
+            "COL-0007: context/geography: недостаточно подтверждённых данных",
+            "COL-0007: context/organization: недостаточно подтверждённых данных",
+            "COL-0007: functional/functional: недостаточно подтверждённых данных",
+            "COL-0007: semantic/aesthetic: недостаточно подтверждённых данных",
+            "COL-0012: context/audience: недостаточно подтверждённых данных",
+            "COL-0012: context/geography: недостаточно подтверждённых данных",
+            "COL-0012: context/organization: недостаточно подтверждённых данных",
+            "COL-0012: functional/functional: недостаточно подтверждённых данных",
+            "COL-0012: semantic/aesthetic: недостаточно подтверждённых данных",
+            "Competition Risk: audience_overlap не подтверждено",
+            "Competition Risk: market_overlap не подтверждено",
+            "Взаимный интерес и согласие на сотрудничество не подтверждаются этим расчётом"
+          ],
+          "intent_refs": [],
+          "interest_refs": [],
+          "preference_refs": [],
+          "constraint_refs": []
+        },
+        "explanation": "COL-0012: подтверждённые направления оценки — семантическая. COL-0012: semantic/theme — поддержанный сигнал (tag:sector:beauty). COL-0007: подтверждённые направления оценки — семантическая. COL-0007: semantic/theme — поддержанный сигнал (tag:sector:beauty). Основания Claims: COL-0007-A07, COL-0012-A01. Риск конкуренции: no_signal (диагностический сигнал, не подтверждение статуса конкурента). Потенциальный партнёр; взаимный интерес требует отдельного подтверждения."
+      },
+      {
+        "project_id": "COL-0008",
+        "rank": 5,
+        "status": "potential",
+        "basis": {
+          "fact_refs": [
+            "COL-0008-A02",
+            "COL-0012-A01"
+          ],
+          "hypotheses": [],
+          "unknowns": [
+            "COL-0008: context/audience: недостаточно подтверждённых данных",
+            "COL-0008: context/geography: недостаточно подтверждённых данных",
+            "COL-0008: context/organization: недостаточно подтверждённых данных",
+            "COL-0008: functional/functional: недостаточно подтверждённых данных",
+            "COL-0008: semantic/aesthetic: недостаточно подтверждённых данных",
+            "COL-0012: context/audience: недостаточно подтверждённых данных",
+            "COL-0012: context/geography: недостаточно подтверждённых данных",
+            "COL-0012: context/organization: недостаточно подтверждённых данных",
+            "COL-0012: functional/functional: недостаточно подтверждённых данных",
+            "COL-0012: semantic/aesthetic: недостаточно подтверждённых данных",
+            "Competition Risk: audience_overlap не подтверждено",
+            "Competition Risk: market_overlap не подтверждено",
+            "Взаимный интерес и согласие на сотрудничество не подтверждаются этим расчётом"
+          ],
+          "intent_refs": [],
+          "interest_refs": [],
+          "preference_refs": [],
+          "constraint_refs": []
+        },
+        "explanation": "COL-0012: подтверждённые направления оценки — семантическая. COL-0012: semantic/theme — поддержанный сигнал (tag:sector:beauty). COL-0008: подтверждённые направления оценки — семантическая. COL-0008: semantic/theme — поддержанный сигнал (tag:sector:beauty). Основания Claims: COL-0008-A02, COL-0012-A01. Риск конкуренции: no_signal (диагностический сигнал, не подтверждение статуса конкурента). Потенциальный партнёр; взаимный интерес требует отдельного подтверждения."
+      },
+      {
+        "project_id": "COL-0010",
+        "rank": 6,
+        "status": "potential",
+        "basis": {
+          "fact_refs": [
+            "COL-0010-A01",
+            "COL-0012-A01"
+          ],
+          "hypotheses": [],
+          "unknowns": [
+            "COL-0010: context/audience: недостаточно подтверждённых данных",
+            "COL-0010: context/geography: недостаточно подтверждённых данных",
+            "COL-0010: context/organization: недостаточно подтверждённых данных",
+            "COL-0010: functional/functional: недостаточно подтверждённых данных",
+            "COL-0010: semantic/aesthetic: недостаточно подтверждённых данных",
+            "COL-0012: context/audience: недостаточно подтверждённых данных",
+            "COL-0012: context/geography: недостаточно подтверждённых данных",
+            "COL-0012: context/organization: недостаточно подтверждённых данных",
+            "COL-0012: functional/functional: недостаточно подтверждённых данных",
+            "COL-0012: semantic/aesthetic: недостаточно подтверждённых данных",
+            "Competition Risk: audience_overlap не подтверждено",
+            "Competition Risk: market_overlap не подтверждено",
+            "Взаимный интерес и согласие на сотрудничество не подтверждаются этим расчётом"
+          ],
+          "intent_refs": [],
+          "interest_refs": [],
+          "preference_refs": [],
+          "constraint_refs": []
+        },
+        "explanation": "COL-0012: подтверждённые направления оценки — семантическая. COL-0012: semantic/theme — поддержанный сигнал (tag:sector:beauty). COL-0010: подтверждённые направления оценки — семантическая. COL-0010: semantic/theme — поддержанный сигнал (tag:sector:beauty). Основания Claims: COL-0010-A01, COL-0012-A01. Риск конкуренции: no_signal (диагностический сигнал, не подтверждение статуса конкурента). Потенциальный партнёр; взаимный интерес требует отдельного подтверждения."
+      },
+      {
+        "project_id": "COL-0011",
+        "rank": 7,
+        "status": "potential",
+        "basis": {
+          "fact_refs": [
+            "COL-0011-A04",
+            "COL-0012-A01"
+          ],
+          "hypotheses": [],
+          "unknowns": [
+            "COL-0011: context/audience: недостаточно подтверждённых данных",
+            "COL-0011: context/geography: недостаточно подтверждённых данных",
+            "COL-0011: context/organization: недостаточно подтверждённых данных",
+            "COL-0011: functional/functional: недостаточно подтверждённых данных",
+            "COL-0011: semantic/aesthetic: недостаточно подтверждённых данных",
+            "COL-0012: context/audience: недостаточно подтверждённых данных",
+            "COL-0012: context/geography: недостаточно подтверждённых данных",
+            "COL-0012: context/organization: недостаточно подтверждённых данных",
+            "COL-0012: functional/functional: недостаточно подтверждённых данных",
+            "COL-0012: semantic/aesthetic: недостаточно подтверждённых данных",
+            "Competition Risk: audience_overlap не подтверждено",
+            "Competition Risk: market_overlap не подтверждено",
+            "Взаимный интерес и согласие на сотрудничество не подтверждаются этим расчётом"
+          ],
+          "intent_refs": [],
+          "interest_refs": [],
+          "preference_refs": [],
+          "constraint_refs": []
+        },
+        "explanation": "COL-0012: подтверждённые направления оценки — семантическая. COL-0012: semantic/theme — поддержанный сигнал (tag:sector:beauty). COL-0011: подтверждённые направления оценки — семантическая. COL-0011: semantic/theme — поддержанный сигнал (tag:sector:beauty). Основания Claims: COL-0011-A04, COL-0012-A01. Риск конкуренции: no_signal (диагностический сигнал, не подтверждение статуса конкурента). Потенциальный партнёр; взаимный интерес требует отдельного подтверждения."
+      },
+      {
+        "project_id": "COL-0013",
+        "rank": 8,
+        "status": "potential",
+        "basis": {
+          "fact_refs": [
+            "COL-0012-A01",
+            "COL-0013-A01"
+          ],
+          "hypotheses": [],
+          "unknowns": [
+            "COL-0012: context/audience: недостаточно подтверждённых данных",
+            "COL-0012: context/geography: недостаточно подтверждённых данных",
+            "COL-0012: context/organization: недостаточно подтверждённых данных",
+            "COL-0012: functional/functional: недостаточно подтверждённых данных",
+            "COL-0012: semantic/aesthetic: недостаточно подтверждённых данных",
+            "COL-0013: context/audience: недостаточно подтверждённых данных",
+            "COL-0013: context/geography: недостаточно подтверждённых данных",
+            "COL-0013: context/organization: недостаточно подтверждённых данных",
+            "COL-0013: functional/functional: недостаточно подтверждённых данных",
+            "COL-0013: semantic/aesthetic: недостаточно подтверждённых данных",
+            "Competition Risk: audience_overlap не подтверждено",
+            "Competition Risk: market_overlap не подтверждено",
+            "Взаимный интерес и согласие на сотрудничество не подтверждаются этим расчётом"
+          ],
+          "intent_refs": [],
+          "interest_refs": [],
+          "preference_refs": [],
+          "constraint_refs": []
+        },
+        "explanation": "COL-0012: подтверждённые направления оценки — семантическая. COL-0012: semantic/theme — поддержанный сигнал (tag:sector:beauty). COL-0013: подтверждённые направления оценки — семантическая. COL-0013: semantic/theme — поддержанный сигнал (tag:sector:beauty). Основания Claims: COL-0012-A01, COL-0013-A01. Риск конкуренции: no_signal (диагностический сигнал, не подтверждение статуса конкурента). Потенциальный партнёр; взаимный интерес требует отдельного подтверждения."
+      }
+    ]
+  },
+  "evidence": [
+    "COL-0001-A04-fresh-evidence",
+    "COL-0003-A01-fresh-evidence",
+    "COL-0004-A04-fresh-evidence",
+    "COL-0007-A07-fresh-evidence",
+    "COL-0008-A02-fresh-evidence",
+    "COL-0010-A01-fresh-evidence",
+    "COL-0011-A04-fresh-evidence",
+    "COL-0012-A01-fresh-evidence",
+    "COL-0013-A01-fresh-evidence"
+  ],
+  "assumptions": [
+    "Оценка экспертного baseline не является вероятностью мэтча.",
+    "Правила межатрибутных связей остаются HYPOTHESIS.",
+    "Мягкие ограничения, не связанные с конкуренцией: числовой учёт OPEN."
+  ],
+  "warnings": [
+    {
+      "code": "CANDIDATE_UNKNOWN_SCORE",
+      "message": "Недостаточно данных для двусторонней оценки.",
+      "severity": "warning",
+      "object_refs": [
+        "COL-0005",
+        "COL-0006",
+        "COL-0018",
+        "COL-0019",
+        "COL-0440",
+        "COL-0442",
+        "COL-0472",
+        "COL-0786",
+        "COL-0787",
+        "COL-0788"
+      ]
+    }
+  ],
+  "errors": []
+}

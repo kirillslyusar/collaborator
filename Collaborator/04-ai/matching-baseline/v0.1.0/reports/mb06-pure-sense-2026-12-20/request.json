@@ -1,0 +1,2436 @@
+{
+  "component": "matching",
+  "run_id": "real-d52-pure-sense-2026-12-20-v1",
+  "version": {
+    "schema_version": "0.2.0",
+    "input_snapshot_id": "real-d52-pure-sense-2026-12-20-v1",
+    "algorithm_version": "0.1.0",
+    "model_id": null,
+    "model_version": null,
+    "prompt_version": null,
+    "execution_mode": "deterministic",
+    "dataset_mode": "real",
+    "taxonomy_version": "v0.2-pilot",
+    "segment_version": "v1"
+  },
+  "message_type": "request",
+  "input": {
+    "context": {
+      "snapshot_id": "real-d52-pure-sense-2026-12-20-v1",
+      "profiles": [
+        {
+          "project_id": "COL-0003",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0003",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0003",
+              "project_id": "COL-0003",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0003",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0003",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0003-A01"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0005",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0005",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0005",
+              "project_id": "COL-0005",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0005",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0005",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0005-A03"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0010",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0010",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0010",
+              "project_id": "COL-0010",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0010",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0010",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0010-A01"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0012",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0012",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0012",
+              "project_id": "COL-0012",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0012",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0012",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0012-A01",
+            "COL-0012-A03",
+            "COL-0012-A06",
+            "COL-0012-A08"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0013",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0013",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0013"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0013",
+              "project_id": "COL-0013",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0013",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0013",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0013-A01"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0001",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0001",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0001"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0001",
+              "project_id": "COL-0001",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0001",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0001",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0001-A04"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0004",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0004",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0004",
+              "project_id": "COL-0004",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0004",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0004",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0004-A04"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0007",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0007",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0007",
+              "project_id": "COL-0007",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0007",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0007",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0007-A07"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0008",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0008",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0008"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0008",
+              "project_id": "COL-0008",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0008",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0008",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0008-A02"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0018",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0018",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0018"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0018",
+              "project_id": "COL-0018",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0018",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0018",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0018-A02",
+            "COL-0018-A03"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0019",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0019",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0019"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0019",
+              "project_id": "COL-0019",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0019",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0019",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0019-A02"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0006",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0006",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0006"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0006",
+              "project_id": "COL-0006",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0006",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0006",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0006-A02"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0011",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0011",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0011"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0011",
+              "project_id": "COL-0011",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0011",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0011",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0011-A02",
+            "COL-0011-A04"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0440",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0440",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0440"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0440",
+              "project_id": "COL-0440",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0440",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0440",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0440-A03"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0442",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0442",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0442"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0442",
+              "project_id": "COL-0442",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0442",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0442",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0442-A02"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0472",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0472",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0472"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0472",
+              "project_id": "COL-0472",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0472",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0472",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0472-A07",
+            "COL-0472-A11"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0786",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0786",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0786",
+              "project_id": "COL-0786",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0786",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0786",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0786-A03"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0787",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0787",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0787"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0787",
+              "project_id": "COL-0787",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0787",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0787",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0787-A03"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        },
+        {
+          "project_id": "COL-0788",
+          "snapshot_id": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0788",
+          "origin": "real",
+          "identity_status": "confirmed",
+          "qa": {
+            "status": "NEEDS_REVIEW",
+            "method": "self_check",
+            "issues": [
+              {
+                "code": "LEGACY_QA_NEEDS_REVIEW",
+                "message": "Остаточная проверка полноты/семантики исходного профиля не завершена; свежая QA только перечисленных фактов.",
+                "severity": "warning",
+                "object_refs": [
+                  "COL-0788"
+                ]
+              }
+            ]
+          },
+          "gate": {
+            "review": {
+              "review_id": "D52-COL-0788",
+              "project_id": "COL-0788",
+              "stage": "structured_profiles",
+              "subject_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0788",
+              "decision": "approved",
+              "reviewed_at": null,
+              "comment": "D52 18.12.2026; принят исходный профиль, сверены blob SHA; неизменённые утверждения в ограниченной проекции; точное время неизвестно.",
+              "actor": "owner"
+            },
+            "current_version": "D52-accepted-bba37e969e3fb704508c6a328018c6d55c341488-COL-0788",
+            "technical_equivalence": null
+          },
+          "claim_ids": [
+            "COL-0788-A02"
+          ],
+          "network_assessment_id": null,
+          "research_readiness": null,
+          "icp": null
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "COL-0012-A01",
+          "project_id": "COL-0012",
+          "kind": "tag",
+          "code": "sector:beauty",
+          "label": "Парфюмерия",
+          "value": "Бренд авторских парфюмерных ароматов",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0012-A01-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Возможность использования в коллаборации не подтверждена."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0012-A03",
+          "project_id": "COL-0012",
+          "kind": "product",
+          "code": "product:fragrance",
+          "label": "Парфюмерные ароматы",
+          "value": "На сайте представлены авторские ароматы-состояния",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0012-A03-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Возможность использования в коллаборации не подтверждена."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0012-A06",
+          "project_id": "COL-0012",
+          "kind": "service",
+          "code": "service:custom_fragrance_creation",
+          "label": "Индивидуальная парфюмерная сессия",
+          "value": "Официально предлагается персональная работа с парфюмером для создания уникального аромата",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0012-A06-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Новый код на рассмотрении владельца; OTHER не является утверждённым тегом."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0012-A08",
+          "project_id": "COL-0012",
+          "kind": "service",
+          "code": "service:perfume_bar",
+          "label": "Парфюмерный бар",
+          "value": "На сайте отдельно предлагается парфюмерный бар как интерактивная услуга",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0012-A08-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Новый код на рассмотрении владельца; OTHER не является утверждённым тегом."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0018-A02",
+          "project_id": "COL-0018",
+          "kind": "product",
+          "code": "product:designer_jewelry",
+          "label": "Украшения из камней и жемчуга",
+          "value": "На сайте представлены лимитированные украшения из натуральных камней и жемчуга.",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0018-A02-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Не означает готовность к сотрудничеству или наличие свободных мощностей."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0018-A03",
+          "project_id": "COL-0018",
+          "kind": "service",
+          "code": "service:custom_jewelry_design",
+          "label": "Изготовление украшений на заказ",
+          "value": "Бренд публично предлагает индивидуальное изготовление украшений с проработкой дизайна.",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0018-A03-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Не означает готовность к сотрудничеству или наличие свободных мощностей."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0019-A02",
+          "project_id": "COL-0019",
+          "kind": "product",
+          "code": "product:designer_jewelry",
+          "label": "Серебряные и золотые украшения",
+          "value": "На сайте представлены коллекции колец, серёг и других украшений из серебра и золота.",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0019-A02-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Не означает готовность к сотрудничеству или наличие свободных мощностей."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0011-A02",
+          "project_id": "COL-0011",
+          "kind": "product",
+          "code": "product:scented_candle",
+          "label": "Ароматические свечи",
+          "value": "Каталог содержит ароматическую свечу",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0011-A02-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Доступность для партнёров не подтверждена"
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0011-A04",
+          "project_id": "COL-0011",
+          "kind": "tag",
+          "code": "sector:beauty",
+          "label": "Косметика",
+          "value": "Основной ассортимент ухода",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0011-A04-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Доступность для партнёров не подтверждена"
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0440-A03",
+          "project_id": "COL-0440",
+          "kind": "product",
+          "code": "product:art_print_edition",
+          "label": "Тиражная художественная графика",
+          "value": "Издательская деятельность и авторские тиражи",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0440-A03-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Доступность для партнёров не подтверждена"
+          ],
+          "legacy_status": "partner_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0442-A02",
+          "project_id": "COL-0442",
+          "kind": "resource",
+          "code": "resource:exhibition_space",
+          "label": "Выставочное пространство",
+          "value": "Экспозиционная площадка в Москве и Нижнем Новгороде",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0442-A02-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Доступность для партнёров не подтверждена"
+          ],
+          "legacy_status": "partner_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0786-A03",
+          "project_id": "COL-0786",
+          "kind": "product",
+          "code": "product:art_print_edition",
+          "label": "Тиражная художественная графика",
+          "value": "Каталог собственных издательских тиражей",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0786-A03-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Доступность для партнёров не подтверждена"
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0787-A03",
+          "project_id": "COL-0787",
+          "kind": "resource",
+          "code": "resource:exhibition_space",
+          "label": "Выставочное пространство",
+          "value": "650 м², галерея и восемь отдельных помещений",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0787-A03-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Доступность для партнёров не подтверждена"
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0788-A02",
+          "project_id": "COL-0788",
+          "kind": "resource",
+          "code": "resource:exhibition_space",
+          "label": "Выставочное пространство",
+          "value": "Независимая галерея и резиденция",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0788-A02-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Доступность для партнёров не подтверждена"
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0472-A07",
+          "project_id": "COL-0472",
+          "kind": "resource",
+          "code": "resource:exhibition_space",
+          "label": "Выставочное пространство",
+          "value": "Галерея центра проводит выставки",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0472-A07-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Доступность партнёрам не подтверждена"
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0472-A11",
+          "project_id": "COL-0472",
+          "kind": "service",
+          "code": "service:cultural_event_production",
+          "label": "Организация культурных мероприятий для заказчиков",
+          "value": "Предлагается организация фестивалей и конференций",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0472-A11-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Конкретная доступность не подтверждена"
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0003-A01",
+          "project_id": "COL-0003",
+          "kind": "tag",
+          "code": "sector:beauty",
+          "label": "Косметика",
+          "value": "Многофункциональная косметика",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0003-A01-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Возможность использования в коллаборации не подтверждена."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0010-A01",
+          "project_id": "COL-0010",
+          "kind": "tag",
+          "code": "sector:beauty",
+          "label": "Косметика",
+          "value": "Бренд мужской косметики",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0010-A01-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Возможность использования в коллаборации не подтверждена."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0013-A01",
+          "project_id": "COL-0013",
+          "kind": "tag",
+          "code": "sector:beauty",
+          "label": "Натуральная косметика",
+          "value": "Бренд натуральной косметики и товаров ухода",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0013-A01-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Возможность использования в коллаборации не подтверждена."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0001-A04",
+          "project_id": "COL-0001",
+          "kind": "tag",
+          "code": "sector:beauty",
+          "label": "Натуральная косметика",
+          "value": "Бренд позиционирует продукты как натуральную косметику.",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0001-A04-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Не означает готовность к сотрудничеству или наличие свободных мощностей."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0004-A04",
+          "project_id": "COL-0004",
+          "kind": "tag",
+          "code": "sector:beauty",
+          "label": "Мыло и уход",
+          "value": "La Corvette выпускает мыло и уходовую продукцию.",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0004-A04-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Не означает готовность к сотрудничеству или наличие свободных мощностей."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0007-A07",
+          "project_id": "COL-0007",
+          "kind": "tag",
+          "code": "sector:beauty",
+          "label": "Косметика и парфюмерия",
+          "value": "Официальное позиционирование — натуральная косметика и парфюмерия.",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0007-A07-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Не означает готовность к сотрудничеству или наличие свободных мощностей."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0008-A02",
+          "project_id": "COL-0008",
+          "kind": "tag",
+          "code": "sector:beauty",
+          "label": "Уходовая косметика",
+          "value": "Бренд предлагает средства ухода за волосами и телом.",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0008-A02-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Не означает готовность к сотрудничеству или наличие свободных мощностей."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0005-A03",
+          "project_id": "COL-0005",
+          "kind": "product",
+          "code": "product:temporary_tattoo",
+          "label": "Переводные временные татуировки",
+          "value": "Бренд выпускает переводные татуировки для тела и аксессуаров",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0005-A03-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Новый код на рассмотрении владельца; OTHER не является утверждённым тегом."
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        },
+        {
+          "claim_id": "COL-0006-A02",
+          "project_id": "COL-0006",
+          "kind": "product",
+          "code": "product:fragrance",
+          "label": "Парфюмерные ароматы",
+          "value": "Перечень ароматов, сохранённых после ребрендинга",
+          "knowledge": "known",
+          "nature": "fact",
+          "origin": "real",
+          "verification": "verified",
+          "temporal": "current",
+          "classification_status": "active",
+          "qa": {
+            "status": "PASS",
+            "method": "self_check",
+            "issues": []
+          },
+          "evidence_ids": [
+            "COL-0006-A02-fresh-evidence"
+          ],
+          "partner_availability": "not_confirmed",
+          "availability_claim_id": null,
+          "constraints": [
+            "Доступность для партнёров не подтверждена"
+          ],
+          "legacy_status": "official_verified",
+          "taxonomy_proposal_id": null
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "COL-0012-A01-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://puresense.me/",
+          "name": "https://puresense.me/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0012-A03-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://puresense.me/",
+          "name": "https://puresense.me/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0012-A06-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://puresense.me/catalog/meropriyatiya/sozdanie-individualnogo-aromata",
+          "name": "https://puresense.me/catalog/meropriyatiya/sozdanie-individualnogo-aromata",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0012-A08-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://puresense.me/catalog/meropriyatiya-uslugi/parfyumernyy-bar",
+          "name": "https://puresense.me/catalog/meropriyatiya-uslugi/parfyumernyy-bar",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0018-A02-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://viamore.ru/about",
+          "name": "https://viamore.ru/about",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0018-A03-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://viamore.ru/about",
+          "name": "https://viamore.ru/about",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0019-A02-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://fiancejewelry.com/",
+          "name": "https://fiancejewelry.com/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0011-A02-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://2211cosmetics.com/products/skincare/357",
+          "name": "https://2211cosmetics.com/products/skincare/357",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0011-A04-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://2211cosmetics.com/",
+          "name": "https://2211cosmetics.com/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0440-A03-fresh-source",
+          "origin": "real",
+          "type": "partner",
+          "uri": "https://fabrikacci.com/residents/piranezi-lab.html",
+          "name": "https://fabrikacci.com/residents/piranezi-lab.html",
+          "legacy_source_type": "partner_site"
+        },
+        {
+          "source_id": "COL-0442-A02-fresh-source",
+          "origin": "real",
+          "type": "partner",
+          "uri": "https://winzavod.ru/residents/gallery/futuro/",
+          "name": "https://winzavod.ru/residents/gallery/futuro/",
+          "legacy_source_type": "partner_site"
+        },
+        {
+          "source_id": "COL-0786-A03-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://community-print.ru/",
+          "name": "https://community-print.ru/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0787-A03-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://barnkaliningrad.ru/",
+          "name": "https://barnkaliningrad.ru/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0788-A02-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://devyatnadtsat.com/about",
+          "name": "https://devyatnadtsat.com/about",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0472-A07-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://s-m-e-n-a.org/exhibitions/",
+          "name": "https://s-m-e-n-a.org/exhibitions/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0472-A11-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://s-m-e-n-a.org/kak-smena-razvivaet-knizhnuju-kulturu-v-kazani-tatarstane-i-rossii/",
+          "name": "https://s-m-e-n-a.org/kak-smena-razvivaet-knizhnuju-kulturu-v-kazani-tatarstane-i-rossii/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0003-A01-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://camocvet.ru/about",
+          "name": "https://camocvet.ru/about",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0010-A01-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://www.brocosmetics.ru/",
+          "name": "https://www.brocosmetics.ru/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0013-A01-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://botanicgarden.ru/",
+          "name": "https://botanicgarden.ru/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0001-A04-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://www.dixon-cosmetics.ru/",
+          "name": "https://www.dixon-cosmetics.ru/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0004-A04-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://www.la-corvette.com/la-corvette/",
+          "name": "https://www.la-corvette.com/la-corvette/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0007-A07-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://itrustnature.ru/",
+          "name": "https://itrustnature.ru/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0008-A02-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://beautyminimalist.pro/",
+          "name": "https://beautyminimalist.pro/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0005-A03-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://unicornsout.ru/",
+          "name": "https://unicornsout.ru/",
+          "legacy_source_type": "official_site"
+        },
+        {
+          "source_id": "COL-0006-A02-fresh-source",
+          "origin": "real",
+          "type": "official",
+          "uri": "https://nopefrume.ru/",
+          "name": "https://nopefrume.ru/",
+          "legacy_source_type": "official_site"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "COL-0012-A01-fresh-evidence",
+          "claim_id": "COL-0012-A01",
+          "project_id": "COL-0012",
+          "source_id": "COL-0012-A01-fresh-source",
+          "locator": "Заголовок и категории каталога: авторская парфюмерия; строки 24–29.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0012-E01; исходная дата 2026-12-14; исходная ссылка https://puresense.me/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0012-A03-fresh-evidence",
+          "claim_id": "COL-0012-A03",
+          "project_id": "COL-0012",
+          "source_id": "COL-0012-A03-fresh-source",
+          "locator": "Заголовок и каталог ароматов-состояний; строки 24–29.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0012-E03; исходная дата 2026-12-14; исходная ссылка https://puresense.me/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0012-A06-fresh-evidence",
+          "claim_id": "COL-0012-A06",
+          "project_id": "COL-0012",
+          "source_id": "COL-0012-A06-fresh-source",
+          "locator": "Описание персональной сессии с парфюмером; строки 38–45.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0012-E06; исходная дата 2026-12-14; исходная ссылка https://puresense.me/catalog/meropriyatiya/sozdanie-individualnogo-aromata"
+          ]
+        },
+        {
+          "evidence_id": "COL-0012-A08-fresh-evidence",
+          "claim_id": "COL-0012-A08",
+          "project_id": "COL-0012",
+          "source_id": "COL-0012-A08-fresh-source",
+          "locator": "Интерактивная станция создания аромата; строки 30–57.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0012-E08; исходная дата 2026-12-14; исходная ссылка https://puresense.me/catalog/meropriyatiya-uslugi/parfyumernyy-bar"
+          ]
+        },
+        {
+          "evidence_id": "COL-0018-A02-fresh-evidence",
+          "claim_id": "COL-0018-A02",
+          "project_id": "COL-0018",
+          "source_id": "COL-0018-A02-fresh-source",
+          "locator": "Лимитированные украшения из камней и жемчуга; строки 39–41.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0018-E02; исходная дата 2026-12-15; исходная ссылка https://viamore.ru/about"
+          ]
+        },
+        {
+          "evidence_id": "COL-0018-A03-fresh-evidence",
+          "claim_id": "COL-0018-A03",
+          "project_id": "COL-0018",
+          "source_id": "COL-0018-A03-fresh-source",
+          "locator": "Индивидуальные заказы с проработкой дизайна; строка 41.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0018-E03; исходная дата 2026-12-15; исходная ссылка https://viamore.ru/about"
+          ]
+        },
+        {
+          "evidence_id": "COL-0019-A02-fresh-evidence",
+          "claim_id": "COL-0019-A02",
+          "project_id": "COL-0019",
+          "source_id": "COL-0019-A02-fresh-source",
+          "locator": "Каталог: кольца и серьги из серебра и золота; строки 68, 139–151.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0019-E02; исходная дата 2026-12-15; исходная ссылка https://fiancejewelry.com/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0011-A02-fresh-evidence",
+          "claim_id": "COL-0011-A02",
+          "project_id": "COL-0011",
+          "source_id": "COL-0011-A02-fresh-source",
+          "locator": "Карточка CE ароматической свечи, описание воска и аромата; строки 20–27.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0011-E02; исходная дата 2026-12-15; исходная ссылка https://2211cosmetics.com/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0011-A04-fresh-evidence",
+          "claim_id": "COL-0011-A04",
+          "project_id": "COL-0011",
+          "source_id": "COL-0011-A04-fresh-source",
+          "locator": "Главная страница: уход за лицом, волосами и телом.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0011-E04; исходная дата 2026-12-15; исходная ссылка https://2211cosmetics.com/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0440-A03-fresh-evidence",
+          "claim_id": "COL-0440-A03",
+          "project_id": "COL-0440",
+          "source_id": "COL-0440-A03-fresh-source",
+          "locator": "Описание создания авторских тиражей, строки 33–35; актуальный каталог https://piranesilab.ru/catalog/ и новости новых изданий, строка 93. Наличие конкретного тиража неизвестно.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "partner_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0440-E03; исходная дата 2026-12-15; исходная ссылка https://fabrikacci.com/residents/piranezi-lab.html"
+          ]
+        },
+        {
+          "evidence_id": "COL-0442-A02-fresh-evidence",
+          "claim_id": "COL-0442-A02",
+          "project_id": "COL-0442",
+          "source_id": "COL-0442-A02-fresh-source",
+          "locator": "Экспозиции в Нижнем Новгороде и Москве, действующая выставка; строки 204–209.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "partner_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0442-E02; исходная дата 2026-12-15; исходная ссылка https://winzavod.ru/residents/gallery/futuro/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0786-A03-fresh-evidence",
+          "claim_id": "COL-0786-A03",
+          "project_id": "COL-0786",
+          "source_id": "COL-0786-A03-fresh-source",
+          "locator": "Каталог эксклюзивных авторских тиражей издательства мастерской; строки 57–59.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0786-E03; исходная дата 2026-12-15; исходная ссылка https://community-print.ru/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0787-A03-fresh-evidence",
+          "claim_id": "COL-0787-A03",
+          "project_id": "COL-0787",
+          "source_id": "COL-0787-A03-fresh-source",
+          "locator": "650 м², галерея, восемь мастерских для выставок; строки 27–41.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0787-E03; исходная дата 2026-12-15; исходная ссылка https://barnkaliningrad.ru/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0788-A02-fresh-evidence",
+          "claim_id": "COL-0788-A02",
+          "project_id": "COL-0788",
+          "source_id": "COL-0788-A02-fresh-source",
+          "locator": "О галерее/резиденции и художественных проектах; строки 3–12.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0788-E02; исходная дата 2026-12-15; исходная ссылка https://devyatnadtsat.com/about"
+          ]
+        },
+        {
+          "evidence_id": "COL-0472-A07-fresh-evidence",
+          "claim_id": "COL-0472-A07",
+          "project_id": "COL-0472",
+          "source_id": "COL-0472-A07-fresh-source",
+          "locator": "Архив и текущие выставки, включая галерею Смена; строки 284–294, 493–534.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0472-E07; исходная дата 2026-12-15; исходная ссылка https://s-m-e-n-a.org/o-smene/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0472-A11-fresh-evidence",
+          "claim_id": "COL-0472-A11",
+          "project_id": "COL-0472",
+          "source_id": "COL-0472-A11-fresh-source",
+          "locator": "Открытое предложение помощи в организации фестивалей и конференций; строки 149–151.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0472-E11; исходная дата 2026-12-15; исходная ссылка https://s-m-e-n-a.org/kak-smena-razvivaet-knizhnuju-kulturu-v-kazani-tatarstane-i-rossii/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0003-A01-fresh-evidence",
+          "claim_id": "COL-0003-A01",
+          "project_id": "COL-0003",
+          "source_id": "COL-0003-A01-fresh-source",
+          "locator": "Описание многофункциональной косметики; строки 127, 159.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0003-E01; исходная дата 2026-12-14; исходная ссылка https://camocvet.ru/about"
+          ]
+        },
+        {
+          "evidence_id": "COL-0010-A01-fresh-evidence",
+          "claim_id": "COL-0010-A01",
+          "project_id": "COL-0010",
+          "source_id": "COL-0010-A01-fresh-source",
+          "locator": "Описание мужской косметики; строки 11–14.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0010-E01; исходная дата 2026-12-14; исходная ссылка https://www.brocosmetics.ru/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0013-A01-fresh-evidence",
+          "claim_id": "COL-0013-A01",
+          "project_id": "COL-0013",
+          "source_id": "COL-0013-A01-fresh-source",
+          "locator": "Натуральная косметика и аксессуары; строка 25.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0013-E01; исходная дата 2026-12-14; исходная ссылка https://botanicgarden.ru/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0001-A04-fresh-evidence",
+          "claim_id": "COL-0001-A04",
+          "project_id": "COL-0001",
+          "source_id": "COL-0001-A04-fresh-source",
+          "locator": "Заголовок магазина натуральной косметики.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0001-E04; исходная дата 2026-12-15; исходная ссылка https://www.dixon-cosmetics.ru/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0004-A04-fresh-evidence",
+          "claim_id": "COL-0004-A04",
+          "project_id": "COL-0004",
+          "source_id": "COL-0004-A04-fresh-source",
+          "locator": "Марка мыла и ухода за телом; строки 25–27.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0004-E04; исходная дата 2026-12-15; исходная ссылка https://www.la-corvette.com/en/categorie-produit/savon-de-marseille/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0007-A07-fresh-evidence",
+          "claim_id": "COL-0007-A07",
+          "project_id": "COL-0007",
+          "source_id": "COL-0007-A07-fresh-source",
+          "locator": "Заголовок страницы: косметика и парфюмерия из эфирных масел; каталог.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0007-E07; исходная дата 2026-12-15; исходная ссылка https://itrustnature.ru/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0008-A02-fresh-evidence",
+          "claim_id": "COL-0008-A02",
+          "project_id": "COL-0008",
+          "source_id": "COL-0008-A02-fresh-source",
+          "locator": "Описание продуктов для волос и тела; строки 236, 249.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0008-E02; исходная дата 2026-12-15; исходная ссылка https://beautyminimalist.pro/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0005-A03-fresh-evidence",
+          "claim_id": "COL-0005-A03",
+          "project_id": "COL-0005",
+          "source_id": "COL-0005-A03-fresh-source",
+          "locator": "Каталог переводных татуировок, строки 63–94, 128–138.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0005-E03; исходная дата 2026-12-14; исходная ссылка https://unicornsout.ru/"
+          ]
+        },
+        {
+          "evidence_id": "COL-0006-A02-fresh-evidence",
+          "claim_id": "COL-0006-A02",
+          "project_id": "COL-0006",
+          "source_id": "COL-0006-A02-fresh-source",
+          "locator": "Каталог парфюмерии после ребрендинга, строки 13–49, 527.",
+          "relation": "supports",
+          "observed_at": null,
+          "checked_at": "2026-12-20T14:28:56Z",
+          "legacy_status": "official_verified",
+          "limitations": [
+            "Публичное описание; фактическое наличие на дату и партнёрская доступность не установлены.",
+            "Самопроверка извлечённого веб-представления, не независимая QA.",
+            "Legacy evidence COL-0006-E02; исходная дата 2026-12-15; исходная ссылка https://unnaparfum.ru/"
+          ]
+        }
+      ],
+      "network_assessments": [],
+      "intents": [],
+      "interests": [],
+      "preferences": [],
+      "constraints": [],
+      "behavior_events": [],
+      "behavior_inferences": [],
+      "taxonomy_entries": [
+        {
+          "kind": "tag",
+          "code": "sector:beauty",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "format:brand",
+          "status": "pilot"
+        },
+        {
+          "kind": "product",
+          "code": "product:cosmetics",
+          "status": "pilot"
+        },
+        {
+          "kind": "resource",
+          "code": "resource:own_cosmetics_production",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "production:in_house",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "geography:ru-spb",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "sales_channel:own_online_store",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "production:custom_order",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "sales_model:mixed",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "production:outsourced",
+          "status": "pilot"
+        },
+        {
+          "kind": "resource",
+          "code": "resource:rented_lab_access",
+          "status": "pilot"
+        },
+        {
+          "kind": "product",
+          "code": "product:fragrance",
+          "status": "pilot"
+        },
+        {
+          "kind": "resource",
+          "code": "resource:perfumer_team",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "operation:made_to_order",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "sales_channel:wholesale",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "geography:fr-marseille",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "positioning:gender_neutral",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "positioning:minimalist",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "sector:jewelry",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "positioning:handmade",
+          "status": "pilot"
+        },
+        {
+          "kind": "product",
+          "code": "product:temporary_tattoo",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:custom_temporary_tattoo_printing",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:custom_fragrance_creation",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:perfume_bar",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:contract_cosmetics_manufacturing",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:corporate_gifts_turnkey",
+          "status": "pilot"
+        },
+        {
+          "kind": "resource",
+          "code": "resource:soap_factory",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:business_fragrance_development",
+          "status": "pilot"
+        },
+        {
+          "kind": "product",
+          "code": "product:designer_jewelry",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:custom_jewelry_design",
+          "status": "pilot"
+        },
+        {
+          "kind": "resource",
+          "code": "resource:tattoo_design_catalog",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:soap_factory_tours_workshops",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:event_space_rental",
+          "status": "pilot"
+        },
+        {
+          "kind": "competency",
+          "code": "B2B_CUSTOM_COSMETICS_LINE",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:private_label_cosmetics_launch",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:made_to_measure_jewelry",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:personalized_skin_care_program",
+          "status": "pilot"
+        },
+        {
+          "kind": "competency",
+          "code": "PROD_COSMETICS",
+          "status": "pilot"
+        },
+        {
+          "kind": "competency",
+          "code": "PROD_PERFUME",
+          "status": "pilot"
+        },
+        {
+          "kind": "competency",
+          "code": "PROD_PRINT",
+          "status": "pilot"
+        },
+        {
+          "kind": "competency",
+          "code": "PROD_JEWELRY",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "sustainability:packaging_takeback",
+          "status": "pilot"
+        },
+        {
+          "kind": "resource",
+          "code": "resource:private_label_product_catalog",
+          "status": "pilot"
+        },
+        {
+          "kind": "product",
+          "code": "product:scented_candle",
+          "status": "pilot"
+        },
+        {
+          "kind": "competency",
+          "code": "ART_PRINT_EDITION",
+          "status": "pilot"
+        },
+        {
+          "kind": "resource",
+          "code": "resource:art_print_workshop",
+          "status": "pilot"
+        },
+        {
+          "kind": "product",
+          "code": "product:art_print_edition",
+          "status": "pilot"
+        },
+        {
+          "kind": "competency",
+          "code": "ART_CURATION",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "format:art_gallery",
+          "status": "pilot"
+        },
+        {
+          "kind": "resource",
+          "code": "resource:exhibition_space",
+          "status": "pilot"
+        },
+        {
+          "kind": "competency",
+          "code": "ARTIST_PROJECT_SUPPORT",
+          "status": "pilot"
+        },
+        {
+          "kind": "competency",
+          "code": "BOOK_PUBLISHING",
+          "status": "pilot"
+        },
+        {
+          "kind": "product",
+          "code": "product:books",
+          "status": "pilot"
+        },
+        {
+          "kind": "competency",
+          "code": "CREATIVE_EDUCATION",
+          "status": "pilot"
+        },
+        {
+          "kind": "competency",
+          "code": "CULTURAL_EVENTS",
+          "status": "pilot"
+        },
+        {
+          "kind": "tag",
+          "code": "format:cultural_center",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:art_screen_printing",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:creative_workshops",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:art_education_courses",
+          "status": "pilot"
+        },
+        {
+          "kind": "resource",
+          "code": "resource:perfume_lab_access",
+          "status": "pilot"
+        },
+        {
+          "kind": "resource",
+          "code": "resource:cosmetics_rd_team",
+          "status": "pilot"
+        },
+        {
+          "kind": "resource",
+          "code": "resource:bookstore_network",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:art_print_production",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:bookstore_launch",
+          "status": "pilot"
+        },
+        {
+          "kind": "service",
+          "code": "service:cultural_event_production",
+          "status": "pilot"
+        }
+      ],
+      "segment_codes": [
+        "SEG_COSMETICS",
+        "SEG_PERFUME",
+        "SEG_TATTOO",
+        "SEG_CLOTHING",
+        "SEG_FOOTWEAR",
+        "SEG_JEWELRY",
+        "SEG_ACCESSORIES",
+        "SEG_GRAPHIC_DESIGN",
+        "SEG_OBJECT_DESIGN",
+        "SEG_INTERIOR",
+        "SEG_PRINT_PACKAGING",
+        "SEG_ART",
+        "SEG_PHOTO_VIDEO",
+        "SEG_MUSIC",
+        "SEG_PUBLISHING",
+        "SEG_FOOD_DRINK",
+        "SEG_RESTAURANTS",
+        "SEG_CULTURAL_SPACES",
+        "SEG_EVENTS",
+        "SEG_CREATIVE_EDUCATION"
+      ]
+    },
+    "requester_id": "COL-0012",
+    "candidate_ids": [
+      "COL-0001",
+      "COL-0003",
+      "COL-0004",
+      "COL-0005",
+      "COL-0006",
+      "COL-0007",
+      "COL-0008",
+      "COL-0010",
+      "COL-0011",
+      "COL-0013",
+      "COL-0018",
+      "COL-0019",
+      "COL-0440",
+      "COL-0442",
+      "COL-0472",
+      "COL-0786",
+      "COL-0787",
+      "COL-0788"
+    ],
+    "mode": "exploration"
+  }
+}

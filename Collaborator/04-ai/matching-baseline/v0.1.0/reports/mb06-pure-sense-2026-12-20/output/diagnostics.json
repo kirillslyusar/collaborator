@@ -1,0 +1,5927 @@
+{
+  "algorithm_version": "0.1.0",
+  "run_id": "real-d52-pure-sense-2026-12-20-v1",
+  "snapshot_id": "real-d52-pure-sense-2026-12-20-v1",
+  "mode": "exploration",
+  "dataset_mode": "real",
+  "ranked": [
+    {
+      "project_id": "COL-0001",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0001": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0001-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0001-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0001-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0001-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0001-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0001-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0001-A04",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0001-A04-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential",
+      "rank": 1
+    },
+    {
+      "project_id": "COL-0003",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0003": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0003-A01",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0003-A01",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0003-A01",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0003-A01",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0003-A01",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0003-A01",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0003-A01",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0003-A01-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential",
+      "rank": 2
+    },
+    {
+      "project_id": "COL-0004",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0004": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0004-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0004-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0004-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0004-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0004-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0004-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0004-A04",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0004-A04-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential",
+      "rank": 3
+    },
+    {
+      "project_id": "COL-0007",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0007": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0007-A07",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0007-A07",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0007-A07",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0007-A07",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0007-A07",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0007-A07",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0007-A07",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0007-A07-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential",
+      "rank": 4
+    },
+    {
+      "project_id": "COL-0008",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0008": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0008-A02",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0008-A02",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0008-A02",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0008-A02",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0008-A02",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0008-A02",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0008-A02",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0008-A02-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential",
+      "rank": 5
+    },
+    {
+      "project_id": "COL-0010",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0010": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0010-A01",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0010-A01",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0010-A01",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0010-A01",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0010-A01",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0010-A01",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0010-A01",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0010-A01-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential",
+      "rank": 6
+    },
+    {
+      "project_id": "COL-0011",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0011": []
+      },
+      "scenarios": [],
+      "semantic_relations": [
+        {
+          "rule_id": "REL-027",
+          "type": "SEMANTIC_RELATED",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0012",
+          "target_project": "COL-0011",
+          "attribute_codes": [
+            "product:fragrance",
+            "product:scented_candle"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0012",
+              "product",
+              "product:fragrance"
+            ],
+            [
+              "COL-0011",
+              "product",
+              "product:scented_candle"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0011-A02",
+            "COL-0012-A03"
+          ],
+          "rationale": "Общая ароматическая тематика",
+          "conditions": [
+            "Только тематический сигнал, не общность потребителей"
+          ]
+        }
+      ],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0011-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0011-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0011-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0011-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0011-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0011-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0011-A04",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0011-A04-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential",
+      "rank": 7
+    },
+    {
+      "project_id": "COL-0013",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0013": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0012-A01",
+          "COL-0013-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0012-A01",
+              "COL-0013-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0012-A01",
+                  "COL-0013-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0012-A01",
+          "COL-0013-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0012-A01",
+              "COL-0013-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0012-A01",
+                  "COL-0013-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0012-A01",
+        "COL-0013-A01"
+      ],
+      "evidence_refs": [
+        "COL-0012-A01-fresh-evidence",
+        "COL-0013-A01-fresh-evidence"
+      ],
+      "state": "potential",
+      "rank": 8
+    }
+  ],
+  "diagnostics": [
+    {
+      "project_id": "COL-0001",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0001": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0001-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0001-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0001-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0001-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0001-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0001-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0001-A04",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0001-A04-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential"
+    },
+    {
+      "project_id": "COL-0003",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0003": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0003-A01",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0003-A01",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0003-A01",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0003-A01",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0003-A01",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0003-A01",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0003-A01",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0003-A01-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential"
+    },
+    {
+      "project_id": "COL-0004",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0004": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0004-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0004-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0004-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0004-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0004-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0004-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0004-A04",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0004-A04-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential"
+    },
+    {
+      "project_id": "COL-0005",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0005": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": null,
+      "coverage": 0.0,
+      "coverage_factor": 0.5,
+      "risk_factor": 1,
+      "rank_score": null,
+      "rank_band": null,
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [],
+      "evidence_refs": [],
+      "state": "unknown"
+    },
+    {
+      "project_id": "COL-0006",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0006": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": null,
+      "coverage": 0.0,
+      "coverage_factor": 0.5,
+      "risk_factor": 1,
+      "rank_score": null,
+      "rank_band": null,
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [],
+      "evidence_refs": [],
+      "state": "unknown"
+    },
+    {
+      "project_id": "COL-0007",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0007": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0007-A07",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0007-A07",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0007-A07",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0007-A07",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0007-A07",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0007-A07",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0007-A07",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0007-A07-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential"
+    },
+    {
+      "project_id": "COL-0008",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0008": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0008-A02",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0008-A02",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0008-A02",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0008-A02",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0008-A02",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0008-A02",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0008-A02",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0008-A02-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential"
+    },
+    {
+      "project_id": "COL-0010",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0010": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0010-A01",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0010-A01",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0010-A01",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0010-A01",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0010-A01",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0010-A01",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0010-A01",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0010-A01-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential"
+    },
+    {
+      "project_id": "COL-0011",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0011": []
+      },
+      "scenarios": [],
+      "semantic_relations": [
+        {
+          "rule_id": "REL-027",
+          "type": "SEMANTIC_RELATED",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0012",
+          "target_project": "COL-0011",
+          "attribute_codes": [
+            "product:fragrance",
+            "product:scented_candle"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0012",
+              "product",
+              "product:fragrance"
+            ],
+            [
+              "COL-0011",
+              "product",
+              "product:scented_candle"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0011-A02",
+            "COL-0012-A03"
+          ],
+          "rationale": "Общая ароматическая тематика",
+          "conditions": [
+            "Только тематический сигнал, не общность потребителей"
+          ]
+        }
+      ],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0011-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0011-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0011-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0011-A04",
+          "COL-0012-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0011-A04",
+              "COL-0012-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0011-A04",
+                  "COL-0012-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0011-A04",
+        "COL-0012-A01"
+      ],
+      "evidence_refs": [
+        "COL-0011-A04-fresh-evidence",
+        "COL-0012-A01-fresh-evidence"
+      ],
+      "state": "potential"
+    },
+    {
+      "project_id": "COL-0013",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0013": []
+      },
+      "scenarios": [],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0012-A01",
+          "COL-0013-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0012-A01",
+              "COL-0013-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0012-A01",
+                  "COL-0013-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 100,
+        "coverage": 0.175,
+        "fact_refs": [
+          "COL-0012-A01",
+          "COL-0013-A01"
+        ],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": 100,
+            "coverage": 0.7,
+            "fact_refs": [
+              "COL-0012-A01",
+              "COL-0013-A01"
+            ],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": 100,
+                "coverage": 1.0,
+                "fact_refs": [
+                  "COL-0012-A01",
+                  "COL-0013-A01"
+                ],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 100.0,
+      "coverage": 0.175,
+      "coverage_factor": 0.5875,
+      "risk_factor": 1,
+      "rank_score": 58.75,
+      "rank_band": "exploratory",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0012-A01",
+        "COL-0013-A01"
+      ],
+      "evidence_refs": [
+        "COL-0012-A01-fresh-evidence",
+        "COL-0013-A01-fresh-evidence"
+      ],
+      "state": "potential"
+    },
+    {
+      "project_id": "COL-0018",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0018": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-006",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0012",
+          "target_project": "COL-0018",
+          "attribute_codes": [
+            "product:fragrance",
+            "product:designer_jewelry"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0012",
+              "product",
+              "product:fragrance"
+            ],
+            [
+              "COL-0018",
+              "product",
+              "product:designer_jewelry"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A03",
+            "COL-0018-A02"
+          ],
+          "rationale": "Аромат и украшение в подарочном наборе",
+          "conditions": [
+            "Согласовать аудиторию, упаковку и коммерческие условия"
+          ],
+          "format_id": "gift_set",
+          "condition_state": "unknown",
+          "condition_checks": [
+            {
+              "description": "Согласовать аудиторию, упаковку и коммерческие условия",
+              "state": "unknown",
+              "fact_refs": []
+            }
+          ],
+          "constraints": [],
+          "benefit": {
+            "COL-0012": "Новый подарочный сценарий",
+            "COL-0018": "Дополнительный продукт в наборе"
+          }
+        },
+        {
+          "rule_id": "REL-021",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0012",
+          "target_project": "COL-0018",
+          "attribute_codes": [
+            "service:custom_fragrance_creation",
+            "service:custom_jewelry_design"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0012",
+              "service",
+              "service:custom_fragrance_creation"
+            ],
+            [
+              "COL-0018",
+              "service",
+              "service:custom_jewelry_design"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A06",
+            "COL-0018-A03"
+          ],
+          "rationale": "Парфюмерная и ювелирная персонализация",
+          "conditions": [
+            "Проверить реальную потребность клиентов и координацию заказов"
+          ],
+          "format_id": "joint_service",
+          "condition_state": "unknown",
+          "condition_checks": [
+            {
+              "description": "Проверить реальную потребность клиентов и координацию заказов",
+              "state": "unknown",
+              "fact_refs": []
+            }
+          ],
+          "constraints": [],
+          "benefit": {
+            "COL-0012": "Дополнительная услуга персонализации",
+            "COL-0018": "Расширенный индивидуальный сценарий"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": null,
+      "coverage": 0.0,
+      "coverage_factor": 0.5,
+      "risk_factor": 1,
+      "rank_score": null,
+      "rank_band": null,
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [],
+      "evidence_refs": [],
+      "state": "unknown"
+    },
+    {
+      "project_id": "COL-0019",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0019": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-006",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0012",
+          "target_project": "COL-0019",
+          "attribute_codes": [
+            "product:fragrance",
+            "product:designer_jewelry"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0012",
+              "product",
+              "product:fragrance"
+            ],
+            [
+              "COL-0019",
+              "product",
+              "product:designer_jewelry"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A03",
+            "COL-0019-A02"
+          ],
+          "rationale": "Аромат и украшение в подарочном наборе",
+          "conditions": [
+            "Согласовать аудиторию, упаковку и коммерческие условия"
+          ],
+          "format_id": "gift_set",
+          "condition_state": "unknown",
+          "condition_checks": [
+            {
+              "description": "Согласовать аудиторию, упаковку и коммерческие условия",
+              "state": "unknown",
+              "fact_refs": []
+            }
+          ],
+          "constraints": [],
+          "benefit": {
+            "COL-0012": "Новый подарочный сценарий",
+            "COL-0019": "Дополнительный продукт в наборе"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": null,
+      "coverage": 0.0,
+      "coverage_factor": 0.5,
+      "risk_factor": 1,
+      "rank_score": null,
+      "rank_band": null,
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [],
+      "evidence_refs": [],
+      "state": "unknown"
+    },
+    {
+      "project_id": "COL-0440",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0440": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-002",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0012",
+          "target_project": "COL-0440",
+          "attribute_codes": [
+            "product:fragrance",
+            "product:art_print_edition"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0012",
+              "product",
+              "product:fragrance"
+            ],
+            [
+              "COL-0440",
+              "product",
+              "product:art_print_edition"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A03",
+            "COL-0440-A03"
+          ],
+          "rationale": "Аромат и художественный тираж как серия",
+          "conditions": [
+            "Согласовать кураторскую идею, тираж и права"
+          ],
+          "format_id": "limited_collection",
+          "condition_state": "unknown",
+          "condition_checks": [
+            {
+              "description": "Согласовать кураторскую идею, тираж и права",
+              "state": "unknown",
+              "fact_refs": []
+            }
+          ],
+          "constraints": [],
+          "benefit": {
+            "COL-0012": "Визуальная концепция аромата",
+            "COL-0440": "Новый носитель художественного проекта"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": null,
+      "coverage": 0.0,
+      "coverage_factor": 0.5,
+      "risk_factor": 1,
+      "rank_score": null,
+      "rank_band": null,
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [],
+      "evidence_refs": [],
+      "state": "unknown"
+    },
+    {
+      "project_id": "COL-0442",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0442": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-010",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0442",
+          "target_project": "COL-0012",
+          "attribute_codes": [
+            "resource:exhibition_space",
+            "service:perfume_bar"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0442",
+              "resource",
+              "resource:exhibition_space"
+            ],
+            [
+              "COL-0012",
+              "service",
+              "service:perfume_bar"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A08",
+            "COL-0442-A02"
+          ],
+          "rationale": "Парфюмерный бар на выставочной площадке",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "format_id": "joint_event",
+          "condition_state": "unknown",
+          "condition_checks": [
+            {
+              "description": "Доступность пространства, разрешение ароматов и проведение подтверждены",
+              "state": "unknown",
+              "fact_refs": []
+            },
+            {
+              "description": "partner_availability",
+              "state": "unknown",
+              "fact_refs": []
+            }
+          ],
+          "constraints": [],
+          "benefit": {
+            "COL-0442": "Дополнительная программа площадки",
+            "COL-0012": "Место для интерактивной услуги"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": null,
+      "coverage": 0.0,
+      "coverage_factor": 0.5,
+      "risk_factor": 1,
+      "rank_score": null,
+      "rank_band": null,
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [],
+      "evidence_refs": [],
+      "state": "unknown"
+    },
+    {
+      "project_id": "COL-0472",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0472": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-010",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0472",
+          "target_project": "COL-0012",
+          "attribute_codes": [
+            "resource:exhibition_space",
+            "service:perfume_bar"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0472",
+              "resource",
+              "resource:exhibition_space"
+            ],
+            [
+              "COL-0012",
+              "service",
+              "service:perfume_bar"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A08",
+            "COL-0472-A07"
+          ],
+          "rationale": "Парфюмерный бар на выставочной площадке",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "format_id": "joint_event",
+          "condition_state": "unknown",
+          "condition_checks": [
+            {
+              "description": "Доступность пространства, разрешение ароматов и проведение подтверждены",
+              "state": "unknown",
+              "fact_refs": []
+            },
+            {
+              "description": "partner_availability",
+              "state": "unknown",
+              "fact_refs": []
+            }
+          ],
+          "constraints": [],
+          "benefit": {
+            "COL-0472": "Дополнительная программа площадки",
+            "COL-0012": "Место для интерактивной услуги"
+          }
+        },
+        {
+          "rule_id": "REL-024",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0472",
+          "target_project": "COL-0012",
+          "attribute_codes": [
+            "service:cultural_event_production",
+            "product:fragrance"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0472",
+              "service",
+              "service:cultural_event_production"
+            ],
+            [
+              "COL-0012",
+              "product",
+              "product:fragrance"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A03",
+            "COL-0472-A11"
+          ],
+          "rationale": "Организация презентации нового аромата",
+          "conditions": [
+            "Согласовать бриф, бюджет, площадку и безопасность ароматов"
+          ],
+          "format_id": "presentation",
+          "condition_state": "unknown",
+          "condition_checks": [
+            {
+              "description": "Согласовать бриф, бюджет, площадку и безопасность ароматов",
+              "state": "unknown",
+              "fact_refs": []
+            }
+          ],
+          "constraints": [],
+          "benefit": {
+            "COL-0472": "Потенциальный заказ на продюсирование",
+            "COL-0012": "Событийный формат презентации"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": null,
+      "coverage": 0.0,
+      "coverage_factor": 0.5,
+      "risk_factor": 1,
+      "rank_score": null,
+      "rank_band": null,
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [],
+      "evidence_refs": [],
+      "state": "unknown"
+    },
+    {
+      "project_id": "COL-0786",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0786": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-002",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0012",
+          "target_project": "COL-0786",
+          "attribute_codes": [
+            "product:fragrance",
+            "product:art_print_edition"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0012",
+              "product",
+              "product:fragrance"
+            ],
+            [
+              "COL-0786",
+              "product",
+              "product:art_print_edition"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A03",
+            "COL-0786-A03"
+          ],
+          "rationale": "Аромат и художественный тираж как серия",
+          "conditions": [
+            "Согласовать кураторскую идею, тираж и права"
+          ],
+          "format_id": "limited_collection",
+          "condition_state": "unknown",
+          "condition_checks": [
+            {
+              "description": "Согласовать кураторскую идею, тираж и права",
+              "state": "unknown",
+              "fact_refs": []
+            }
+          ],
+          "constraints": [],
+          "benefit": {
+            "COL-0012": "Визуальная концепция аромата",
+            "COL-0786": "Новый носитель художественного проекта"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": null,
+      "coverage": 0.0,
+      "coverage_factor": 0.5,
+      "risk_factor": 1,
+      "rank_score": null,
+      "rank_band": null,
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [],
+      "evidence_refs": [],
+      "state": "unknown"
+    },
+    {
+      "project_id": "COL-0787",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0787": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-010",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0787",
+          "target_project": "COL-0012",
+          "attribute_codes": [
+            "resource:exhibition_space",
+            "service:perfume_bar"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0787",
+              "resource",
+              "resource:exhibition_space"
+            ],
+            [
+              "COL-0012",
+              "service",
+              "service:perfume_bar"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A08",
+            "COL-0787-A03"
+          ],
+          "rationale": "Парфюмерный бар на выставочной площадке",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "format_id": "joint_event",
+          "condition_state": "unknown",
+          "condition_checks": [
+            {
+              "description": "Доступность пространства, разрешение ароматов и проведение подтверждены",
+              "state": "unknown",
+              "fact_refs": []
+            },
+            {
+              "description": "partner_availability",
+              "state": "unknown",
+              "fact_refs": []
+            }
+          ],
+          "constraints": [],
+          "benefit": {
+            "COL-0787": "Дополнительная программа площадки",
+            "COL-0012": "Место для интерактивной услуги"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": null,
+      "coverage": 0.0,
+      "coverage_factor": 0.5,
+      "risk_factor": 1,
+      "rank_score": null,
+      "rank_band": null,
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [],
+      "evidence_refs": [],
+      "state": "unknown"
+    },
+    {
+      "project_id": "COL-0788",
+      "constraints": [],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0788": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-010",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0788",
+          "target_project": "COL-0012",
+          "attribute_codes": [
+            "resource:exhibition_space",
+            "service:perfume_bar"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0788",
+              "resource",
+              "resource:exhibition_space"
+            ],
+            [
+              "COL-0012",
+              "service",
+              "service:perfume_bar"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A08",
+            "COL-0788-A02"
+          ],
+          "rationale": "Парфюмерный бар на выставочной площадке",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "format_id": "joint_event",
+          "condition_state": "unknown",
+          "condition_checks": [
+            {
+              "description": "Доступность пространства, разрешение ароматов и проведение подтверждены",
+              "state": "unknown",
+              "fact_refs": []
+            },
+            {
+              "description": "partner_availability",
+              "state": "unknown",
+              "fact_refs": []
+            }
+          ],
+          "constraints": [],
+          "benefit": {
+            "COL-0788": "Дополнительная программа площадки",
+            "COL-0012": "Место для интерактивной услуги"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": null,
+        "coverage": 0.0,
+        "fact_refs": [],
+        "declaration_refs": [],
+        "rule_ids": [],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": "no supported independent scenario"
+          },
+          "semantic": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          },
+          "context": {
+            "score": null,
+            "coverage": 0.0,
+            "fact_refs": [],
+            "declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "geography": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              },
+              "audience": {
+                "score": null,
+                "coverage": 0.0,
+                "fact_refs": [],
+                "declaration_refs": [],
+                "rule_ids": [],
+                "reason": "missing or conflicting observation"
+              }
+            }
+          }
+        },
+        "functional_scenarios": [],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": null,
+      "coverage": 0.0,
+      "coverage_factor": 0.5,
+      "risk_factor": 1,
+      "rank_score": null,
+      "rank_band": null,
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [],
+      "evidence_refs": [],
+      "state": "unknown"
+    }
+  ],
+  "status": "diagnostics_only",
+  "provenance": {
+    "config_sha256": {
+      "scoring-config.json": "a3683e8a283dd6a996469dc377cc72c902f6fa7b9dff45ecaf31c5a78f7800a1",
+      "goal-format-matrix.json": "355a35690885f2ef058e0100174e5715b6c597996999b2cb5276199384317059",
+      "dictionaries.json": "3ea10977900b4a97ec47fd4af0fffdf06e2f8c60623edc6f7d7117db6fca21f9",
+      "tag-classification.json": "550b1033b4c3cd402c21c6217cac1de287164a8686978808234721f9c64e70dd",
+      "attribute-relations.json": "e28ca25eb87a53791ae2e19745feb78569b2eb1df8eaa730d3a1cbdd8ec3b81f"
+    },
+    "implementation_sha256": "4a9c91d4e6c7ee42fea095af230fa4ea857a5c82c5f7574556b476c19cc15d39",
+    "contract_sha256": "78002007a393e3ad2cdc59022a47938477532f478a3bbeb57e975bb8d253bbb4",
+    "request_sha256": "bf07740ee30f553fa22fa6d27e29e728ee6719ae782c8959c9ce653b8e3e5ebf",
+    "snapshot_sha256": "1ecc610a1e1c4bd8cf49a2189920823ce8eb03ea14cd8789b0910eb5b574e077",
+    "rank_policy": "D67-D69-v0.1.0; soft coefficient OPEN"
+  },
+  "response_status": "ok"
+}
