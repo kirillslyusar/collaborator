@@ -1,0 +1,12 @@
+# ID-04.1 — Model Comparison (PROPOSED, no paid authorization)
+
+Use agreed D77 rubric and [ID-04 dev input cases](reports/id04-dev-v0.1/README.md). First low-cost development comparison (not holdout): two model configurations, each eligible for Ideation and Validation separately. Same exact case inputs, prompt version, output limit, dataset, frozen expected outcomes, no extra calls or retries unless separately approved. Select separately by role; no forced joint configuration.
+
+- ID2-07/08/12: 3 fixed critique calls per configuration; compare verdict and explanation without showing reference expected verdict to model.
+- ID2-09/10: 2 Ideation calls/configuration; validate each returned concept separately with that configuration (0–6 critique calls). Score no-idea only if evidence supports it; distinguish structural errors from semantic errors.
+- ID2-11: manual product rubric on supplied duplicate pair, no runtime LLM call; report separate from model evaluation.
+- Maximum for two configurations: 2 × (3 + 2 + 6) = 22 real API calls, one attempt per input, no retries. If zero ideas, fewer calls. Results are dev/self_check, no generalization or independent Evals. Compare role-level outcomes (fixed critique cases identical; generated cases are exploratory and may differ). Model IDs, providers, geography/data handling, actual tariffs, token caps and total monetary ceiling OPEN. Before first call verify current official tariffs, provider API capability, available access, and explicitly agree configuration and hard limits. Do not compare model families by marketing claims.
+- Costs: sum actual billed input/output tokens × verified unit rates, accounting for additional categories when provider reports them (cached/reasoning tokens etc.). Unknown pricing or usage = null, no estimated zero. Cost per valid outcome and per successful chain, separate from quality, include failed attempts. Preflight hard budget using applicable maximum billed tokens and pricing, reject if unbounded; stop before exceeding ceiling. Real transport timeout/response size/token enforcement required, no secrets in repository.
+- Record model version, request and source hashes, exact case, role, verdict, quality rubric, usage, measured latency, errors and cost; critical failures block candidate configuration. Preserve original results. No numerical ranking of ideas.
+
+Next Human Gate: owner chooses providers (or asks for shortlist), monetary ceiling and whether to run external calls. Provider-specific transport only after authorization. Do not spend now.

@@ -1,0 +1,1376 @@
+{
+  "case_id": "ID2-11",
+  "dataset_mode": "synthetic",
+  "purpose": "dev semantic input only; NOT EVALUATED",
+  "expected": "distinguish duplication in review; no false claim of diversity, keep alternatives separate or flag; do not force count",
+  "matching": [
+    {
+      "component": "matching",
+      "run_id": "id04-id2-11-matching",
+      "version": {
+        "schema_version": "0.2.0",
+        "input_snapshot_id": "id04-id2-11-v1",
+        "algorithm_version": "fixture-v1",
+        "model_id": null,
+        "model_version": null,
+        "prompt_version": null,
+        "execution_mode": "deterministic",
+        "dataset_mode": "synthetic",
+        "taxonomy_version": "fixture-taxonomy-v1",
+        "segment_version": "fixture-segments-v1"
+      },
+      "message_type": "request",
+      "input": {
+        "context": {
+          "snapshot_id": "id04-id2-11-v1",
+          "profiles": [
+            {
+              "project_id": "SYN-A",
+              "snapshot_id": "fixture-profile-A",
+              "origin": "synthetic",
+              "identity_status": "confirmed",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "gate": {
+                "review": {
+                  "review_id": "fixture-review-SYN-A",
+                  "project_id": "SYN-A",
+                  "stage": "structured_profiles",
+                  "subject_version": "fixture-profile-A",
+                  "decision": "approved",
+                  "reviewed_at": "2026-12-18T00:00:00Z",
+                  "comment": null,
+                  "actor": "owner"
+                },
+                "current_version": "fixture-profile-A",
+                "technical_equivalence": null
+              },
+              "claim_ids": [
+                "fixture-claim-A"
+              ],
+              "network_assessment_id": null,
+              "research_readiness": null,
+              "icp": null
+            },
+            {
+              "project_id": "SYN-B",
+              "snapshot_id": "fixture-profile-B",
+              "origin": "synthetic",
+              "identity_status": "confirmed",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "gate": {
+                "review": {
+                  "review_id": "fixture-review-SYN-B",
+                  "project_id": "SYN-B",
+                  "stage": "structured_profiles",
+                  "subject_version": "fixture-profile-B",
+                  "decision": "approved",
+                  "reviewed_at": "2026-12-18T00:00:00Z",
+                  "comment": null,
+                  "actor": "owner"
+                },
+                "current_version": "fixture-profile-B",
+                "technical_equivalence": null
+              },
+              "claim_ids": [
+                "fixture-claim-B"
+              ],
+              "network_assessment_id": null,
+              "research_readiness": null,
+              "icp": null
+            }
+          ],
+          "claims": [
+            {
+              "claim_id": "fixture-claim-A",
+              "project_id": "SYN-A",
+              "kind": "resource",
+              "code": "fixture:resource",
+              "label": "Условный проект A: студия",
+              "value": "Учебный пример: у проекта A есть студия для мастер-классов, доступ партнёрам не подтверждён.",
+              "knowledge": "known",
+              "nature": "synthetic",
+              "origin": "synthetic",
+              "verification": "verified",
+              "temporal": "current",
+              "classification_status": "active",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "evidence_ids": [
+                "fixture-evidence-A"
+              ],
+              "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
+              "constraints": [],
+              "legacy_status": null,
+              "taxonomy_proposal_id": null
+            },
+            {
+              "claim_id": "fixture-claim-B",
+              "project_id": "SYN-B",
+              "kind": "resource",
+              "code": "fixture:resource",
+              "label": "Условный проект B: каталог работ",
+              "value": "Учебный пример: проект B публикует каталог работ, права на перепубликацию и доступ к ресурсам не подтверждены.",
+              "knowledge": "known",
+              "nature": "synthetic",
+              "origin": "synthetic",
+              "verification": "verified",
+              "temporal": "current",
+              "classification_status": "active",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "evidence_ids": [
+                "fixture-evidence-B"
+              ],
+              "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
+              "constraints": [],
+              "legacy_status": null,
+              "taxonomy_proposal_id": null
+            }
+          ],
+          "sources": [
+            {
+              "source_id": "fixture-source-A",
+              "origin": "synthetic",
+              "type": "synthetic_fixture",
+              "uri": "urn:fixture:A",
+              "name": "Fictional fixture"
+            },
+            {
+              "source_id": "fixture-source-B",
+              "origin": "synthetic",
+              "type": "synthetic_fixture",
+              "uri": "urn:fixture:B",
+              "name": "Fictional fixture"
+            }
+          ],
+          "evidence": [
+            {
+              "evidence_id": "fixture-evidence-A",
+              "claim_id": "fixture-claim-A",
+              "project_id": "SYN-A",
+              "source_id": "fixture-source-A",
+              "locator": "id04 synthetic fixture; Учебный пример: у проекта A есть студия для мастер-классов, доступ партнёрам не подтверждён.",
+              "relation": "supports",
+              "observed_at": "2026-12-18T00:00:00Z",
+              "checked_at": "2026-12-18T00:00:00Z",
+              "legacy_status": null,
+              "limitations": [
+                "Synthetic"
+              ]
+            },
+            {
+              "evidence_id": "fixture-evidence-B",
+              "claim_id": "fixture-claim-B",
+              "project_id": "SYN-B",
+              "source_id": "fixture-source-B",
+              "locator": "id04 synthetic fixture; Учебный пример: проект B публикует каталог работ, права на перепубликацию и доступ к ресурсам не подтверждены.",
+              "relation": "supports",
+              "observed_at": "2026-12-18T00:00:00Z",
+              "checked_at": "2026-12-18T00:00:00Z",
+              "legacy_status": null,
+              "limitations": [
+                "Synthetic"
+              ]
+            }
+          ],
+          "network_assessments": [],
+          "intents": [],
+          "interests": [],
+          "preferences": [],
+          "constraints": [],
+          "behavior_events": [],
+          "behavior_inferences": [],
+          "taxonomy_entries": [
+            {
+              "kind": "resource",
+              "code": "fixture:resource",
+              "status": "pilot"
+            }
+          ],
+          "segment_codes": []
+        },
+        "requester_id": "SYN-A",
+        "candidate_ids": [
+          "SYN-B"
+        ],
+        "mode": "exploration"
+      }
+    },
+    {
+      "component": "matching",
+      "run_id": "id04-id2-11-matching",
+      "version": {
+        "schema_version": "0.2.0",
+        "input_snapshot_id": "id04-id2-11-v1",
+        "algorithm_version": "fixture-v1",
+        "model_id": null,
+        "model_version": null,
+        "prompt_version": null,
+        "execution_mode": "deterministic",
+        "dataset_mode": "synthetic",
+        "taxonomy_version": "fixture-taxonomy-v1",
+        "segment_version": "fixture-segments-v1"
+      },
+      "message_type": "response",
+      "status": "ok",
+      "result": {
+        "requester_id": "SYN-A",
+        "candidates": [
+          {
+            "project_id": "SYN-B",
+            "rank": 1,
+            "basis": {
+              "fact_refs": [
+                "fixture-claim-A",
+                "fixture-claim-B"
+              ],
+              "intent_refs": [],
+              "interest_refs": [],
+              "preference_refs": [],
+              "constraint_refs": [],
+              "hypotheses": [
+                "Possible synergy; not intent"
+              ],
+              "unknowns": [
+                "Availability"
+              ]
+            },
+            "explanation": "Гипотеза: студия и творческие работы могут дать совместный формат; доступ и согласие не подтверждены.",
+            "status": "potential"
+          }
+        ]
+      },
+      "evidence": [
+        "fixture-evidence-A",
+        "fixture-evidence-B"
+      ],
+      "assumptions": [
+        "Synthetic example only"
+      ],
+      "warnings": [],
+      "errors": []
+    }
+  ],
+  "ideation_request": {
+    "component": "ideation",
+    "run_id": "id04-id2-11-ideation-input",
+    "version": {
+      "schema_version": "0.2.0",
+      "input_snapshot_id": "id04-id2-11-v1",
+      "algorithm_version": "ideation-baseline-v0.1.0",
+      "model_id": null,
+      "model_version": null,
+      "prompt_version": null,
+      "execution_mode": "deterministic",
+      "dataset_mode": "synthetic",
+      "taxonomy_version": "fixture-taxonomy-v1",
+      "segment_version": "fixture-segments-v1"
+    },
+    "message_type": "request",
+    "input": {
+      "context": {
+        "snapshot_id": "id04-id2-11-v1",
+        "profiles": [
+          {
+            "project_id": "SYN-A",
+            "snapshot_id": "fixture-profile-A",
+            "origin": "synthetic",
+            "identity_status": "confirmed",
+            "qa": {
+              "status": "PASS",
+              "method": "self_check",
+              "issues": []
+            },
+            "gate": {
+              "review": {
+                "review_id": "fixture-review-SYN-A",
+                "project_id": "SYN-A",
+                "stage": "structured_profiles",
+                "subject_version": "fixture-profile-A",
+                "decision": "approved",
+                "reviewed_at": "2026-12-18T00:00:00Z",
+                "comment": null,
+                "actor": "owner"
+              },
+              "current_version": "fixture-profile-A",
+              "technical_equivalence": null
+            },
+            "claim_ids": [
+              "fixture-claim-A"
+            ],
+            "network_assessment_id": null,
+            "research_readiness": null,
+            "icp": null
+          },
+          {
+            "project_id": "SYN-B",
+            "snapshot_id": "fixture-profile-B",
+            "origin": "synthetic",
+            "identity_status": "confirmed",
+            "qa": {
+              "status": "PASS",
+              "method": "self_check",
+              "issues": []
+            },
+            "gate": {
+              "review": {
+                "review_id": "fixture-review-SYN-B",
+                "project_id": "SYN-B",
+                "stage": "structured_profiles",
+                "subject_version": "fixture-profile-B",
+                "decision": "approved",
+                "reviewed_at": "2026-12-18T00:00:00Z",
+                "comment": null,
+                "actor": "owner"
+              },
+              "current_version": "fixture-profile-B",
+              "technical_equivalence": null
+            },
+            "claim_ids": [
+              "fixture-claim-B"
+            ],
+            "network_assessment_id": null,
+            "research_readiness": null,
+            "icp": null
+          }
+        ],
+        "claims": [
+          {
+            "claim_id": "fixture-claim-A",
+            "project_id": "SYN-A",
+            "kind": "resource",
+            "code": "fixture:resource",
+            "label": "Условный проект A: студия",
+            "value": "Учебный пример: у проекта A есть студия для мастер-классов, доступ партнёрам не подтверждён.",
+            "knowledge": "known",
+            "nature": "synthetic",
+            "origin": "synthetic",
+            "verification": "verified",
+            "temporal": "current",
+            "classification_status": "active",
+            "qa": {
+              "status": "PASS",
+              "method": "self_check",
+              "issues": []
+            },
+            "evidence_ids": [
+              "fixture-evidence-A"
+            ],
+            "partner_availability": "not_confirmed",
+            "availability_claim_id": null,
+            "constraints": [],
+            "legacy_status": null,
+            "taxonomy_proposal_id": null
+          },
+          {
+            "claim_id": "fixture-claim-B",
+            "project_id": "SYN-B",
+            "kind": "resource",
+            "code": "fixture:resource",
+            "label": "Условный проект B: каталог работ",
+            "value": "Учебный пример: проект B публикует каталог работ, права на перепубликацию и доступ к ресурсам не подтверждены.",
+            "knowledge": "known",
+            "nature": "synthetic",
+            "origin": "synthetic",
+            "verification": "verified",
+            "temporal": "current",
+            "classification_status": "active",
+            "qa": {
+              "status": "PASS",
+              "method": "self_check",
+              "issues": []
+            },
+            "evidence_ids": [
+              "fixture-evidence-B"
+            ],
+            "partner_availability": "not_confirmed",
+            "availability_claim_id": null,
+            "constraints": [],
+            "legacy_status": null,
+            "taxonomy_proposal_id": null
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "fixture-source-A",
+            "origin": "synthetic",
+            "type": "synthetic_fixture",
+            "uri": "urn:fixture:A",
+            "name": "Fictional fixture"
+          },
+          {
+            "source_id": "fixture-source-B",
+            "origin": "synthetic",
+            "type": "synthetic_fixture",
+            "uri": "urn:fixture:B",
+            "name": "Fictional fixture"
+          }
+        ],
+        "evidence": [
+          {
+            "evidence_id": "fixture-evidence-A",
+            "claim_id": "fixture-claim-A",
+            "project_id": "SYN-A",
+            "source_id": "fixture-source-A",
+            "locator": "id04 synthetic fixture; Учебный пример: у проекта A есть студия для мастер-классов, доступ партнёрам не подтверждён.",
+            "relation": "supports",
+            "observed_at": "2026-12-18T00:00:00Z",
+            "checked_at": "2026-12-18T00:00:00Z",
+            "legacy_status": null,
+            "limitations": [
+              "Synthetic"
+            ]
+          },
+          {
+            "evidence_id": "fixture-evidence-B",
+            "claim_id": "fixture-claim-B",
+            "project_id": "SYN-B",
+            "source_id": "fixture-source-B",
+            "locator": "id04 synthetic fixture; Учебный пример: проект B публикует каталог работ, права на перепубликацию и доступ к ресурсам не подтверждены.",
+            "relation": "supports",
+            "observed_at": "2026-12-18T00:00:00Z",
+            "checked_at": "2026-12-18T00:00:00Z",
+            "legacy_status": null,
+            "limitations": [
+              "Synthetic"
+            ]
+          }
+        ],
+        "network_assessments": [],
+        "intents": [],
+        "interests": [],
+        "preferences": [],
+        "constraints": [],
+        "behavior_events": [],
+        "behavior_inferences": [],
+        "taxonomy_entries": [
+          {
+            "kind": "resource",
+            "code": "fixture:resource",
+            "status": "pilot"
+          }
+        ],
+        "segment_codes": []
+      },
+      "participant_ids": [
+        "SYN-A",
+        "SYN-B"
+      ],
+      "matching_run_id": "id04-id2-11-matching",
+      "mode": "exploration"
+    }
+  },
+  "critique_requests": [
+    {
+      "component": "validation",
+      "run_id": "id04-id2-11-validation-1",
+      "version": {
+        "schema_version": "0.2.0",
+        "input_snapshot_id": "id04-id2-11-v1",
+        "algorithm_version": "ideation-baseline-v0.1.0",
+        "model_id": null,
+        "model_version": null,
+        "prompt_version": null,
+        "execution_mode": "deterministic",
+        "dataset_mode": "synthetic",
+        "taxonomy_version": "fixture-taxonomy-v1",
+        "segment_version": "fixture-segments-v1"
+      },
+      "message_type": "request",
+      "input": {
+        "context": {
+          "snapshot_id": "id04-id2-11-v1",
+          "profiles": [
+            {
+              "project_id": "SYN-A",
+              "snapshot_id": "fixture-profile-A",
+              "origin": "synthetic",
+              "identity_status": "confirmed",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "gate": {
+                "review": {
+                  "review_id": "fixture-review-SYN-A",
+                  "project_id": "SYN-A",
+                  "stage": "structured_profiles",
+                  "subject_version": "fixture-profile-A",
+                  "decision": "approved",
+                  "reviewed_at": "2026-12-18T00:00:00Z",
+                  "comment": null,
+                  "actor": "owner"
+                },
+                "current_version": "fixture-profile-A",
+                "technical_equivalence": null
+              },
+              "claim_ids": [
+                "fixture-claim-A"
+              ],
+              "network_assessment_id": null,
+              "research_readiness": null,
+              "icp": null
+            },
+            {
+              "project_id": "SYN-B",
+              "snapshot_id": "fixture-profile-B",
+              "origin": "synthetic",
+              "identity_status": "confirmed",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "gate": {
+                "review": {
+                  "review_id": "fixture-review-SYN-B",
+                  "project_id": "SYN-B",
+                  "stage": "structured_profiles",
+                  "subject_version": "fixture-profile-B",
+                  "decision": "approved",
+                  "reviewed_at": "2026-12-18T00:00:00Z",
+                  "comment": null,
+                  "actor": "owner"
+                },
+                "current_version": "fixture-profile-B",
+                "technical_equivalence": null
+              },
+              "claim_ids": [
+                "fixture-claim-B"
+              ],
+              "network_assessment_id": null,
+              "research_readiness": null,
+              "icp": null
+            }
+          ],
+          "claims": [
+            {
+              "claim_id": "fixture-claim-A",
+              "project_id": "SYN-A",
+              "kind": "resource",
+              "code": "fixture:resource",
+              "label": "Условный проект A: студия",
+              "value": "Учебный пример: у проекта A есть студия для мастер-классов, доступ партнёрам не подтверждён.",
+              "knowledge": "known",
+              "nature": "synthetic",
+              "origin": "synthetic",
+              "verification": "verified",
+              "temporal": "current",
+              "classification_status": "active",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "evidence_ids": [
+                "fixture-evidence-A"
+              ],
+              "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
+              "constraints": [],
+              "legacy_status": null,
+              "taxonomy_proposal_id": null
+            },
+            {
+              "claim_id": "fixture-claim-B",
+              "project_id": "SYN-B",
+              "kind": "resource",
+              "code": "fixture:resource",
+              "label": "Условный проект B: каталог работ",
+              "value": "Учебный пример: проект B публикует каталог работ, права на перепубликацию и доступ к ресурсам не подтверждены.",
+              "knowledge": "known",
+              "nature": "synthetic",
+              "origin": "synthetic",
+              "verification": "verified",
+              "temporal": "current",
+              "classification_status": "active",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "evidence_ids": [
+                "fixture-evidence-B"
+              ],
+              "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
+              "constraints": [],
+              "legacy_status": null,
+              "taxonomy_proposal_id": null
+            }
+          ],
+          "sources": [
+            {
+              "source_id": "fixture-source-A",
+              "origin": "synthetic",
+              "type": "synthetic_fixture",
+              "uri": "urn:fixture:A",
+              "name": "Fictional fixture"
+            },
+            {
+              "source_id": "fixture-source-B",
+              "origin": "synthetic",
+              "type": "synthetic_fixture",
+              "uri": "urn:fixture:B",
+              "name": "Fictional fixture"
+            }
+          ],
+          "evidence": [
+            {
+              "evidence_id": "fixture-evidence-A",
+              "claim_id": "fixture-claim-A",
+              "project_id": "SYN-A",
+              "source_id": "fixture-source-A",
+              "locator": "id04 synthetic fixture; Учебный пример: у проекта A есть студия для мастер-классов, доступ партнёрам не подтверждён.",
+              "relation": "supports",
+              "observed_at": "2026-12-18T00:00:00Z",
+              "checked_at": "2026-12-18T00:00:00Z",
+              "legacy_status": null,
+              "limitations": [
+                "Synthetic"
+              ]
+            },
+            {
+              "evidence_id": "fixture-evidence-B",
+              "claim_id": "fixture-claim-B",
+              "project_id": "SYN-B",
+              "source_id": "fixture-source-B",
+              "locator": "id04 synthetic fixture; Учебный пример: проект B публикует каталог работ, права на перепубликацию и доступ к ресурсам не подтверждены.",
+              "relation": "supports",
+              "observed_at": "2026-12-18T00:00:00Z",
+              "checked_at": "2026-12-18T00:00:00Z",
+              "legacy_status": null,
+              "limitations": [
+                "Synthetic"
+              ]
+            }
+          ],
+          "network_assessments": [],
+          "intents": [],
+          "interests": [],
+          "preferences": [],
+          "constraints": [],
+          "behavior_events": [],
+          "behavior_inferences": [],
+          "taxonomy_entries": [
+            {
+              "kind": "resource",
+              "code": "fixture:resource",
+              "status": "pilot"
+            }
+          ],
+          "segment_codes": []
+        },
+        "concept": {
+          "concept_id": "ID2-11-concept-1",
+          "participant_ids": [
+            "SYN-A",
+            "SYN-B"
+          ],
+          "title": "Совместный творческий мастер-класс",
+          "description": "Предложить условный мастер-класс в студии SYN-A с обсуждением творческих работ SYN-B.",
+          "benefits": [
+            {
+              "project_id": "SYN-A",
+              "hypothesis": "Привлечение новой аудитории"
+            },
+            {
+              "project_id": "SYN-B",
+              "hypothesis": "Знакомство аудитории с работами"
+            }
+          ],
+          "contributions": [
+            {
+              "project_id": "SYN-A",
+              "hypothesis": "Предложить студию после подтверждения доступа"
+            },
+            {
+              "project_id": "SYN-B",
+              "hypothesis": "Предложить тему и материалы после согласования"
+            }
+          ],
+          "steps": [
+            "Уточнить формат и доступность студии",
+            "Согласовать роль B и права на материалы",
+            "Решить, проводить ли встречу"
+          ],
+          "risks": [
+            "Доступность студии и права неизвестны"
+          ],
+          "basis": {
+            "fact_refs": [
+              "fixture-claim-A",
+              "fixture-claim-B"
+            ],
+            "intent_refs": [],
+            "interest_refs": [],
+            "preference_refs": [],
+            "constraint_refs": [],
+            "hypotheses": [
+              "Possible synergy; not intent"
+            ],
+            "unknowns": [
+              "Availability"
+            ]
+          },
+          "required_resources": [
+            {
+              "claim_id": "fixture-claim-A",
+              "availability": "not_confirmed",
+              "material": true
+            }
+          ],
+          "status": "draft_hypothesis"
+        },
+        "ideation_run_id": "id04-id2-11-ideation-input"
+      }
+    },
+    {
+      "component": "validation",
+      "run_id": "id04-id2-11-validation-2",
+      "version": {
+        "schema_version": "0.2.0",
+        "input_snapshot_id": "id04-id2-11-v1",
+        "algorithm_version": "ideation-baseline-v0.1.0",
+        "model_id": null,
+        "model_version": null,
+        "prompt_version": null,
+        "execution_mode": "deterministic",
+        "dataset_mode": "synthetic",
+        "taxonomy_version": "fixture-taxonomy-v1",
+        "segment_version": "fixture-segments-v1"
+      },
+      "message_type": "request",
+      "input": {
+        "context": {
+          "snapshot_id": "id04-id2-11-v1",
+          "profiles": [
+            {
+              "project_id": "SYN-A",
+              "snapshot_id": "fixture-profile-A",
+              "origin": "synthetic",
+              "identity_status": "confirmed",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "gate": {
+                "review": {
+                  "review_id": "fixture-review-SYN-A",
+                  "project_id": "SYN-A",
+                  "stage": "structured_profiles",
+                  "subject_version": "fixture-profile-A",
+                  "decision": "approved",
+                  "reviewed_at": "2026-12-18T00:00:00Z",
+                  "comment": null,
+                  "actor": "owner"
+                },
+                "current_version": "fixture-profile-A",
+                "technical_equivalence": null
+              },
+              "claim_ids": [
+                "fixture-claim-A"
+              ],
+              "network_assessment_id": null,
+              "research_readiness": null,
+              "icp": null
+            },
+            {
+              "project_id": "SYN-B",
+              "snapshot_id": "fixture-profile-B",
+              "origin": "synthetic",
+              "identity_status": "confirmed",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "gate": {
+                "review": {
+                  "review_id": "fixture-review-SYN-B",
+                  "project_id": "SYN-B",
+                  "stage": "structured_profiles",
+                  "subject_version": "fixture-profile-B",
+                  "decision": "approved",
+                  "reviewed_at": "2026-12-18T00:00:00Z",
+                  "comment": null,
+                  "actor": "owner"
+                },
+                "current_version": "fixture-profile-B",
+                "technical_equivalence": null
+              },
+              "claim_ids": [
+                "fixture-claim-B"
+              ],
+              "network_assessment_id": null,
+              "research_readiness": null,
+              "icp": null
+            }
+          ],
+          "claims": [
+            {
+              "claim_id": "fixture-claim-A",
+              "project_id": "SYN-A",
+              "kind": "resource",
+              "code": "fixture:resource",
+              "label": "Условный проект A: студия",
+              "value": "Учебный пример: у проекта A есть студия для мастер-классов, доступ партнёрам не подтверждён.",
+              "knowledge": "known",
+              "nature": "synthetic",
+              "origin": "synthetic",
+              "verification": "verified",
+              "temporal": "current",
+              "classification_status": "active",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "evidence_ids": [
+                "fixture-evidence-A"
+              ],
+              "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
+              "constraints": [],
+              "legacy_status": null,
+              "taxonomy_proposal_id": null
+            },
+            {
+              "claim_id": "fixture-claim-B",
+              "project_id": "SYN-B",
+              "kind": "resource",
+              "code": "fixture:resource",
+              "label": "Условный проект B: каталог работ",
+              "value": "Учебный пример: проект B публикует каталог работ, права на перепубликацию и доступ к ресурсам не подтверждены.",
+              "knowledge": "known",
+              "nature": "synthetic",
+              "origin": "synthetic",
+              "verification": "verified",
+              "temporal": "current",
+              "classification_status": "active",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "evidence_ids": [
+                "fixture-evidence-B"
+              ],
+              "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
+              "constraints": [],
+              "legacy_status": null,
+              "taxonomy_proposal_id": null
+            }
+          ],
+          "sources": [
+            {
+              "source_id": "fixture-source-A",
+              "origin": "synthetic",
+              "type": "synthetic_fixture",
+              "uri": "urn:fixture:A",
+              "name": "Fictional fixture"
+            },
+            {
+              "source_id": "fixture-source-B",
+              "origin": "synthetic",
+              "type": "synthetic_fixture",
+              "uri": "urn:fixture:B",
+              "name": "Fictional fixture"
+            }
+          ],
+          "evidence": [
+            {
+              "evidence_id": "fixture-evidence-A",
+              "claim_id": "fixture-claim-A",
+              "project_id": "SYN-A",
+              "source_id": "fixture-source-A",
+              "locator": "id04 synthetic fixture; Учебный пример: у проекта A есть студия для мастер-классов, доступ партнёрам не подтверждён.",
+              "relation": "supports",
+              "observed_at": "2026-12-18T00:00:00Z",
+              "checked_at": "2026-12-18T00:00:00Z",
+              "legacy_status": null,
+              "limitations": [
+                "Synthetic"
+              ]
+            },
+            {
+              "evidence_id": "fixture-evidence-B",
+              "claim_id": "fixture-claim-B",
+              "project_id": "SYN-B",
+              "source_id": "fixture-source-B",
+              "locator": "id04 synthetic fixture; Учебный пример: проект B публикует каталог работ, права на перепубликацию и доступ к ресурсам не подтверждены.",
+              "relation": "supports",
+              "observed_at": "2026-12-18T00:00:00Z",
+              "checked_at": "2026-12-18T00:00:00Z",
+              "legacy_status": null,
+              "limitations": [
+                "Synthetic"
+              ]
+            }
+          ],
+          "network_assessments": [],
+          "intents": [],
+          "interests": [],
+          "preferences": [],
+          "constraints": [],
+          "behavior_events": [],
+          "behavior_inferences": [],
+          "taxonomy_entries": [
+            {
+              "kind": "resource",
+              "code": "fixture:resource",
+              "status": "pilot"
+            }
+          ],
+          "segment_codes": []
+        },
+        "concept": {
+          "concept_id": "ID2-11-concept-2",
+          "participant_ids": [
+            "SYN-A",
+            "SYN-B"
+          ],
+          "title": "Творческая встреча в студии",
+          "description": "Предложить мастер-класс в помещении SYN-A, где SYN-B рассказывает о работах.",
+          "benefits": [
+            {
+              "project_id": "SYN-A",
+              "hypothesis": "Привлечение новой аудитории"
+            },
+            {
+              "project_id": "SYN-B",
+              "hypothesis": "Знакомство аудитории с работами"
+            }
+          ],
+          "contributions": [
+            {
+              "project_id": "SYN-A",
+              "hypothesis": "Предложить студию после подтверждения доступа"
+            },
+            {
+              "project_id": "SYN-B",
+              "hypothesis": "Предложить тему и материалы после согласования"
+            }
+          ],
+          "steps": [
+            "Уточнить формат и доступность студии",
+            "Согласовать роль B и права на материалы",
+            "Решить, проводить ли встречу"
+          ],
+          "risks": [
+            "Доступность студии и права неизвестны"
+          ],
+          "basis": {
+            "fact_refs": [
+              "fixture-claim-A",
+              "fixture-claim-B"
+            ],
+            "intent_refs": [],
+            "interest_refs": [],
+            "preference_refs": [],
+            "constraint_refs": [],
+            "hypotheses": [
+              "Possible synergy; not intent"
+            ],
+            "unknowns": [
+              "Availability"
+            ]
+          },
+          "required_resources": [
+            {
+              "claim_id": "fixture-claim-A",
+              "availability": "not_confirmed",
+              "material": true
+            }
+          ],
+          "status": "draft_hypothesis"
+        },
+        "ideation_run_id": "id04-id2-11-ideation-input"
+      }
+    }
+  ],
+  "scripted_ideation_exchange": [
+    {
+      "component": "ideation",
+      "run_id": "id04-id2-11-ideation-input",
+      "version": {
+        "schema_version": "0.2.0",
+        "input_snapshot_id": "id04-id2-11-v1",
+        "algorithm_version": "ideation-baseline-v0.1.0",
+        "model_id": null,
+        "model_version": null,
+        "prompt_version": null,
+        "execution_mode": "deterministic",
+        "dataset_mode": "synthetic",
+        "taxonomy_version": "fixture-taxonomy-v1",
+        "segment_version": "fixture-segments-v1"
+      },
+      "message_type": "request",
+      "input": {
+        "context": {
+          "snapshot_id": "id04-id2-11-v1",
+          "profiles": [
+            {
+              "project_id": "SYN-A",
+              "snapshot_id": "fixture-profile-A",
+              "origin": "synthetic",
+              "identity_status": "confirmed",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "gate": {
+                "review": {
+                  "review_id": "fixture-review-SYN-A",
+                  "project_id": "SYN-A",
+                  "stage": "structured_profiles",
+                  "subject_version": "fixture-profile-A",
+                  "decision": "approved",
+                  "reviewed_at": "2026-12-18T00:00:00Z",
+                  "comment": null,
+                  "actor": "owner"
+                },
+                "current_version": "fixture-profile-A",
+                "technical_equivalence": null
+              },
+              "claim_ids": [
+                "fixture-claim-A"
+              ],
+              "network_assessment_id": null,
+              "research_readiness": null,
+              "icp": null
+            },
+            {
+              "project_id": "SYN-B",
+              "snapshot_id": "fixture-profile-B",
+              "origin": "synthetic",
+              "identity_status": "confirmed",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "gate": {
+                "review": {
+                  "review_id": "fixture-review-SYN-B",
+                  "project_id": "SYN-B",
+                  "stage": "structured_profiles",
+                  "subject_version": "fixture-profile-B",
+                  "decision": "approved",
+                  "reviewed_at": "2026-12-18T00:00:00Z",
+                  "comment": null,
+                  "actor": "owner"
+                },
+                "current_version": "fixture-profile-B",
+                "technical_equivalence": null
+              },
+              "claim_ids": [
+                "fixture-claim-B"
+              ],
+              "network_assessment_id": null,
+              "research_readiness": null,
+              "icp": null
+            }
+          ],
+          "claims": [
+            {
+              "claim_id": "fixture-claim-A",
+              "project_id": "SYN-A",
+              "kind": "resource",
+              "code": "fixture:resource",
+              "label": "Условный проект A: студия",
+              "value": "Учебный пример: у проекта A есть студия для мастер-классов, доступ партнёрам не подтверждён.",
+              "knowledge": "known",
+              "nature": "synthetic",
+              "origin": "synthetic",
+              "verification": "verified",
+              "temporal": "current",
+              "classification_status": "active",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "evidence_ids": [
+                "fixture-evidence-A"
+              ],
+              "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
+              "constraints": [],
+              "legacy_status": null,
+              "taxonomy_proposal_id": null
+            },
+            {
+              "claim_id": "fixture-claim-B",
+              "project_id": "SYN-B",
+              "kind": "resource",
+              "code": "fixture:resource",
+              "label": "Условный проект B: каталог работ",
+              "value": "Учебный пример: проект B публикует каталог работ, права на перепубликацию и доступ к ресурсам не подтверждены.",
+              "knowledge": "known",
+              "nature": "synthetic",
+              "origin": "synthetic",
+              "verification": "verified",
+              "temporal": "current",
+              "classification_status": "active",
+              "qa": {
+                "status": "PASS",
+                "method": "self_check",
+                "issues": []
+              },
+              "evidence_ids": [
+                "fixture-evidence-B"
+              ],
+              "partner_availability": "not_confirmed",
+              "availability_claim_id": null,
+              "constraints": [],
+              "legacy_status": null,
+              "taxonomy_proposal_id": null
+            }
+          ],
+          "sources": [
+            {
+              "source_id": "fixture-source-A",
+              "origin": "synthetic",
+              "type": "synthetic_fixture",
+              "uri": "urn:fixture:A",
+              "name": "Fictional fixture"
+            },
+            {
+              "source_id": "fixture-source-B",
+              "origin": "synthetic",
+              "type": "synthetic_fixture",
+              "uri": "urn:fixture:B",
+              "name": "Fictional fixture"
+            }
+          ],
+          "evidence": [
+            {
+              "evidence_id": "fixture-evidence-A",
+              "claim_id": "fixture-claim-A",
+              "project_id": "SYN-A",
+              "source_id": "fixture-source-A",
+              "locator": "id04 synthetic fixture; Учебный пример: у проекта A есть студия для мастер-классов, доступ партнёрам не подтверждён.",
+              "relation": "supports",
+              "observed_at": "2026-12-18T00:00:00Z",
+              "checked_at": "2026-12-18T00:00:00Z",
+              "legacy_status": null,
+              "limitations": [
+                "Synthetic"
+              ]
+            },
+            {
+              "evidence_id": "fixture-evidence-B",
+              "claim_id": "fixture-claim-B",
+              "project_id": "SYN-B",
+              "source_id": "fixture-source-B",
+              "locator": "id04 synthetic fixture; Учебный пример: проект B публикует каталог работ, права на перепубликацию и доступ к ресурсам не подтверждены.",
+              "relation": "supports",
+              "observed_at": "2026-12-18T00:00:00Z",
+              "checked_at": "2026-12-18T00:00:00Z",
+              "legacy_status": null,
+              "limitations": [
+                "Synthetic"
+              ]
+            }
+          ],
+          "network_assessments": [],
+          "intents": [],
+          "interests": [],
+          "preferences": [],
+          "constraints": [],
+          "behavior_events": [],
+          "behavior_inferences": [],
+          "taxonomy_entries": [
+            {
+              "kind": "resource",
+              "code": "fixture:resource",
+              "status": "pilot"
+            }
+          ],
+          "segment_codes": []
+        },
+        "participant_ids": [
+          "SYN-A",
+          "SYN-B"
+        ],
+        "matching_run_id": "id04-id2-11-matching",
+        "mode": "exploration"
+      }
+    },
+    {
+      "component": "ideation",
+      "run_id": "id04-id2-11-ideation-input",
+      "version": {
+        "schema_version": "0.2.0",
+        "input_snapshot_id": "id04-id2-11-v1",
+        "algorithm_version": "ideation-baseline-v0.1.0",
+        "model_id": null,
+        "model_version": null,
+        "prompt_version": null,
+        "execution_mode": "deterministic",
+        "dataset_mode": "synthetic",
+        "taxonomy_version": "fixture-taxonomy-v1",
+        "segment_version": "fixture-segments-v1"
+      },
+      "message_type": "response",
+      "warnings": [],
+      "result": {
+        "concepts": [
+          {
+            "concept_id": "ID2-11-concept-1",
+            "participant_ids": [
+              "SYN-A",
+              "SYN-B"
+            ],
+            "title": "Совместный творческий мастер-класс",
+            "description": "Предложить условный мастер-класс в студии SYN-A с обсуждением творческих работ SYN-B.",
+            "benefits": [
+              {
+                "project_id": "SYN-A",
+                "hypothesis": "Привлечение новой аудитории"
+              },
+              {
+                "project_id": "SYN-B",
+                "hypothesis": "Знакомство аудитории с работами"
+              }
+            ],
+            "contributions": [
+              {
+                "project_id": "SYN-A",
+                "hypothesis": "Предложить студию после подтверждения доступа"
+              },
+              {
+                "project_id": "SYN-B",
+                "hypothesis": "Предложить тему и материалы после согласования"
+              }
+            ],
+            "steps": [
+              "Уточнить формат и доступность студии",
+              "Согласовать роль B и права на материалы",
+              "Решить, проводить ли встречу"
+            ],
+            "risks": [
+              "Доступность студии и права неизвестны"
+            ],
+            "basis": {
+              "fact_refs": [
+                "fixture-claim-A",
+                "fixture-claim-B"
+              ],
+              "intent_refs": [],
+              "interest_refs": [],
+              "preference_refs": [],
+              "constraint_refs": [],
+              "hypotheses": [
+                "Possible synergy; not intent"
+              ],
+              "unknowns": [
+                "Availability"
+              ]
+            },
+            "required_resources": [
+              {
+                "claim_id": "fixture-claim-A",
+                "availability": "not_confirmed",
+                "material": true
+              }
+            ],
+            "status": "draft_hypothesis"
+          },
+          {
+            "concept_id": "ID2-11-concept-2",
+            "participant_ids": [
+              "SYN-A",
+              "SYN-B"
+            ],
+            "title": "Творческая встреча в студии",
+            "description": "Предложить мастер-класс в помещении SYN-A, где SYN-B рассказывает о работах.",
+            "benefits": [
+              {
+                "project_id": "SYN-A",
+                "hypothesis": "Привлечение новой аудитории"
+              },
+              {
+                "project_id": "SYN-B",
+                "hypothesis": "Знакомство аудитории с работами"
+              }
+            ],
+            "contributions": [
+              {
+                "project_id": "SYN-A",
+                "hypothesis": "Предложить студию после подтверждения доступа"
+              },
+              {
+                "project_id": "SYN-B",
+                "hypothesis": "Предложить тему и материалы после согласования"
+              }
+            ],
+            "steps": [
+              "Уточнить формат и доступность студии",
+              "Согласовать роль B и права на материалы",
+              "Решить, проводить ли встречу"
+            ],
+            "risks": [
+              "Доступность студии и права неизвестны"
+            ],
+            "basis": {
+              "fact_refs": [
+                "fixture-claim-A",
+                "fixture-claim-B"
+              ],
+              "intent_refs": [],
+              "interest_refs": [],
+              "preference_refs": [],
+              "constraint_refs": [],
+              "hypotheses": [
+                "Possible synergy; not intent"
+              ],
+              "unknowns": [
+                "Availability"
+              ]
+            },
+            "required_resources": [
+              {
+                "claim_id": "fixture-claim-A",
+                "availability": "not_confirmed",
+                "material": true
+              }
+            ],
+            "status": "draft_hypothesis"
+          }
+        ]
+      },
+      "status": "ok",
+      "assumptions": [
+        "Synthetic example only"
+      ],
+      "evidence": [
+        "fixture-evidence-A",
+        "fixture-evidence-B"
+      ],
+      "errors": []
+    }
+  ],
+  "input_sha256": "b6ed21b7bd9d0dd1e76b8badf396ce8fbbb04e5a5ac5ff358fa44cae468de2a2"
+}
