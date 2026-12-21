@@ -1,4 +1,4 @@
-# ID-04.1 — Model Comparison (D79 AGREED provider/models/budget; execution BLOCKED)
+# ID-04.1 — Model Comparison (D79 AGREED provider/models/budget; D80 first local smoke prepared)
 
 Use agreed D77 rubric and [ID-04 dev input cases](reports/id04-dev-v0.1/README.md). First low-cost development comparison (not holdout): two model configurations, each eligible for Ideation and Validation separately. Same exact case inputs, prompt version, output limit, dataset, frozen expected outcomes, no extra calls or retries unless separately approved. Select separately by role; no forced joint configuration.
 
@@ -26,3 +26,8 @@ Official [input-token-count endpoint](https://aistudio.yandex.ru/en/docs/ai-stud
 Actual checks: Python 3.12.16; 29/29 ID-03 + preflight tests (19 existing + 10 new); 77/77 unchanged AI-02 contract tests PASS. CLI exits 2 (BLOCKED) with a fresh JSON report. No semantic evaluation, model selection or quality conclusion. No changes to contracts, prompts, fixtures, real profiles, Matching or scope. Issue #4 stays open.
 
 Next Human Gate: owner may retain D79 hard ceiling (seek provider-confirmed bounded billing), or explicitly authorize a revised dev spending policy with estimated preflight + actual usage stop and acknowledged residual overspend risk. No policy change made here. No secret in chat/GitHub. Only after policy and account tariff confirmation implement and verify live HTTP, deadline, usage ledger, then first planned smoke counted in comparison.
+
+
+## D80 — revised experiment spending policy (AGREED)
+
+100 RUB target, 300 RUB maximum acceptable total, not an additional allowance; 22 attempts, no retry, same frozen synthetic inputs and two approved model families. Practical estimate + post-call usage control approved by owner; the absence of a provider-confirmed preflight input token bound is not silently treated as solved. First Qwen fixed validation ID2-07 only, counted as attempt 1 of 22. New [local smoke runbook](yandex-smoke.md); no automatic execution of rest of comparison. D79 blocked preflight report retained as historical result, not rewritten. DeepSeek full-context illustrative bound still exceeds 300 RUB; reconcile latest verified model/account limits and remaining spend before enabling that leg, no alias/version substitution without documentation. No actual paid request made by development agent.
