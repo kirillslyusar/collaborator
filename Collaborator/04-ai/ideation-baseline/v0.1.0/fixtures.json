@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "status": "PROPOSED",
+  "status": "AGREED_D77",
   "dataset_mode": "synthetic",
   "purpose": "dev/self_check; not independent Evals",
   "source_commit": "3b1a3b887a27860da88558c01a68db2cbbaedda1",
