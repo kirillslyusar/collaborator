@@ -15,3 +15,5 @@ PROPOSED. Роли не обязательно отдельные процесс
 | A-09 | [Product Intelligence](agents/product-intelligence-agent.md) | P1 |
 
 **D51 (AGREED):** на каждую роль при её проектировании распространяется [AI Evaluation Framework](ai-evaluation.md); профильная спецификация оценки определяет метрики, benchmark и критические ошибки. Статусы ролей остаются PROPOSED; рабочие Research/Classification/QA/Network Intelligence Skills не становятся runtime-ролями из-за Evals. Объём Sprint 1 не меняется.
+
+**D78 (AGREED, DEFERRED):** в [roadmap](../08-delivery/development-plan.md) запланирована реализация Economics Agent для экономики самого Collaborator. Это будущая функциональная роль (ID, отдельный процесс или модуль A-09, контракт и приоритет OPEN до проектирования); не включать в Sprint 1. Не относится к оценке экономики конкретных коллабораций.
