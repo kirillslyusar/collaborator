@@ -1,0 +1,19 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Hybrid matching dev-only diagnostic result v0.1",
+ "type":"object","additionalProperties":false,
+ "required":["schema_version","purpose","dataset_mode","variant","run_id","base_run_id","snapshot_id","mode","algorithm_version","status","calculation_status","ranked","diagnostics","provenance","source_uri","scenario_declarations","scenario_observations","unknown_source_rows","limitations"],
+ "properties":{
+  "schema_version":{"const":"hybrid-dev/v0.1"},"purpose":{"const":"dev"},"dataset_mode":{"const":"hybrid"},
+  "variant":{"enum":["intent_only","what_if"]},"run_id":{"type":"string"},"base_run_id":{"type":"string"},
+  "snapshot_id":{"type":"string"},"mode":{"const":"intent_based"},"algorithm_version":{"const":"0.1.0"},
+  "status":{"const":"experimental_only"},"calculation_status":{"enum":["diagnostics_only","needs_input"]},
+  "reason":{"type":"string"},"provenance":{"type":"object"},"source_uri":{"type":"string"},
+  "ranked":{"type":"array","items":{"allOf":[{"$ref":"#/$defs/row"},{"type":"object","required":["rank","rank_score"],"properties":{"state":{"const":"potential"},"rank":{"type":"integer","minimum":1},"rank_score":{"type":"number","minimum":0,"maximum":100}}}]}},
+  "diagnostics":{"type":"array","items":{"$ref":"#/$defs/row"}},
+  "scenario_declarations":{"type":"object","additionalProperties":{"type":"object","required":["origin","source_rows","source_refs"],"properties":{"origin":{"const":"synthetic"}}}},
+  "scenario_observations":{"type":"object","additionalProperties":{"type":"object","required":["origin","source_row","source_ref"],"properties":{"origin":{"const":"synthetic"}}}},
+  "unknown_source_rows":{"type":"array","items":{"type":"string"}},"limitations":{"type":"array","minItems":1,"items":{"type":"string"}}
+ },
+ "$defs":{"row":{"type":"object","required":["project_id","state"],"properties":{"project_id":{"type":"string"},"state":{"enum":["potential","unknown","excluded","needs_input"]},"rank_score":{"type":["number","null"],"minimum":0,"maximum":100},"compatibility":{"type":["number","null"],"minimum":0,"maximum":100},"scenario_coverage":{"type":["number","null"],"minimum":0,"maximum":1}}}}
+}

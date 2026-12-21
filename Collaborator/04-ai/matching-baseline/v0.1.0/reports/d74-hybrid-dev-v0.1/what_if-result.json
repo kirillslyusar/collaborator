@@ -1,0 +1,3877 @@
+{
+  "algorithm_version": "0.1.0",
+  "run_id": "hybrid-dev-d74-what-if",
+  "snapshot_id": "real-d52-pure-sense-2026-12-20-v1",
+  "mode": "intent_based",
+  "dataset_mode": "hybrid",
+  "ranked": [
+    {
+      "project_id": "COL-0472",
+      "constraints": [
+        {
+          "constraint_id": "hyp-decl:CON-001",
+          "owner": "COL-0012",
+          "hard": true,
+          "state": "clear",
+          "format_id": null,
+          "fact_refs": [],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-027"
+          ]
+        }
+      ],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0472": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-010",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0472",
+          "target_project": "COL-0012",
+          "attribute_codes": [
+            "resource:exhibition_space",
+            "service:perfume_bar"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0472",
+              "resource",
+              "resource:exhibition_space"
+            ],
+            [
+              "COL-0012",
+              "service",
+              "service:perfume_bar"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A08",
+            "COL-0472-A07"
+          ],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-027",
+            "hyp-obs:OBS-028",
+            "hyp-obs:OBS-030"
+          ],
+          "rationale": "Парфюмерный бар на выставочной площадке",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "format_id": "joint_event",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Доступность пространства, разрешение ароматов и проведение подтверждены",
+              "state": "met",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-028"
+              ]
+            },
+            {
+              "description": "partner_availability",
+              "state": "met",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-030"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "hyp-decl:CON-001",
+              "owner": "COL-0012",
+              "hard": true,
+              "state": "clear",
+              "format_id": "joint_event",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-027"
+              ]
+            }
+          ],
+          "benefit": {
+            "COL-0472": "Дополнительная программа площадки",
+            "COL-0012": "Место для интерактивной услуги"
+          }
+        },
+        {
+          "rule_id": "REL-024",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0472",
+          "target_project": "COL-0012",
+          "attribute_codes": [
+            "service:cultural_event_production",
+            "product:fragrance"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0472",
+              "service",
+              "service:cultural_event_production"
+            ],
+            [
+              "COL-0012",
+              "product",
+              "product:fragrance"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A03",
+            "COL-0472-A11"
+          ],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-027",
+            "hyp-obs:OBS-029"
+          ],
+          "rationale": "Организация презентации нового аромата",
+          "conditions": [
+            "Согласовать бриф, бюджет, площадку и безопасность ароматов"
+          ],
+          "format_id": "presentation",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Согласовать бриф, бюджет, площадку и безопасность ароматов",
+              "state": "met",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-029"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "hyp-decl:CON-001",
+              "owner": "COL-0012",
+              "hard": true,
+              "state": "clear",
+              "format_id": "presentation",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-027"
+              ]
+            }
+          ],
+          "benefit": {
+            "COL-0472": "Потенциальный заказ на продюсирование",
+            "COL-0012": "Событийный формат презентации"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 91.27906976744185,
+        "scenario_coverage": 0.774,
+        "fact_refs": [
+          "COL-0012-A03",
+          "COL-0012-A08",
+          "COL-0472-A07",
+          "COL-0472-A11"
+        ],
+        "scenario_observation_refs": [
+          "hyp-obs:OBS-027",
+          "hyp-obs:OBS-028",
+          "hyp-obs:OBS-029",
+          "hyp-obs:OBS-030",
+          "hyp-obs:OBS-031",
+          "hyp-obs:OBS-032",
+          "hyp-obs:OBS-033",
+          "hyp-obs:OBS-034",
+          "hyp-obs:OBS-035",
+          "hyp-obs:OBS-036"
+        ],
+        "scenario_declaration_refs": [
+          "hyp-decl:DEC-001",
+          "hyp-decl:DEC-002",
+          "hyp-decl:DEC-003",
+          "hyp-decl:DEC-004",
+          "hyp-decl:DEC-005",
+          "hyp-decl:DEC-008",
+          "hyp-decl:DEC-009",
+          "hyp-decl:DEC-010",
+          "hyp-decl:DEC-011",
+          "hyp-decl:DEC-012"
+        ],
+        "rule_ids": [
+          "REL-010",
+          "REL-024"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 100.0,
+            "scenario_coverage": 1.0,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A08",
+              "COL-0472-A07",
+              "COL-0472-A11"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-027",
+              "hyp-obs:OBS-028",
+              "hyp-obs:OBS-029",
+              "hyp-obs:OBS-030"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 83.60655737704919,
+            "scenario_coverage": 0.61,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A08",
+              "COL-0472-A07",
+              "COL-0472-A11"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-027",
+              "hyp-obs:OBS-028",
+              "hyp-obs:OBS-029",
+              "hyp-obs:OBS-030",
+              "hyp-obs:OBS-035",
+              "hyp-obs:OBS-036"
+            ],
+            "scenario_declaration_refs": [
+              "hyp-decl:DEC-001",
+              "hyp-decl:DEC-002",
+              "hyp-decl:DEC-003",
+              "hyp-decl:DEC-004",
+              "hyp-decl:DEC-005",
+              "hyp-decl:DEC-008",
+              "hyp-decl:DEC-009",
+              "hyp-decl:DEC-010",
+              "hyp-decl:DEC-011",
+              "hyp-decl:DEC-012"
+            ],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 75.0,
+                "scenario_coverage": 1,
+                "fact_refs": [
+                  "COL-0012-A08",
+                  "COL-0472-A07"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-027",
+                  "hyp-obs:OBS-028",
+                  "hyp-obs:OBS-030"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-001",
+                  "hyp-decl:DEC-002"
+                ],
+                "rule_ids": [
+                  "REL-010"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-005"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "scenario_coverage": 0.4,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0012-A08",
+                  "COL-0472-A07",
+                  "COL-0472-A11"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-027",
+                  "hyp-obs:OBS-028",
+                  "hyp-obs:OBS-029",
+                  "hyp-obs:OBS-030"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-003",
+                  "hyp-decl:DEC-004",
+                  "hyp-decl:DEC-008",
+                  "hyp-decl:DEC-009",
+                  "hyp-decl:DEC-010"
+                ],
+                "rule_ids": [
+                  "REL-010",
+                  "REL-024"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-035"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-011"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-036"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-012"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "scenario_coverage": 0.3,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-034"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-034"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "scenario_coverage": 1,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-031",
+              "hyp-obs:OBS-032",
+              "hyp-obs:OBS-033"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-031"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-032"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-033"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-010",
+            "format_id": "joint_event",
+            "benefit": "Место для интерактивной услуги"
+          },
+          {
+            "rule_id": "REL-024",
+            "format_id": "presentation",
+            "benefit": "Событийный формат презентации"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 95.40816326530613,
+        "scenario_coverage": 0.8166666666666665,
+        "fact_refs": [
+          "COL-0012-A03",
+          "COL-0012-A08",
+          "COL-0472-A07",
+          "COL-0472-A11"
+        ],
+        "scenario_observation_refs": [
+          "hyp-obs:OBS-027",
+          "hyp-obs:OBS-028",
+          "hyp-obs:OBS-029",
+          "hyp-obs:OBS-030",
+          "hyp-obs:OBS-031",
+          "hyp-obs:OBS-032",
+          "hyp-obs:OBS-033",
+          "hyp-obs:OBS-034",
+          "hyp-obs:OBS-037",
+          "hyp-obs:OBS-038"
+        ],
+        "scenario_declaration_refs": [
+          "hyp-decl:DEC-045",
+          "hyp-decl:DEC-046",
+          "hyp-decl:DEC-047",
+          "hyp-decl:DEC-048",
+          "hyp-decl:DEC-049",
+          "hyp-decl:DEC-050",
+          "hyp-decl:DEC-051",
+          "hyp-decl:DEC-052"
+        ],
+        "rule_ids": [
+          "REL-010",
+          "REL-024"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 100.0,
+            "scenario_coverage": 1.0,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A08",
+              "COL-0472-A07",
+              "COL-0472-A11"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-027",
+              "hyp-obs:OBS-028",
+              "hyp-obs:OBS-029",
+              "hyp-obs:OBS-030"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 96.51162790697674,
+            "scenario_coverage": 0.7166666666666666,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A08",
+              "COL-0472-A07",
+              "COL-0472-A11"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-027",
+              "hyp-obs:OBS-028",
+              "hyp-obs:OBS-029",
+              "hyp-obs:OBS-030",
+              "hyp-obs:OBS-037",
+              "hyp-obs:OBS-038"
+            ],
+            "scenario_declaration_refs": [
+              "hyp-decl:DEC-045",
+              "hyp-decl:DEC-046",
+              "hyp-decl:DEC-047",
+              "hyp-decl:DEC-048",
+              "hyp-decl:DEC-049",
+              "hyp-decl:DEC-050",
+              "hyp-decl:DEC-051",
+              "hyp-decl:DEC-052"
+            ],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [
+                  "COL-0012-A08",
+                  "COL-0472-A07"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-027",
+                  "hyp-obs:OBS-028",
+                  "hyp-obs:OBS-030"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-045",
+                  "hyp-decl:DEC-046"
+                ],
+                "rule_ids": [
+                  "REL-010"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-050"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "scenario_coverage": 0.6666666666666666,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0012-A08",
+                  "COL-0472-A07",
+                  "COL-0472-A11"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-027",
+                  "hyp-obs:OBS-028",
+                  "hyp-obs:OBS-029",
+                  "hyp-obs:OBS-030"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-047",
+                  "hyp-decl:DEC-048",
+                  "hyp-decl:DEC-049"
+                ],
+                "rule_ids": [
+                  "REL-010",
+                  "REL-024"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-037"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-051"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-038"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-052"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "scenario_coverage": 0.3,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-034"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-034"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "scenario_coverage": 1,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-031",
+              "hyp-obs:OBS-032",
+              "hyp-obs:OBS-033"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-031"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-032"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-033"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-010",
+            "format_id": "joint_event",
+            "benefit": "Дополнительная программа площадки"
+          },
+          {
+            "rule_id": "REL-024",
+            "format_id": "presentation",
+            "benefit": "Потенциальный заказ на продюсирование"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 93.29795347654759,
+      "scenario_coverage": 0.774,
+      "coverage_factor": 0.887,
+      "risk_factor": 1,
+      "rank_score": 82.7552847336977,
+      "rank_band": "high",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0012-A03",
+        "COL-0012-A08",
+        "COL-0472-A07",
+        "COL-0472-A11"
+      ],
+      "scenario_observation_refs": [
+        "hyp-obs:OBS-027",
+        "hyp-obs:OBS-028",
+        "hyp-obs:OBS-029",
+        "hyp-obs:OBS-030",
+        "hyp-obs:OBS-031",
+        "hyp-obs:OBS-032",
+        "hyp-obs:OBS-033",
+        "hyp-obs:OBS-034",
+        "hyp-obs:OBS-035",
+        "hyp-obs:OBS-036",
+        "hyp-obs:OBS-037",
+        "hyp-obs:OBS-038"
+      ],
+      "evidence_refs": [
+        "COL-0012-A03-fresh-evidence",
+        "COL-0012-A08-fresh-evidence",
+        "COL-0472-A07-fresh-evidence",
+        "COL-0472-A11-fresh-evidence"
+      ],
+      "state": "potential",
+      "rank": 1
+    },
+    {
+      "project_id": "COL-0018",
+      "constraints": [
+        {
+          "constraint_id": "hyp-decl:CON-001",
+          "owner": "COL-0012",
+          "hard": true,
+          "state": "clear",
+          "format_id": null,
+          "fact_refs": [],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-008"
+          ]
+        }
+      ],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0018": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-006",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0012",
+          "target_project": "COL-0018",
+          "attribute_codes": [
+            "product:fragrance",
+            "product:designer_jewelry"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0012",
+              "product",
+              "product:fragrance"
+            ],
+            [
+              "COL-0018",
+              "product",
+              "product:designer_jewelry"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A03",
+            "COL-0018-A02"
+          ],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-008",
+            "hyp-obs:OBS-009"
+          ],
+          "rationale": "Аромат и украшение в подарочном наборе",
+          "conditions": [
+            "Согласовать аудиторию, упаковку и коммерческие условия"
+          ],
+          "format_id": "gift_set",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Согласовать аудиторию, упаковку и коммерческие условия",
+              "state": "met",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-009"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "hyp-decl:CON-001",
+              "owner": "COL-0012",
+              "hard": true,
+              "state": "clear",
+              "format_id": "gift_set",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-008"
+              ]
+            }
+          ],
+          "benefit": {
+            "COL-0012": "Новый подарочный сценарий",
+            "COL-0018": "Дополнительный продукт в наборе"
+          }
+        },
+        {
+          "rule_id": "REL-021",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0012",
+          "target_project": "COL-0018",
+          "attribute_codes": [
+            "service:custom_fragrance_creation",
+            "service:custom_jewelry_design"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0012",
+              "service",
+              "service:custom_fragrance_creation"
+            ],
+            [
+              "COL-0018",
+              "service",
+              "service:custom_jewelry_design"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A06",
+            "COL-0018-A03"
+          ],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-008",
+            "hyp-obs:OBS-010"
+          ],
+          "rationale": "Парфюмерная и ювелирная персонализация",
+          "conditions": [
+            "Проверить реальную потребность клиентов и координацию заказов"
+          ],
+          "format_id": "joint_service",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Проверить реальную потребность клиентов и координацию заказов",
+              "state": "met",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-010"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "hyp-decl:CON-001",
+              "owner": "COL-0012",
+              "hard": true,
+              "state": "clear",
+              "format_id": "joint_service",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-008"
+              ]
+            }
+          ],
+          "benefit": {
+            "COL-0012": "Дополнительная услуга персонализации",
+            "COL-0018": "Расширенный индивидуальный сценарий"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 86.88630490956072,
+        "scenario_coverage": 0.774,
+        "fact_refs": [
+          "COL-0012-A03",
+          "COL-0012-A06",
+          "COL-0018-A02",
+          "COL-0018-A03"
+        ],
+        "scenario_observation_refs": [
+          "hyp-obs:OBS-008",
+          "hyp-obs:OBS-009",
+          "hyp-obs:OBS-010",
+          "hyp-obs:OBS-011",
+          "hyp-obs:OBS-012",
+          "hyp-obs:OBS-013",
+          "hyp-obs:OBS-014",
+          "hyp-obs:OBS-015",
+          "hyp-obs:OBS-016"
+        ],
+        "scenario_declaration_refs": [
+          "hyp-decl:DEC-001",
+          "hyp-decl:DEC-002",
+          "hyp-decl:DEC-003",
+          "hyp-decl:DEC-004",
+          "hyp-decl:DEC-005",
+          "hyp-decl:DEC-008",
+          "hyp-decl:DEC-009",
+          "hyp-decl:DEC-010",
+          "hyp-decl:DEC-011",
+          "hyp-decl:DEC-012"
+        ],
+        "rule_ids": [
+          "REL-006",
+          "REL-021"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 84.0,
+            "scenario_coverage": 1.0,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A06",
+              "COL-0018-A02",
+              "COL-0018-A03"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-008",
+              "hyp-obs:OBS-009",
+              "hyp-obs:OBS-010"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 95.90163934426229,
+            "scenario_coverage": 0.61,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A06",
+              "COL-0018-A02",
+              "COL-0018-A03"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-008",
+              "hyp-obs:OBS-009",
+              "hyp-obs:OBS-010",
+              "hyp-obs:OBS-015",
+              "hyp-obs:OBS-016"
+            ],
+            "scenario_declaration_refs": [
+              "hyp-decl:DEC-001",
+              "hyp-decl:DEC-002",
+              "hyp-decl:DEC-003",
+              "hyp-decl:DEC-004",
+              "hyp-decl:DEC-005",
+              "hyp-decl:DEC-008",
+              "hyp-decl:DEC-009",
+              "hyp-decl:DEC-010",
+              "hyp-decl:DEC-011",
+              "hyp-decl:DEC-012"
+            ],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0018-A02"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-008",
+                  "hyp-obs:OBS-009"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-001",
+                  "hyp-decl:DEC-002"
+                ],
+                "rule_ids": [
+                  "REL-006"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-005"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "scenario_coverage": 0.4,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0012-A06",
+                  "COL-0018-A02",
+                  "COL-0018-A03"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-008",
+                  "hyp-obs:OBS-009",
+                  "hyp-obs:OBS-010"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-003",
+                  "hyp-decl:DEC-004",
+                  "hyp-decl:DEC-008",
+                  "hyp-decl:DEC-009",
+                  "hyp-decl:DEC-010"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-015"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-011"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-016"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-012"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "scenario_coverage": 0.3,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-014"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-014"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "scenario_coverage": 1,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-011",
+              "hyp-obs:OBS-012",
+              "hyp-obs:OBS-013"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-011"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-012"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-013"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-006",
+            "format_id": "gift_set",
+            "benefit": "Новый подарочный сценарий"
+          },
+          {
+            "rule_id": "REL-021",
+            "format_id": "joint_service",
+            "benefit": "Дополнительная услуга персонализации"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 88.33333333333333,
+        "scenario_coverage": 0.87,
+        "fact_refs": [
+          "COL-0012-A03",
+          "COL-0012-A06",
+          "COL-0018-A02",
+          "COL-0018-A03"
+        ],
+        "scenario_observation_refs": [
+          "hyp-obs:OBS-008",
+          "hyp-obs:OBS-009",
+          "hyp-obs:OBS-010",
+          "hyp-obs:OBS-011",
+          "hyp-obs:OBS-012",
+          "hyp-obs:OBS-013",
+          "hyp-obs:OBS-014",
+          "hyp-obs:OBS-017",
+          "hyp-obs:OBS-018"
+        ],
+        "scenario_declaration_refs": [
+          "hyp-decl:DEC-006",
+          "hyp-decl:DEC-007",
+          "hyp-decl:DEC-013",
+          "hyp-decl:DEC-014",
+          "hyp-decl:DEC-015",
+          "hyp-decl:DEC-016",
+          "hyp-decl:DEC-017"
+        ],
+        "rule_ids": [
+          "REL-006",
+          "REL-021"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 84.0,
+            "scenario_coverage": 1.0,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A06",
+              "COL-0018-A02",
+              "COL-0018-A03"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-008",
+              "hyp-obs:OBS-009",
+              "hyp-obs:OBS-010"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 97.05882352941177,
+            "scenario_coverage": 0.85,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A06",
+              "COL-0018-A02",
+              "COL-0018-A03"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-008",
+              "hyp-obs:OBS-009",
+              "hyp-obs:OBS-010",
+              "hyp-obs:OBS-017",
+              "hyp-obs:OBS-018"
+            ],
+            "scenario_declaration_refs": [
+              "hyp-decl:DEC-006",
+              "hyp-decl:DEC-007",
+              "hyp-decl:DEC-013",
+              "hyp-decl:DEC-014",
+              "hyp-decl:DEC-015",
+              "hyp-decl:DEC-016",
+              "hyp-decl:DEC-017"
+            ],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0012-A06",
+                  "COL-0018-A02",
+                  "COL-0018-A03"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-008",
+                  "hyp-obs:OBS-009",
+                  "hyp-obs:OBS-010"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-006",
+                  "hyp-decl:DEC-013"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-015"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0012-A06",
+                  "COL-0018-A02",
+                  "COL-0018-A03"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-008",
+                  "hyp-obs:OBS-009",
+                  "hyp-obs:OBS-010"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-007",
+                  "hyp-decl:DEC-014"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-017"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-016"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-018"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-017"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "scenario_coverage": 0.3,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-014"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-014"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "scenario_coverage": 1,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-011",
+              "hyp-obs:OBS-012",
+              "hyp-obs:OBS-013"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-011"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-012"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-013"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-006",
+            "format_id": "gift_set",
+            "benefit": "Дополнительный продукт в наборе"
+          },
+          {
+            "rule_id": "REL-021",
+            "format_id": "joint_service",
+            "benefit": "Расширенный индивидуальный сценарий"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 87.60384407412869,
+      "scenario_coverage": 0.774,
+      "coverage_factor": 0.887,
+      "risk_factor": 1,
+      "rank_score": 77.70460969375215,
+      "rank_band": "promising",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0012-A03",
+        "COL-0012-A06",
+        "COL-0018-A02",
+        "COL-0018-A03"
+      ],
+      "scenario_observation_refs": [
+        "hyp-obs:OBS-008",
+        "hyp-obs:OBS-009",
+        "hyp-obs:OBS-010",
+        "hyp-obs:OBS-011",
+        "hyp-obs:OBS-012",
+        "hyp-obs:OBS-013",
+        "hyp-obs:OBS-014",
+        "hyp-obs:OBS-015",
+        "hyp-obs:OBS-016",
+        "hyp-obs:OBS-017",
+        "hyp-obs:OBS-018"
+      ],
+      "evidence_refs": [
+        "COL-0012-A03-fresh-evidence",
+        "COL-0012-A06-fresh-evidence",
+        "COL-0018-A02-fresh-evidence",
+        "COL-0018-A03-fresh-evidence"
+      ],
+      "state": "potential",
+      "rank": 2
+    }
+  ],
+  "diagnostics": [
+    {
+      "project_id": "COL-0006",
+      "constraints": [
+        {
+          "constraint_id": "hyp-decl:CON-001",
+          "owner": "COL-0012",
+          "hard": true,
+          "state": "violated",
+          "format_id": null,
+          "fact_refs": [],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-040"
+          ]
+        }
+      ],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0006": []
+      },
+      "state": "excluded"
+    },
+    {
+      "project_id": "COL-0018",
+      "constraints": [
+        {
+          "constraint_id": "hyp-decl:CON-001",
+          "owner": "COL-0012",
+          "hard": true,
+          "state": "clear",
+          "format_id": null,
+          "fact_refs": [],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-008"
+          ]
+        }
+      ],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0018": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-006",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0012",
+          "target_project": "COL-0018",
+          "attribute_codes": [
+            "product:fragrance",
+            "product:designer_jewelry"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0012",
+              "product",
+              "product:fragrance"
+            ],
+            [
+              "COL-0018",
+              "product",
+              "product:designer_jewelry"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A03",
+            "COL-0018-A02"
+          ],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-008",
+            "hyp-obs:OBS-009"
+          ],
+          "rationale": "Аромат и украшение в подарочном наборе",
+          "conditions": [
+            "Согласовать аудиторию, упаковку и коммерческие условия"
+          ],
+          "format_id": "gift_set",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Согласовать аудиторию, упаковку и коммерческие условия",
+              "state": "met",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-009"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "hyp-decl:CON-001",
+              "owner": "COL-0012",
+              "hard": true,
+              "state": "clear",
+              "format_id": "gift_set",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-008"
+              ]
+            }
+          ],
+          "benefit": {
+            "COL-0012": "Новый подарочный сценарий",
+            "COL-0018": "Дополнительный продукт в наборе"
+          }
+        },
+        {
+          "rule_id": "REL-021",
+          "type": "COMPLEMENTS",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0012",
+          "target_project": "COL-0018",
+          "attribute_codes": [
+            "service:custom_fragrance_creation",
+            "service:custom_jewelry_design"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0012",
+              "service",
+              "service:custom_fragrance_creation"
+            ],
+            [
+              "COL-0018",
+              "service",
+              "service:custom_jewelry_design"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A06",
+            "COL-0018-A03"
+          ],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-008",
+            "hyp-obs:OBS-010"
+          ],
+          "rationale": "Парфюмерная и ювелирная персонализация",
+          "conditions": [
+            "Проверить реальную потребность клиентов и координацию заказов"
+          ],
+          "format_id": "joint_service",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Проверить реальную потребность клиентов и координацию заказов",
+              "state": "met",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-010"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "hyp-decl:CON-001",
+              "owner": "COL-0012",
+              "hard": true,
+              "state": "clear",
+              "format_id": "joint_service",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-008"
+              ]
+            }
+          ],
+          "benefit": {
+            "COL-0012": "Дополнительная услуга персонализации",
+            "COL-0018": "Расширенный индивидуальный сценарий"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 86.88630490956072,
+        "scenario_coverage": 0.774,
+        "fact_refs": [
+          "COL-0012-A03",
+          "COL-0012-A06",
+          "COL-0018-A02",
+          "COL-0018-A03"
+        ],
+        "scenario_observation_refs": [
+          "hyp-obs:OBS-008",
+          "hyp-obs:OBS-009",
+          "hyp-obs:OBS-010",
+          "hyp-obs:OBS-011",
+          "hyp-obs:OBS-012",
+          "hyp-obs:OBS-013",
+          "hyp-obs:OBS-014",
+          "hyp-obs:OBS-015",
+          "hyp-obs:OBS-016"
+        ],
+        "scenario_declaration_refs": [
+          "hyp-decl:DEC-001",
+          "hyp-decl:DEC-002",
+          "hyp-decl:DEC-003",
+          "hyp-decl:DEC-004",
+          "hyp-decl:DEC-005",
+          "hyp-decl:DEC-008",
+          "hyp-decl:DEC-009",
+          "hyp-decl:DEC-010",
+          "hyp-decl:DEC-011",
+          "hyp-decl:DEC-012"
+        ],
+        "rule_ids": [
+          "REL-006",
+          "REL-021"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 84.0,
+            "scenario_coverage": 1.0,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A06",
+              "COL-0018-A02",
+              "COL-0018-A03"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-008",
+              "hyp-obs:OBS-009",
+              "hyp-obs:OBS-010"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 95.90163934426229,
+            "scenario_coverage": 0.61,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A06",
+              "COL-0018-A02",
+              "COL-0018-A03"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-008",
+              "hyp-obs:OBS-009",
+              "hyp-obs:OBS-010",
+              "hyp-obs:OBS-015",
+              "hyp-obs:OBS-016"
+            ],
+            "scenario_declaration_refs": [
+              "hyp-decl:DEC-001",
+              "hyp-decl:DEC-002",
+              "hyp-decl:DEC-003",
+              "hyp-decl:DEC-004",
+              "hyp-decl:DEC-005",
+              "hyp-decl:DEC-008",
+              "hyp-decl:DEC-009",
+              "hyp-decl:DEC-010",
+              "hyp-decl:DEC-011",
+              "hyp-decl:DEC-012"
+            ],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0018-A02"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-008",
+                  "hyp-obs:OBS-009"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-001",
+                  "hyp-decl:DEC-002"
+                ],
+                "rule_ids": [
+                  "REL-006"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-005"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "scenario_coverage": 0.4,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0012-A06",
+                  "COL-0018-A02",
+                  "COL-0018-A03"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-008",
+                  "hyp-obs:OBS-009",
+                  "hyp-obs:OBS-010"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-003",
+                  "hyp-decl:DEC-004",
+                  "hyp-decl:DEC-008",
+                  "hyp-decl:DEC-009",
+                  "hyp-decl:DEC-010"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-015"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-011"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-016"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-012"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "scenario_coverage": 0.3,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-014"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-014"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "scenario_coverage": 1,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-011",
+              "hyp-obs:OBS-012",
+              "hyp-obs:OBS-013"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-011"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-012"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-013"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-006",
+            "format_id": "gift_set",
+            "benefit": "Новый подарочный сценарий"
+          },
+          {
+            "rule_id": "REL-021",
+            "format_id": "joint_service",
+            "benefit": "Дополнительная услуга персонализации"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 88.33333333333333,
+        "scenario_coverage": 0.87,
+        "fact_refs": [
+          "COL-0012-A03",
+          "COL-0012-A06",
+          "COL-0018-A02",
+          "COL-0018-A03"
+        ],
+        "scenario_observation_refs": [
+          "hyp-obs:OBS-008",
+          "hyp-obs:OBS-009",
+          "hyp-obs:OBS-010",
+          "hyp-obs:OBS-011",
+          "hyp-obs:OBS-012",
+          "hyp-obs:OBS-013",
+          "hyp-obs:OBS-014",
+          "hyp-obs:OBS-017",
+          "hyp-obs:OBS-018"
+        ],
+        "scenario_declaration_refs": [
+          "hyp-decl:DEC-006",
+          "hyp-decl:DEC-007",
+          "hyp-decl:DEC-013",
+          "hyp-decl:DEC-014",
+          "hyp-decl:DEC-015",
+          "hyp-decl:DEC-016",
+          "hyp-decl:DEC-017"
+        ],
+        "rule_ids": [
+          "REL-006",
+          "REL-021"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 84.0,
+            "scenario_coverage": 1.0,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A06",
+              "COL-0018-A02",
+              "COL-0018-A03"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-008",
+              "hyp-obs:OBS-009",
+              "hyp-obs:OBS-010"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 97.05882352941177,
+            "scenario_coverage": 0.85,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A06",
+              "COL-0018-A02",
+              "COL-0018-A03"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-008",
+              "hyp-obs:OBS-009",
+              "hyp-obs:OBS-010",
+              "hyp-obs:OBS-017",
+              "hyp-obs:OBS-018"
+            ],
+            "scenario_declaration_refs": [
+              "hyp-decl:DEC-006",
+              "hyp-decl:DEC-007",
+              "hyp-decl:DEC-013",
+              "hyp-decl:DEC-014",
+              "hyp-decl:DEC-015",
+              "hyp-decl:DEC-016",
+              "hyp-decl:DEC-017"
+            ],
+            "rule_ids": [
+              "REL-006",
+              "REL-021"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0012-A06",
+                  "COL-0018-A02",
+                  "COL-0018-A03"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-008",
+                  "hyp-obs:OBS-009",
+                  "hyp-obs:OBS-010"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-006",
+                  "hyp-decl:DEC-013"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-015"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0012-A06",
+                  "COL-0018-A02",
+                  "COL-0018-A03"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-008",
+                  "hyp-obs:OBS-009",
+                  "hyp-obs:OBS-010"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-007",
+                  "hyp-decl:DEC-014"
+                ],
+                "rule_ids": [
+                  "REL-006",
+                  "REL-021"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-017"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-016"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-018"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-017"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "scenario_coverage": 0.3,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-014"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-014"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "scenario_coverage": 1,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-011",
+              "hyp-obs:OBS-012",
+              "hyp-obs:OBS-013"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-011"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-012"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-013"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-006",
+            "format_id": "gift_set",
+            "benefit": "Дополнительный продукт в наборе"
+          },
+          {
+            "rule_id": "REL-021",
+            "format_id": "joint_service",
+            "benefit": "Расширенный индивидуальный сценарий"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 87.60384407412869,
+      "scenario_coverage": 0.774,
+      "coverage_factor": 0.887,
+      "risk_factor": 1,
+      "rank_score": 77.70460969375215,
+      "rank_band": "promising",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0012-A03",
+        "COL-0012-A06",
+        "COL-0018-A02",
+        "COL-0018-A03"
+      ],
+      "scenario_observation_refs": [
+        "hyp-obs:OBS-008",
+        "hyp-obs:OBS-009",
+        "hyp-obs:OBS-010",
+        "hyp-obs:OBS-011",
+        "hyp-obs:OBS-012",
+        "hyp-obs:OBS-013",
+        "hyp-obs:OBS-014",
+        "hyp-obs:OBS-015",
+        "hyp-obs:OBS-016",
+        "hyp-obs:OBS-017",
+        "hyp-obs:OBS-018"
+      ],
+      "evidence_refs": [
+        "COL-0012-A03-fresh-evidence",
+        "COL-0012-A06-fresh-evidence",
+        "COL-0018-A02-fresh-evidence",
+        "COL-0018-A03-fresh-evidence"
+      ],
+      "state": "potential"
+    },
+    {
+      "project_id": "COL-0472",
+      "constraints": [
+        {
+          "constraint_id": "hyp-decl:CON-001",
+          "owner": "COL-0012",
+          "hard": true,
+          "state": "clear",
+          "format_id": null,
+          "fact_refs": [],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-027"
+          ]
+        }
+      ],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0472": []
+      },
+      "scenarios": [
+        {
+          "rule_id": "REL-010",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0472",
+          "target_project": "COL-0012",
+          "attribute_codes": [
+            "resource:exhibition_space",
+            "service:perfume_bar"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0472",
+              "resource",
+              "resource:exhibition_space"
+            ],
+            [
+              "COL-0012",
+              "service",
+              "service:perfume_bar"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A08",
+            "COL-0472-A07"
+          ],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-027",
+            "hyp-obs:OBS-028",
+            "hyp-obs:OBS-030"
+          ],
+          "rationale": "Парфюмерный бар на выставочной площадке",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "format_id": "joint_event",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Доступность пространства, разрешение ароматов и проведение подтверждены",
+              "state": "met",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-028"
+              ]
+            },
+            {
+              "description": "partner_availability",
+              "state": "met",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-030"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "hyp-decl:CON-001",
+              "owner": "COL-0012",
+              "hard": true,
+              "state": "clear",
+              "format_id": "joint_event",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-027"
+              ]
+            }
+          ],
+          "benefit": {
+            "COL-0472": "Дополнительная программа площадки",
+            "COL-0012": "Место для интерактивной услуги"
+          }
+        },
+        {
+          "rule_id": "REL-024",
+          "type": "ENABLES",
+          "status": "HYPOTHESIS",
+          "source_project": "COL-0472",
+          "target_project": "COL-0012",
+          "attribute_codes": [
+            "service:cultural_event_production",
+            "product:fragrance"
+          ],
+          "attribute_keys": [
+            [
+              "COL-0472",
+              "service",
+              "service:cultural_event_production"
+            ],
+            [
+              "COL-0012",
+              "product",
+              "product:fragrance"
+            ]
+          ],
+          "fact_refs": [
+            "COL-0012-A03",
+            "COL-0472-A11"
+          ],
+          "scenario_observation_refs": [
+            "hyp-obs:OBS-027",
+            "hyp-obs:OBS-029"
+          ],
+          "rationale": "Организация презентации нового аромата",
+          "conditions": [
+            "Согласовать бриф, бюджет, площадку и безопасность ароматов"
+          ],
+          "format_id": "presentation",
+          "condition_state": "met",
+          "condition_checks": [
+            {
+              "description": "Согласовать бриф, бюджет, площадку и безопасность ароматов",
+              "state": "met",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-029"
+              ]
+            }
+          ],
+          "constraints": [
+            {
+              "constraint_id": "hyp-decl:CON-001",
+              "owner": "COL-0012",
+              "hard": true,
+              "state": "clear",
+              "format_id": "presentation",
+              "fact_refs": [],
+              "scenario_observation_refs": [
+                "hyp-obs:OBS-027"
+              ]
+            }
+          ],
+          "benefit": {
+            "COL-0472": "Потенциальный заказ на продюсирование",
+            "COL-0012": "Событийный формат презентации"
+          }
+        }
+      ],
+      "semantic_relations": [],
+      "substitutes": [],
+      "a": {
+        "score": 91.27906976744185,
+        "scenario_coverage": 0.774,
+        "fact_refs": [
+          "COL-0012-A03",
+          "COL-0012-A08",
+          "COL-0472-A07",
+          "COL-0472-A11"
+        ],
+        "scenario_observation_refs": [
+          "hyp-obs:OBS-027",
+          "hyp-obs:OBS-028",
+          "hyp-obs:OBS-029",
+          "hyp-obs:OBS-030",
+          "hyp-obs:OBS-031",
+          "hyp-obs:OBS-032",
+          "hyp-obs:OBS-033",
+          "hyp-obs:OBS-034",
+          "hyp-obs:OBS-035",
+          "hyp-obs:OBS-036"
+        ],
+        "scenario_declaration_refs": [
+          "hyp-decl:DEC-001",
+          "hyp-decl:DEC-002",
+          "hyp-decl:DEC-003",
+          "hyp-decl:DEC-004",
+          "hyp-decl:DEC-005",
+          "hyp-decl:DEC-008",
+          "hyp-decl:DEC-009",
+          "hyp-decl:DEC-010",
+          "hyp-decl:DEC-011",
+          "hyp-decl:DEC-012"
+        ],
+        "rule_ids": [
+          "REL-010",
+          "REL-024"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 100.0,
+            "scenario_coverage": 1.0,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A08",
+              "COL-0472-A07",
+              "COL-0472-A11"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-027",
+              "hyp-obs:OBS-028",
+              "hyp-obs:OBS-029",
+              "hyp-obs:OBS-030"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 83.60655737704919,
+            "scenario_coverage": 0.61,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A08",
+              "COL-0472-A07",
+              "COL-0472-A11"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-027",
+              "hyp-obs:OBS-028",
+              "hyp-obs:OBS-029",
+              "hyp-obs:OBS-030",
+              "hyp-obs:OBS-035",
+              "hyp-obs:OBS-036"
+            ],
+            "scenario_declaration_refs": [
+              "hyp-decl:DEC-001",
+              "hyp-decl:DEC-002",
+              "hyp-decl:DEC-003",
+              "hyp-decl:DEC-004",
+              "hyp-decl:DEC-005",
+              "hyp-decl:DEC-008",
+              "hyp-decl:DEC-009",
+              "hyp-decl:DEC-010",
+              "hyp-decl:DEC-011",
+              "hyp-decl:DEC-012"
+            ],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 75.0,
+                "scenario_coverage": 1,
+                "fact_refs": [
+                  "COL-0012-A08",
+                  "COL-0472-A07"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-027",
+                  "hyp-obs:OBS-028",
+                  "hyp-obs:OBS-030"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-001",
+                  "hyp-decl:DEC-002"
+                ],
+                "rule_ids": [
+                  "REL-010"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-005"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "scenario_coverage": 0.4,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0012-A08",
+                  "COL-0472-A07",
+                  "COL-0472-A11"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-027",
+                  "hyp-obs:OBS-028",
+                  "hyp-obs:OBS-029",
+                  "hyp-obs:OBS-030"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-003",
+                  "hyp-decl:DEC-004",
+                  "hyp-decl:DEC-008",
+                  "hyp-decl:DEC-009",
+                  "hyp-decl:DEC-010"
+                ],
+                "rule_ids": [
+                  "REL-010",
+                  "REL-024"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-035"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-011"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-036"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-012"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "scenario_coverage": 0.3,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-034"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-034"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "scenario_coverage": 1,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-031",
+              "hyp-obs:OBS-032",
+              "hyp-obs:OBS-033"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-031"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-032"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-033"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-010",
+            "format_id": "joint_event",
+            "benefit": "Место для интерактивной услуги"
+          },
+          {
+            "rule_id": "REL-024",
+            "format_id": "presentation",
+            "benefit": "Событийный формат презентации"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "b": {
+        "score": 95.40816326530613,
+        "scenario_coverage": 0.8166666666666665,
+        "fact_refs": [
+          "COL-0012-A03",
+          "COL-0012-A08",
+          "COL-0472-A07",
+          "COL-0472-A11"
+        ],
+        "scenario_observation_refs": [
+          "hyp-obs:OBS-027",
+          "hyp-obs:OBS-028",
+          "hyp-obs:OBS-029",
+          "hyp-obs:OBS-030",
+          "hyp-obs:OBS-031",
+          "hyp-obs:OBS-032",
+          "hyp-obs:OBS-033",
+          "hyp-obs:OBS-034",
+          "hyp-obs:OBS-037",
+          "hyp-obs:OBS-038"
+        ],
+        "scenario_declaration_refs": [
+          "hyp-decl:DEC-045",
+          "hyp-decl:DEC-046",
+          "hyp-decl:DEC-047",
+          "hyp-decl:DEC-048",
+          "hyp-decl:DEC-049",
+          "hyp-decl:DEC-050",
+          "hyp-decl:DEC-051",
+          "hyp-decl:DEC-052"
+        ],
+        "rule_ids": [
+          "REL-010",
+          "REL-024"
+        ],
+        "reason": null,
+        "fits": {
+          "functional": {
+            "score": 100.0,
+            "scenario_coverage": 1.0,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A08",
+              "COL-0472-A07",
+              "COL-0472-A11"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-027",
+              "hyp-obs:OBS-028",
+              "hyp-obs:OBS-029",
+              "hyp-obs:OBS-030"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null
+          },
+          "intent": {
+            "score": 96.51162790697674,
+            "scenario_coverage": 0.7166666666666666,
+            "fact_refs": [
+              "COL-0012-A03",
+              "COL-0012-A08",
+              "COL-0472-A07",
+              "COL-0472-A11"
+            ],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-027",
+              "hyp-obs:OBS-028",
+              "hyp-obs:OBS-029",
+              "hyp-obs:OBS-030",
+              "hyp-obs:OBS-037",
+              "hyp-obs:OBS-038"
+            ],
+            "scenario_declaration_refs": [
+              "hyp-decl:DEC-045",
+              "hyp-decl:DEC-046",
+              "hyp-decl:DEC-047",
+              "hyp-decl:DEC-048",
+              "hyp-decl:DEC-049",
+              "hyp-decl:DEC-050",
+              "hyp-decl:DEC-051",
+              "hyp-decl:DEC-052"
+            ],
+            "rule_ids": [
+              "REL-010",
+              "REL-024"
+            ],
+            "reason": null,
+            "criteria": {
+              "goals": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [
+                  "COL-0012-A08",
+                  "COL-0472-A07"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-027",
+                  "hyp-obs:OBS-028",
+                  "hyp-obs:OBS-030"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-045",
+                  "hyp-decl:DEC-046"
+                ],
+                "rule_ids": [
+                  "REL-010"
+                ],
+                "reason": null
+              },
+              "interests": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-050"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "format": {
+                "score": 100,
+                "scenario_coverage": 0.6666666666666666,
+                "fact_refs": [
+                  "COL-0012-A03",
+                  "COL-0012-A08",
+                  "COL-0472-A07",
+                  "COL-0472-A11"
+                ],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-027",
+                  "hyp-obs:OBS-028",
+                  "hyp-obs:OBS-029",
+                  "hyp-obs:OBS-030"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-047",
+                  "hyp-decl:DEC-048",
+                  "hyp-decl:DEC-049"
+                ],
+                "rule_ids": [
+                  "REL-010",
+                  "REL-024"
+                ],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-037"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-051"
+                ],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50.0,
+                "scenario_coverage": 1,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-038"
+                ],
+                "scenario_declaration_refs": [
+                  "hyp-decl:DEC-052"
+                ],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "semantic": {
+            "score": 50.0,
+            "scenario_coverage": 0.3,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-034"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "theme": {
+                "score": null,
+                "scenario_coverage": 0.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": "no supported comparison"
+              },
+              "aesthetic": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-034"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          },
+          "context": {
+            "score": 87.5,
+            "scenario_coverage": 1,
+            "fact_refs": [],
+            "scenario_observation_refs": [
+              "hyp-obs:OBS-031",
+              "hyp-obs:OBS-032",
+              "hyp-obs:OBS-033"
+            ],
+            "scenario_declaration_refs": [],
+            "rule_ids": [],
+            "reason": null,
+            "criteria": {
+              "organization": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-031"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "geography": {
+                "score": 100,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-032"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              },
+              "audience": {
+                "score": 50,
+                "scenario_coverage": 1.0,
+                "fact_refs": [],
+                "scenario_observation_refs": [
+                  "hyp-obs:OBS-033"
+                ],
+                "scenario_declaration_refs": [],
+                "rule_ids": [],
+                "reason": null
+              }
+            }
+          }
+        },
+        "functional_scenarios": [
+          {
+            "rule_id": "REL-010",
+            "format_id": "joint_event",
+            "benefit": "Дополнительная программа площадки"
+          },
+          {
+            "rule_id": "REL-024",
+            "format_id": "presentation",
+            "benefit": "Потенциальный заказ на продюсирование"
+          }
+        ],
+        "unparsed_preference_refs": []
+      },
+      "compatibility": 93.29795347654759,
+      "scenario_coverage": 0.774,
+      "coverage_factor": 0.887,
+      "risk_factor": 1,
+      "rank_score": 82.7552847336977,
+      "rank_band": "high",
+      "soft_constraints": {
+        "violated_ids": [],
+        "unknown_ids": [],
+        "numeric_policy": "OPEN_NOT_APPLIED"
+      },
+      "risk": "no_signal",
+      "risk_inputs": {
+        "substitutes_signal": false,
+        "audience_overlap": null,
+        "market_overlap": null
+      },
+      "fact_refs": [
+        "COL-0012-A03",
+        "COL-0012-A08",
+        "COL-0472-A07",
+        "COL-0472-A11"
+      ],
+      "scenario_observation_refs": [
+        "hyp-obs:OBS-027",
+        "hyp-obs:OBS-028",
+        "hyp-obs:OBS-029",
+        "hyp-obs:OBS-030",
+        "hyp-obs:OBS-031",
+        "hyp-obs:OBS-032",
+        "hyp-obs:OBS-033",
+        "hyp-obs:OBS-034",
+        "hyp-obs:OBS-035",
+        "hyp-obs:OBS-036",
+        "hyp-obs:OBS-037",
+        "hyp-obs:OBS-038"
+      ],
+      "evidence_refs": [
+        "COL-0012-A03-fresh-evidence",
+        "COL-0012-A08-fresh-evidence",
+        "COL-0472-A07-fresh-evidence",
+        "COL-0472-A11-fresh-evidence"
+      ],
+      "state": "potential"
+    }
+  ],
+  "status": "experimental_only",
+  "provenance": {
+    "config_sha256": {
+      "scoring-config.json": "a3683e8a283dd6a996469dc377cc72c902f6fa7b9dff45ecaf31c5a78f7800a1",
+      "goal-format-matrix.json": "355a35690885f2ef058e0100174e5715b6c597996999b2cb5276199384317059",
+      "dictionaries.json": "3ea10977900b4a97ec47fd4af0fffdf06e2f8c60623edc6f7d7117db6fca21f9",
+      "tag-classification.json": "550b1033b4c3cd402c21c6217cac1de287164a8686978808234721f9c64e70dd",
+      "attribute-relations.json": "e28ca25eb87a53791ae2e19745feb78569b2eb1df8eaa730d3a1cbdd8ec3b81f"
+    },
+    "implementation_sha256": "ac0430c329ab62b378e4cf41fba18fafec7001d9a8f81b2fa9dce8e4abe7add1",
+    "contract_sha256": "78002007a393e3ad2cdc59022a47938477532f478a3bbeb57e975bb8d253bbb4",
+    "request_sha256": "bf07740ee30f553fa22fa6d27e29e728ee6719ae782c8959c9ce653b8e3e5ebf",
+    "snapshot_sha256": "1ecc610a1e1c4bd8cf49a2189920823ce8eb03ea14cd8789b0910eb5b574e077",
+    "rank_policy": "D67-D69-v0.1.0; soft coefficient OPEN",
+    "overlay_sha256": "3ceb0b4a9c73f6789a29ed04840cb83ed154f9d811353c6ad76975996b5add20",
+    "source_sha256": "31a33b117629b30ab31398c0d99f3d4d7fbef717919eb7fe1397fc8572929408",
+    "dev_adapter_sha256": "1e908c3c842b406c663eed9d2afda4922dc4c0db5a7fcac9a3fa8a5e3c99704d",
+    "dev_schema_sha256": "65e4fb22e3623cbcf3410de668c22b8c23ef45bdbbf0c75339047ddd87ce1739",
+    "dev_result_schema_sha256": "410e769b47ea8af6803def95001f905e609df7a65ffdb02e08f390d5227f8b40"
+  },
+  "schema_version": "hybrid-dev/v0.1",
+  "purpose": "dev",
+  "variant": "what_if",
+  "base_run_id": "real-d52-pure-sense-2026-12-20-v1",
+  "calculation_status": "diagnostics_only",
+  "source_uri": "https://docs.google.com/spreadsheets/d/1P3NmxOJvVDICTOMneTxogFLL-m8Sfvpjh3NW33PiwNk/edit",
+  "scenario_declarations": {
+    "hyp-decl:DEC-082": {
+      "project_id": "COL-0006",
+      "kind": "intents",
+      "value": "awareness",
+      "source_rows": [
+        "DEC-082"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-081": {
+      "project_id": "COL-0006",
+      "kind": "intents",
+      "value": "sales",
+      "source_rows": [
+        "DEC-081"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-084": {
+      "project_id": "COL-0006",
+      "kind": "interests",
+      "value": "interest_category:beauty_lifestyle",
+      "source_rows": [
+        "DEC-084"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-086": {
+      "project_id": "COL-0006",
+      "kind": "preferences",
+      "value": "audience:similar",
+      "source_rows": [
+        "DEC-086"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-083": {
+      "project_id": "COL-0006",
+      "kind": "preferences",
+      "value": "format:cross_promotion",
+      "source_rows": [
+        "DEC-083"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-085": {
+      "project_id": "COL-0006",
+      "kind": "preferences",
+      "value": "geography:domestic:Россия",
+      "source_rows": [
+        "DEC-085"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:CON-001": {
+      "project_id": "COL-0012",
+      "kind": "constraints",
+      "value": "direct_competitors",
+      "source_rows": [
+        "CON-001",
+        "CON-004",
+        "CON-007"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic",
+      "hard": true
+    },
+    "hyp-decl:DEC-001": {
+      "project_id": "COL-0012",
+      "kind": "intents",
+      "value": "new_audience",
+      "source_rows": [
+        "DEC-001",
+        "DEC-035",
+        "DEC-071"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-002": {
+      "project_id": "COL-0012",
+      "kind": "intents",
+      "value": "sales",
+      "source_rows": [
+        "DEC-002",
+        "DEC-036",
+        "DEC-072"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-005": {
+      "project_id": "COL-0012",
+      "kind": "interests",
+      "value": "interest_category:art_culture",
+      "source_rows": [
+        "DEC-005",
+        "DEC-039",
+        "DEC-075"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-012": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "audience:new_adjacent",
+      "source_rows": [
+        "DEC-012",
+        "DEC-044",
+        "DEC-080"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-003": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "format:gift_set",
+      "source_rows": [
+        "DEC-003",
+        "DEC-037",
+        "DEC-073"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-004": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "format:joint_campaign",
+      "source_rows": [
+        "DEC-004",
+        "DEC-038",
+        "DEC-074"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-009": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "format:joint_event",
+      "source_rows": [
+        "DEC-009",
+        "DEC-041",
+        "DEC-077"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-008": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "format:joint_service",
+      "source_rows": [
+        "DEC-008",
+        "DEC-040",
+        "DEC-076"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-010": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "format:presentation",
+      "source_rows": [
+        "DEC-010",
+        "DEC-042",
+        "DEC-078"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-011": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "geography:domestic:Россия",
+      "source_rows": [
+        "DEC-011",
+        "DEC-043",
+        "DEC-079"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-013": {
+      "project_id": "COL-0018",
+      "kind": "intents",
+      "value": "new_product_service",
+      "source_rows": [
+        "DEC-013"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-006": {
+      "project_id": "COL-0018",
+      "kind": "intents",
+      "value": "sales",
+      "source_rows": [
+        "DEC-006"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-015": {
+      "project_id": "COL-0018",
+      "kind": "interests",
+      "value": "interest_category:design_craft",
+      "source_rows": [
+        "DEC-015"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-017": {
+      "project_id": "COL-0018",
+      "kind": "preferences",
+      "value": "audience:new_adjacent",
+      "source_rows": [
+        "DEC-017"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-007": {
+      "project_id": "COL-0018",
+      "kind": "preferences",
+      "value": "format:gift_set",
+      "source_rows": [
+        "DEC-007"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-014": {
+      "project_id": "COL-0018",
+      "kind": "preferences",
+      "value": "format:joint_service",
+      "source_rows": [
+        "DEC-014"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-016": {
+      "project_id": "COL-0018",
+      "kind": "preferences",
+      "value": "geography:domestic:Россия",
+      "source_rows": [
+        "DEC-016"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-045": {
+      "project_id": "COL-0472",
+      "kind": "intents",
+      "value": "community",
+      "source_rows": [
+        "DEC-045"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-046": {
+      "project_id": "COL-0472",
+      "kind": "intents",
+      "value": "new_audience",
+      "source_rows": [
+        "DEC-046"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-050": {
+      "project_id": "COL-0472",
+      "kind": "interests",
+      "value": "interest_category:art_culture",
+      "source_rows": [
+        "DEC-050"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-052": {
+      "project_id": "COL-0472",
+      "kind": "preferences",
+      "value": "audience:new_adjacent",
+      "source_rows": [
+        "DEC-052"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-049": {
+      "project_id": "COL-0472",
+      "kind": "preferences",
+      "value": "format:joint_campaign",
+      "source_rows": [
+        "DEC-049"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-047": {
+      "project_id": "COL-0472",
+      "kind": "preferences",
+      "value": "format:joint_event",
+      "source_rows": [
+        "DEC-047"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-048": {
+      "project_id": "COL-0472",
+      "kind": "preferences",
+      "value": "format:presentation",
+      "source_rows": [
+        "DEC-048"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-051": {
+      "project_id": "COL-0472",
+      "kind": "preferences",
+      "value": "geography:domestic:Россия",
+      "source_rows": [
+        "DEC-051"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    }
+  },
+  "scenario_observations": {
+    "hyp-obs:OBS-008": {
+      "participants": [
+        "COL-0012",
+        "COL-0018"
+      ],
+      "predicate": "direct_competitor",
+      "subject": "",
+      "owner": null,
+      "value": false,
+      "origin": "synthetic",
+      "source_row": "OBS-008",
+      "source_ref": "DS-v0.1:S004",
+      "analogue": "S004",
+      "real_scenario": "S001"
+    },
+    "hyp-obs:OBS-009": {
+      "participants": [
+        "COL-0012",
+        "COL-0018"
+      ],
+      "predicate": "condition",
+      "subject": "REL-006:gift_set:0",
+      "owner": "COL-0012",
+      "value": "met",
+      "origin": "synthetic",
+      "source_row": "OBS-009",
+      "source_ref": "DS-v0.1:S004",
+      "analogue": "S004",
+      "real_scenario": "S001"
+    },
+    "hyp-obs:OBS-010": {
+      "participants": [
+        "COL-0012",
+        "COL-0018"
+      ],
+      "predicate": "condition",
+      "subject": "REL-021:joint_service:0",
+      "owner": "COL-0012",
+      "value": "met",
+      "origin": "synthetic",
+      "source_row": "OBS-010",
+      "source_ref": "DS-v0.1:S004",
+      "analogue": "S004",
+      "real_scenario": "S001"
+    },
+    "hyp-obs:OBS-011": {
+      "participants": [
+        "COL-0012",
+        "COL-0018"
+      ],
+      "predicate": "organization",
+      "subject": "",
+      "owner": null,
+      "value": "full",
+      "origin": "synthetic",
+      "source_row": "OBS-011",
+      "source_ref": "DS-v0.1:S004",
+      "analogue": "S004",
+      "real_scenario": "S001"
+    },
+    "hyp-obs:OBS-012": {
+      "participants": [
+        "COL-0012",
+        "COL-0018"
+      ],
+      "predicate": "geography",
+      "subject": "",
+      "owner": null,
+      "value": "full",
+      "origin": "synthetic",
+      "source_row": "OBS-012",
+      "source_ref": "DS-v0.1:S004",
+      "analogue": "S004",
+      "real_scenario": "S001"
+    },
+    "hyp-obs:OBS-013": {
+      "participants": [
+        "COL-0012",
+        "COL-0018"
+      ],
+      "predicate": "audience",
+      "subject": "",
+      "owner": null,
+      "value": "partial",
+      "origin": "synthetic",
+      "source_row": "OBS-013",
+      "source_ref": "DS-v0.1:S004",
+      "analogue": "S004",
+      "real_scenario": "S001"
+    },
+    "hyp-obs:OBS-014": {
+      "participants": [
+        "COL-0012",
+        "COL-0018"
+      ],
+      "predicate": "aesthetic",
+      "subject": "",
+      "owner": null,
+      "value": "partial",
+      "origin": "synthetic",
+      "source_row": "OBS-014",
+      "source_ref": "DS-v0.1:S004",
+      "analogue": "S004",
+      "real_scenario": "S001"
+    },
+    "hyp-obs:OBS-015": {
+      "participants": [
+        "COL-0012",
+        "COL-0018"
+      ],
+      "predicate": "geography_preference",
+      "subject": "domestic:Россия",
+      "owner": "COL-0012",
+      "value": "full",
+      "origin": "synthetic",
+      "source_row": "OBS-015",
+      "source_ref": "DS-v0.1:S004",
+      "analogue": "S004",
+      "real_scenario": "S001"
+    },
+    "hyp-obs:OBS-016": {
+      "participants": [
+        "COL-0012",
+        "COL-0018"
+      ],
+      "predicate": "audience_preference",
+      "subject": "new_adjacent",
+      "owner": "COL-0012",
+      "value": "partial",
+      "origin": "synthetic",
+      "source_row": "OBS-016",
+      "source_ref": "DS-v0.1:S004",
+      "analogue": "S004",
+      "real_scenario": "S001"
+    },
+    "hyp-obs:OBS-017": {
+      "participants": [
+        "COL-0012",
+        "COL-0018"
+      ],
+      "predicate": "geography_preference",
+      "subject": "domestic:Россия",
+      "owner": "COL-0018",
+      "value": "full",
+      "origin": "synthetic",
+      "source_row": "OBS-017",
+      "source_ref": "DS-v0.1:S004",
+      "analogue": "S004",
+      "real_scenario": "S001"
+    },
+    "hyp-obs:OBS-018": {
+      "participants": [
+        "COL-0012",
+        "COL-0018"
+      ],
+      "predicate": "audience_preference",
+      "subject": "new_adjacent",
+      "owner": "COL-0018",
+      "value": "partial",
+      "origin": "synthetic",
+      "source_row": "OBS-018",
+      "source_ref": "DS-v0.1:S004",
+      "analogue": "S004",
+      "real_scenario": "S001"
+    },
+    "hyp-obs:OBS-027": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "direct_competitor",
+      "subject": "",
+      "owner": null,
+      "value": false,
+      "origin": "synthetic",
+      "source_row": "OBS-027",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-028": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "condition",
+      "subject": "REL-010:joint_event:0",
+      "owner": "COL-0472",
+      "value": "met",
+      "origin": "synthetic",
+      "source_row": "OBS-028",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-029": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "condition",
+      "subject": "REL-024:presentation:0",
+      "owner": "COL-0472",
+      "value": "met",
+      "origin": "synthetic",
+      "source_row": "OBS-029",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-030": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "resource_availability",
+      "subject": "resource:exhibition_space",
+      "owner": "COL-0472",
+      "value": "confirmed",
+      "origin": "synthetic",
+      "source_row": "OBS-030",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-031": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "organization",
+      "subject": "",
+      "owner": null,
+      "value": "full",
+      "origin": "synthetic",
+      "source_row": "OBS-031",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-032": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "geography",
+      "subject": "",
+      "owner": null,
+      "value": "full",
+      "origin": "synthetic",
+      "source_row": "OBS-032",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-033": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "audience",
+      "subject": "",
+      "owner": null,
+      "value": "partial",
+      "origin": "synthetic",
+      "source_row": "OBS-033",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-034": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "aesthetic",
+      "subject": "",
+      "owner": null,
+      "value": "partial",
+      "origin": "synthetic",
+      "source_row": "OBS-034",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-035": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "geography_preference",
+      "subject": "domestic:Россия",
+      "owner": "COL-0012",
+      "value": "full",
+      "origin": "synthetic",
+      "source_row": "OBS-035",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-036": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "audience_preference",
+      "subject": "new_adjacent",
+      "owner": "COL-0012",
+      "value": "partial",
+      "origin": "synthetic",
+      "source_row": "OBS-036",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-037": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "geography_preference",
+      "subject": "domestic:Россия",
+      "owner": "COL-0472",
+      "value": "full",
+      "origin": "synthetic",
+      "source_row": "OBS-037",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-038": {
+      "participants": [
+        "COL-0012",
+        "COL-0472"
+      ],
+      "predicate": "audience_preference",
+      "subject": "new_adjacent",
+      "owner": "COL-0472",
+      "value": "partial",
+      "origin": "synthetic",
+      "source_row": "OBS-038",
+      "source_ref": "DS-v0.1:S005",
+      "analogue": "S005",
+      "real_scenario": "S002"
+    },
+    "hyp-obs:OBS-040": {
+      "participants": [
+        "COL-0006",
+        "COL-0012"
+      ],
+      "predicate": "direct_competitor",
+      "subject": "",
+      "owner": null,
+      "value": true,
+      "origin": "synthetic",
+      "source_row": "OBS-040",
+      "source_ref": "DS-v0.1:S006",
+      "analogue": "S006",
+      "real_scenario": "S003"
+    }
+  },
+  "unknown_source_rows": [
+    "CON-002",
+    "CON-005",
+    "CON-008",
+    "OBS-001",
+    "OBS-002",
+    "OBS-003",
+    "OBS-004",
+    "OBS-005",
+    "OBS-006",
+    "OBS-007",
+    "OBS-019",
+    "OBS-020",
+    "OBS-021",
+    "OBS-022",
+    "OBS-023",
+    "OBS-024",
+    "OBS-025",
+    "OBS-026",
+    "OBS-039"
+  ],
+  "limitations": [
+    "Scores conditional on synthetic declarations/observations; not real brand preferences.",
+    "scenario_coverage is coverage of scoring inputs, not verified-fact coverage.",
+    "Not an AI-02 exchange or eligible for production, match, invitations or outcome."
+  ]
+}

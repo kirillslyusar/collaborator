@@ -1,0 +1,551 @@
+{
+  "algorithm_version": "0.1.0",
+  "run_id": "hybrid-dev-d74-intent-only",
+  "snapshot_id": "real-d52-pure-sense-2026-12-20-v1",
+  "mode": "intent_based",
+  "dataset_mode": "hybrid",
+  "ranked": [],
+  "diagnostics": [
+    {
+      "project_id": "COL-0006",
+      "constraints": [
+        {
+          "constraint_id": "hyp-decl:CON-001",
+          "owner": "COL-0012",
+          "hard": true,
+          "state": "unknown",
+          "format_id": null,
+          "fact_refs": [],
+          "scenario_observation_refs": []
+        }
+      ],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0006": []
+      },
+      "state": "needs_input"
+    },
+    {
+      "project_id": "COL-0018",
+      "constraints": [
+        {
+          "constraint_id": "hyp-decl:CON-001",
+          "owner": "COL-0012",
+          "hard": true,
+          "state": "unknown",
+          "format_id": null,
+          "fact_refs": [],
+          "scenario_observation_refs": []
+        }
+      ],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0018": []
+      },
+      "state": "needs_input"
+    },
+    {
+      "project_id": "COL-0472",
+      "constraints": [
+        {
+          "constraint_id": "hyp-decl:CON-001",
+          "owner": "COL-0012",
+          "hard": true,
+          "state": "unknown",
+          "format_id": null,
+          "fact_refs": [],
+          "scenario_observation_refs": []
+        }
+      ],
+      "rejected_claims": {
+        "COL-0012": [],
+        "COL-0472": []
+      },
+      "state": "needs_input"
+    }
+  ],
+  "status": "experimental_only",
+  "provenance": {
+    "config_sha256": {
+      "scoring-config.json": "a3683e8a283dd6a996469dc377cc72c902f6fa7b9dff45ecaf31c5a78f7800a1",
+      "goal-format-matrix.json": "355a35690885f2ef058e0100174e5715b6c597996999b2cb5276199384317059",
+      "dictionaries.json": "3ea10977900b4a97ec47fd4af0fffdf06e2f8c60623edc6f7d7117db6fca21f9",
+      "tag-classification.json": "550b1033b4c3cd402c21c6217cac1de287164a8686978808234721f9c64e70dd",
+      "attribute-relations.json": "e28ca25eb87a53791ae2e19745feb78569b2eb1df8eaa730d3a1cbdd8ec3b81f"
+    },
+    "implementation_sha256": "ac0430c329ab62b378e4cf41fba18fafec7001d9a8f81b2fa9dce8e4abe7add1",
+    "contract_sha256": "78002007a393e3ad2cdc59022a47938477532f478a3bbeb57e975bb8d253bbb4",
+    "request_sha256": "bf07740ee30f553fa22fa6d27e29e728ee6719ae782c8959c9ce653b8e3e5ebf",
+    "snapshot_sha256": "1ecc610a1e1c4bd8cf49a2189920823ce8eb03ea14cd8789b0910eb5b574e077",
+    "rank_policy": "D67-D69-v0.1.0; soft coefficient OPEN",
+    "overlay_sha256": "deb87a20969779b07039d4ede3685b317933517cd770022648ea3cae3ccd0c26",
+    "source_sha256": "31a33b117629b30ab31398c0d99f3d4d7fbef717919eb7fe1397fc8572929408",
+    "dev_adapter_sha256": "1e908c3c842b406c663eed9d2afda4922dc4c0db5a7fcac9a3fa8a5e3c99704d",
+    "dev_schema_sha256": "65e4fb22e3623cbcf3410de668c22b8c23ef45bdbbf0c75339047ddd87ce1739",
+    "dev_result_schema_sha256": "410e769b47ea8af6803def95001f905e609df7a65ffdb02e08f390d5227f8b40"
+  },
+  "schema_version": "hybrid-dev/v0.1",
+  "purpose": "dev",
+  "variant": "intent_only",
+  "base_run_id": "real-d52-pure-sense-2026-12-20-v1",
+  "calculation_status": "diagnostics_only",
+  "source_uri": "https://docs.google.com/spreadsheets/d/1P3NmxOJvVDICTOMneTxogFLL-m8Sfvpjh3NW33PiwNk/edit",
+  "scenario_declarations": {
+    "hyp-decl:DEC-082": {
+      "project_id": "COL-0006",
+      "kind": "intents",
+      "value": "awareness",
+      "source_rows": [
+        "DEC-082"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-081": {
+      "project_id": "COL-0006",
+      "kind": "intents",
+      "value": "sales",
+      "source_rows": [
+        "DEC-081"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-084": {
+      "project_id": "COL-0006",
+      "kind": "interests",
+      "value": "interest_category:beauty_lifestyle",
+      "source_rows": [
+        "DEC-084"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-086": {
+      "project_id": "COL-0006",
+      "kind": "preferences",
+      "value": "audience:similar",
+      "source_rows": [
+        "DEC-086"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-083": {
+      "project_id": "COL-0006",
+      "kind": "preferences",
+      "value": "format:cross_promotion",
+      "source_rows": [
+        "DEC-083"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-085": {
+      "project_id": "COL-0006",
+      "kind": "preferences",
+      "value": "geography:domestic:Россия",
+      "source_rows": [
+        "DEC-085"
+      ],
+      "source_refs": [
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:CON-001": {
+      "project_id": "COL-0012",
+      "kind": "constraints",
+      "value": "direct_competitors",
+      "source_rows": [
+        "CON-001",
+        "CON-004",
+        "CON-007"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic",
+      "hard": true
+    },
+    "hyp-decl:DEC-001": {
+      "project_id": "COL-0012",
+      "kind": "intents",
+      "value": "new_audience",
+      "source_rows": [
+        "DEC-001",
+        "DEC-035",
+        "DEC-071"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-002": {
+      "project_id": "COL-0012",
+      "kind": "intents",
+      "value": "sales",
+      "source_rows": [
+        "DEC-002",
+        "DEC-036",
+        "DEC-072"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-005": {
+      "project_id": "COL-0012",
+      "kind": "interests",
+      "value": "interest_category:art_culture",
+      "source_rows": [
+        "DEC-005",
+        "DEC-039",
+        "DEC-075"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-012": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "audience:new_adjacent",
+      "source_rows": [
+        "DEC-012",
+        "DEC-044",
+        "DEC-080"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-003": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "format:gift_set",
+      "source_rows": [
+        "DEC-003",
+        "DEC-037",
+        "DEC-073"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-004": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "format:joint_campaign",
+      "source_rows": [
+        "DEC-004",
+        "DEC-038",
+        "DEC-074"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-009": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "format:joint_event",
+      "source_rows": [
+        "DEC-009",
+        "DEC-041",
+        "DEC-077"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-008": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "format:joint_service",
+      "source_rows": [
+        "DEC-008",
+        "DEC-040",
+        "DEC-076"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-010": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "format:presentation",
+      "source_rows": [
+        "DEC-010",
+        "DEC-042",
+        "DEC-078"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-011": {
+      "project_id": "COL-0012",
+      "kind": "preferences",
+      "value": "geography:domestic:Россия",
+      "source_rows": [
+        "DEC-011",
+        "DEC-043",
+        "DEC-079"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001",
+        "DS-v0.1:S002",
+        "DS-v0.1:S003"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-013": {
+      "project_id": "COL-0018",
+      "kind": "intents",
+      "value": "new_product_service",
+      "source_rows": [
+        "DEC-013"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-006": {
+      "project_id": "COL-0018",
+      "kind": "intents",
+      "value": "sales",
+      "source_rows": [
+        "DEC-006"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-015": {
+      "project_id": "COL-0018",
+      "kind": "interests",
+      "value": "interest_category:design_craft",
+      "source_rows": [
+        "DEC-015"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-017": {
+      "project_id": "COL-0018",
+      "kind": "preferences",
+      "value": "audience:new_adjacent",
+      "source_rows": [
+        "DEC-017"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-007": {
+      "project_id": "COL-0018",
+      "kind": "preferences",
+      "value": "format:gift_set",
+      "source_rows": [
+        "DEC-007"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-014": {
+      "project_id": "COL-0018",
+      "kind": "preferences",
+      "value": "format:joint_service",
+      "source_rows": [
+        "DEC-014"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-016": {
+      "project_id": "COL-0018",
+      "kind": "preferences",
+      "value": "geography:domestic:Россия",
+      "source_rows": [
+        "DEC-016"
+      ],
+      "source_refs": [
+        "DS-v0.1:S001"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-045": {
+      "project_id": "COL-0472",
+      "kind": "intents",
+      "value": "community",
+      "source_rows": [
+        "DEC-045"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-046": {
+      "project_id": "COL-0472",
+      "kind": "intents",
+      "value": "new_audience",
+      "source_rows": [
+        "DEC-046"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-050": {
+      "project_id": "COL-0472",
+      "kind": "interests",
+      "value": "interest_category:art_culture",
+      "source_rows": [
+        "DEC-050"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-052": {
+      "project_id": "COL-0472",
+      "kind": "preferences",
+      "value": "audience:new_adjacent",
+      "source_rows": [
+        "DEC-052"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-049": {
+      "project_id": "COL-0472",
+      "kind": "preferences",
+      "value": "format:joint_campaign",
+      "source_rows": [
+        "DEC-049"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-047": {
+      "project_id": "COL-0472",
+      "kind": "preferences",
+      "value": "format:joint_event",
+      "source_rows": [
+        "DEC-047"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-048": {
+      "project_id": "COL-0472",
+      "kind": "preferences",
+      "value": "format:presentation",
+      "source_rows": [
+        "DEC-048"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    },
+    "hyp-decl:DEC-051": {
+      "project_id": "COL-0472",
+      "kind": "preferences",
+      "value": "geography:domestic:Россия",
+      "source_rows": [
+        "DEC-051"
+      ],
+      "source_refs": [
+        "DS-v0.1:S002"
+      ],
+      "origin": "synthetic"
+    }
+  },
+  "scenario_observations": {},
+  "unknown_source_rows": [
+    "CON-002",
+    "CON-005",
+    "CON-008",
+    "OBS-001",
+    "OBS-002",
+    "OBS-003",
+    "OBS-004",
+    "OBS-005",
+    "OBS-006",
+    "OBS-007",
+    "OBS-019",
+    "OBS-020",
+    "OBS-021",
+    "OBS-022",
+    "OBS-023",
+    "OBS-024",
+    "OBS-025",
+    "OBS-026",
+    "OBS-039"
+  ],
+  "limitations": [
+    "Scores conditional on synthetic declarations/observations; not real brand preferences.",
+    "scenario_coverage is coverage of scoring inputs, not verified-fact coverage.",
+    "Not an AI-02 exchange or eligible for production, match, invitations or outcome."
+  ]
+}

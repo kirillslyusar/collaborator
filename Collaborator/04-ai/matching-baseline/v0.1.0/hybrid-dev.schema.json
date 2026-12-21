@@ -1,0 +1,24 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Hybrid matching offline experiment v0.1",
+  "type":"object","additionalProperties":false,
+  "required":["schema_version","purpose","dataset_mode","run_id","variant","base_sha256","source_sha256","source","pairs"],
+  "properties":{
+    "schema_version":{"const":"hybrid-dev/v0.1"},
+    "purpose":{"const":"dev"},
+    "dataset_mode":{"const":"hybrid"},
+    "run_id":{"type":"string","pattern":"^hybrid-dev-[a-z0-9-]+$"},
+    "variant":{"enum":["intent_only","what_if"]},
+    "base_sha256":{"$ref":"#/$defs/hash"},
+    "source_sha256":{"$ref":"#/$defs/hash"},
+    "source":{"type":"object","additionalProperties":false,"required":["uri","scenarios","declarations","constraints","observations"],"properties":{
+      "uri":{"type":"string","minLength":1},
+      "scenarios":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["id","a","b","mode","split"],"properties":{"id":{"$ref":"#/$defs/id"},"a":{"$ref":"#/$defs/id"},"b":{"$ref":"#/$defs/id"},"mode":{"enum":["hybrid","synthetic"]},"split":{"const":"dev"}}}},
+      "declarations":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["id","scenario","project","kind","code","parameter","state","origin","source_ref"],"properties":{"id":{"$ref":"#/$defs/id"},"scenario":{"$ref":"#/$defs/id"},"project":{"$ref":"#/$defs/id"},"kind":{"enum":["goal","format","interest","geography","audience"]},"code":{"$ref":"#/$defs/id"},"parameter":{"type":["string","null"]},"state":{"enum":["declared","unknown"]},"origin":{"const":"synthetic"},"source_ref":{"$ref":"#/$defs/id"}}}},
+      "constraints":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["id","scenario","project","kind","parameter","hard","state","origin","source_ref"],"properties":{"id":{"$ref":"#/$defs/id"},"scenario":{"$ref":"#/$defs/id"},"project":{"$ref":"#/$defs/id"},"kind":{"$ref":"#/$defs/id"},"parameter":{"type":["string","null"]},"hard":{"type":"boolean"},"state":{"enum":["declared","unknown"]},"origin":{"const":"synthetic"},"source_ref":{"$ref":"#/$defs/id"}}}},
+      "observations":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["id","scenario","a","b","predicate","subject","value","origin","source_ref"],"properties":{"id":{"$ref":"#/$defs/id"},"scenario":{"$ref":"#/$defs/id"},"a":{"$ref":"#/$defs/id"},"b":{"$ref":"#/$defs/id"},"predicate":{"$ref":"#/$defs/id"},"subject":{"type":["string","null"]},"value":{"type":["string","boolean"]},"origin":{"const":"synthetic"},"source_ref":{"$ref":"#/$defs/id"}}}}
+    }},
+    "pairs":{"type":"array","minItems":1,"items":{"type":"object","additionalProperties":false,"required":["real","analogue"],"properties":{"real":{"$ref":"#/$defs/id"},"analogue":{"$ref":"#/$defs/id"}}}}
+  },
+  "$defs":{"hash":{"type":"string","pattern":"^[a-f0-9]{64}$"},"id":{"type":"string","minLength":1,"pattern":"^\\S(?:.*\\S)?$"}}
+}

@@ -45,10 +45,7 @@ def resolve(snapshot, a, b):
                 for claims in (left, right):
                     if claims[0]["kind"] != "resource":
                         continue
-                    availability = {c["partner_availability"] for c in claims}
-                    support = [c["availability_claim_id"] for c in claims if c["availability_claim_id"]]
-                    state = ("met" if availability == {"confirmed"} else
-                             "not_met" if availability == {"unavailable"} else "unknown")
+                    state, support = snapshot.resource_availability((a, b), claims)
                     states.append({"description": "partner_availability", "state": state,
                                    "fact_refs": sorted(support)})
                     condition_refs.extend(support)

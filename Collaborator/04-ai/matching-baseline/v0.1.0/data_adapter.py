@@ -80,6 +80,14 @@ class Snapshot:
     def declared_intents(self, pid):
         return [x for x in self.declarations["intents"][pid] if x["state"] == "declared"]
 
+    def resource_availability(self, participants, claims):
+        """Actual partner availability; existence alone never proves readiness."""
+        availability = {c["partner_availability"] for c in claims}
+        support = sorted(c["availability_claim_id"] for c in claims if c["availability_claim_id"])
+        state = ("met" if availability == {"confirmed"} else
+                 "not_met" if availability == {"unavailable"} else "unknown")
+        return state, support
+
     def observation(self, participants, predicate, subject, allowed, owner=None):
         """Opt-in exact structured Claim.value mapping; unknown/free text stays unknown.
         All observations bind an exact pair and subject. Conflicting values are unknown.
