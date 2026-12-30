@@ -172,13 +172,13 @@ class TestOutput(unittest.TestCase):
             out = Path(tmp) / "new"
             run = write_run(req, out)
             self.assert_exchange(req, run, "ok")
-            self.assertEqual(json.loads((out / "response.json").read_text()), run["response"])
-            self.assertEqual(json.loads((out / "diagnostics.json").read_text()), run["diagnostics"])
+            self.assertEqual(json.loads((out / "response.json").read_text(encoding="utf-8")), run["response"])
+            self.assertEqual(json.loads((out / "diagnostics.json").read_text(encoding="utf-8")), run["diagnostics"])
             with (out / "matching-report.csv").open(newline="", encoding="utf-8") as f:
                 self.assertEqual(f.read(), run["csv"])
             with self.assertRaises(FileExistsError):
                 write_run(req, out)
-            self.assertEqual(json.loads((out / "response.json").read_text()), run["response"])
+            self.assertEqual(json.loads((out / "response.json").read_text(encoding="utf-8")), run["response"])
 
     def test_csv_formula_escape(self):
         for value in ("=1+1", " +2", "-10", "@SUM(A1)", "\ttext", "\rtext"):

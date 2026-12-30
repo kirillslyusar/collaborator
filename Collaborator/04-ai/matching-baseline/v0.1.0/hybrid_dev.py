@@ -14,8 +14,8 @@ from scoring import RELATIONS
 from provenance import canonical_digest, digest
 
 ROOT = Path(__file__).resolve().parent
-SCHEMA = json.loads((ROOT / "hybrid-dev.schema.json").read_text())
-RESULT_SCHEMA = json.loads((ROOT / "hybrid-dev-result.schema.json").read_text())
+SCHEMA = json.loads((ROOT / "hybrid-dev.schema.json").read_text(encoding="utf-8"))
+RESULT_SCHEMA = json.loads((ROOT / "hybrid-dev-result.schema.json").read_text(encoding="utf-8"))
 RULES = {r["id"]: r for r in RELATIONS}
 SOURCE_PREFIX = "DS-v0.1:"
 VERSION = "hybrid-dev/v0.1"
@@ -290,7 +290,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("base",type=Path);parser.add_argument("overlay",type=Path);parser.add_argument("output",type=Path)
     args=parser.parse_args()
-    result=run(json.loads(args.base.read_text()),json.loads(args.overlay.read_text()))
+    result=run(json.loads(args.base.read_text(encoding="utf-8")),json.loads(args.overlay.read_text(encoding="utf-8")))
     with args.output.open("x",encoding="utf-8") as f:
         json.dump(result,f,ensure_ascii=False,indent=2,allow_nan=False);f.write("\n")
 if __name__=="__main__": main()

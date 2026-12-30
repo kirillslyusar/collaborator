@@ -10,10 +10,10 @@ from data_adapter import contract
 from provenance import canonical_digest
 
 ROOT=Path(__file__).parent
-BASE=json.loads((ROOT/"reports/mb06-pure-sense-2026-12-20/request.json").read_text())
+BASE=json.loads((ROOT/"reports/mb06-pure-sense-2026-12-20/request.json").read_text(encoding="utf-8"))
 REPORT=ROOT/"reports/d74-hybrid-dev-v0.1"
-A=json.loads((REPORT/"intent_only-overlay.json").read_text())
-B=json.loads((REPORT/"what_if-overlay.json").read_text())
+A=json.loads((REPORT/"intent_only-overlay.json").read_text(encoding="utf-8"))
+B=json.loads((REPORT/"what_if-overlay.json").read_text(encoding="utf-8"))
 def reseal(o):
     o["source_sha256"]=canonical_digest(o["source"])
     return o
