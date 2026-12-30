@@ -14,6 +14,15 @@ spec=importlib.util.spec_from_file_location("ai02_contract_v020",CONTRACT/"valid
 contract=importlib.util.module_from_spec(spec); spec.loader.exec_module(contract)
 ALGORITHM="ideation-baseline-v0.1.0"
 BODY={"status","result","evidence","assumptions","warnings","errors"}
+# Explicit diagnostic allowlists: never emit validation values or exception text.
+DIAGNOSTIC_RULES={"OUTPUT_KEYS","OUTPUT_SCOPE","RESOURCE_SCOPE","FINDING_SCOPE",
+    "FINDING_EVIDENCE_SCOPE","FINDING_CONSTRAINT_SCOPE","CONCEPT_ID","CONCEPT_SCOPE",
+    "CONCEPT_BENEFITS","CONCEPT_CONTRIBUTIONS","RESOURCE_REF","AVAILABILITY_INVENTED",
+    "AVAILABILITY_UNVERIFIED","OUTPUT_EVIDENCE_LINK","INADMISSIBLE_FACT",
+    "VALIDATION_REJECT","VALIDATION_UNSUPPORTED","CRITICAL_OUTPUT","MISSING_INTENT"}
+DIAGNOSTIC_VALIDATORS={"type","required","additionalProperties","enum","const","oneOf",
+    "anyOf","allOf","not","pattern","minItems","maxItems","uniqueItems","minLength",
+    "maxLength","minimum","maximum","format","if","dependentRequired"}
 
 class InputRejected(ValueError):
     pass
@@ -87,7 +96,16 @@ def call_stage(req, prior, adapter, scoped, payload):
             res=envelope(req,raw)
             contract.validate_exchange(req,res,prior)
             enforce_scope(res,scoped)
-        except (ValidationError,ValueError,KeyError,TypeError,RecursionError):
+        except (ValidationError,ValueError,KeyError,TypeError,RecursionError) as exc:
+            # Keep the exact gate category without storing untrusted provider
+            # texts, raw JSON or error messages containing input values.
+            if isinstance(exc,ValidationError):
+                rule=exc.validator
+                log["contract_diagnostic"]={"kind":"schema","validator":rule if isinstance(rule,str) and rule in DIAGNOSTIC_VALIDATORS else "unknown"}
+            elif isinstance(exc,ValueError) and str(exc) in DIAGNOSTIC_RULES:
+                log["contract_diagnostic"]={"kind":"rule","code":str(exc)}
+            else:
+                log["contract_diagnostic"]={"kind":"structure","code":type(exc).__name__}
             log["error"]="OUTPUT_CONTRACT"
             res=nonok(req,"error","OUTPUT_CONTRACT")
     contract.validate_exchange(req,res,prior)

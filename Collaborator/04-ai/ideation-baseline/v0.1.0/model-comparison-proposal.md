@@ -42,3 +42,6 @@ Owner local first request succeeded; [case report](reports/id04-d80-qwen-smoke-2
 
 ### D82 — delayed invoice (AGREED 30.12.2026)
 Owner approved continuation using observed token usage × verified RUB rates while actual bill is not yet displayed. Invoice remains null/PENDING, no pretending to confirm. D80 target/ceiling/22/no-retry and estimate-risk acknowledgement unchanged. [Runbook](comparison-live-runbook.md) now offers explicit pending billing mode and append-only later reconciliation; 51/51 AI-04 + 77/77 contracts PASS offline, no subsequent real API calls. Unknown usage or failed attempts still stop.
+
+### Fixed comparison checkpoint — 30.12.2026
+[DeepSeek ID2-07 failure report](reports/id04-deepseek-contract-failure-2026-12-30.md): OUTPUT_CONTRACT, semantic NOT EVALUATED. 2/22 attempts used; known cumulative estimate 1.8118 RUB, invoice PENDING. Ledger correctly blocked subsequent calls. Allowlisted diagnostics added (52/52 offline AI-04 tests PASS); no retry or policy change. Human Gate OPEN for any continuation.

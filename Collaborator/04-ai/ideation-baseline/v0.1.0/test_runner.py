@@ -74,6 +74,17 @@ class RunnerTests(unittest.TestCase):
                 self.assertEqual(r["ideation"][1]["status"],"error")
                 self.assertEqual(len(b.calls),0)
 
+    def test_contract_diagnostics_redacted(self):
+        raw={**self.ide,"run_id":"secret-do-not-log"}
+        r,a,b=self.run_pair(ideas=[raw])
+        self.assertEqual(r["usage"][0]["contract_diagnostic"],{"kind":"rule","code":"OUTPUT_KEYS"})
+        self.assertNotIn("secret-do-not-log",json.dumps(r["usage"]))
+        self.ide["status"]="unknown-secret-value"
+        r,a,b=self.run_pair()
+        diagnostic=r["usage"][0]["contract_diagnostic"]
+        self.assertEqual(diagnostic["kind"],"schema")
+        self.assertNotIn("unknown-secret-value",json.dumps(r["usage"]))
+
     def test_invented_availability(self):
         self.ide["result"]["concepts"][0]["required_resources"][0]["availability"]="confirmed"
         r,a,b=self.run_pair()
