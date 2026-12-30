@@ -12,11 +12,11 @@ git pull --ff-only
 .\.venv\Scripts\python.exe -m unittest discover -s Collaborator/04-ai/ideation-baseline/v0.1.0 -q
 ```
 
-Expected 48 test methods PASS; plan uses no API. Existing AI-02 77/77 and Matching 70/70 local tests remain separate.
+Expected 51 test methods PASS; plan uses no API. Existing AI-02 77/77 and Matching 70/70 local tests remain separate.
 
-## Step 2 — after actual smoke billing reconciliation
+## Step 2 — live fixed tranche (D82 allows pending invoice)
 
-Retain the original local smoke report `$HOME/collaborator-id04-smoke.json` and reservation `$HOME/.collaborator/id04-d80-first-attempt.json`. The runner checks case/prompt/payload hashes, contract, scope, verdict, usage and matching reservation. Account must be confirmed RUB consumption pricing for both models, credentials set locally, actual first billed RUB amount reconciled before proceeding. Do not invent this amount.
+Retain the original local smoke report `$HOME/collaborator-id04-smoke.json` and reservation `$HOME/.collaborator/id04-d80-first-attempt.json`. The runner checks case/prompt/payload hashes, contract, scope, verdict, usage and matching reservation. Account must be confirmed RUB consumption pricing for both models, credentials set locally, actual first billed RUB amount if available. D82 (owner approved 30.12.2026) permits proceeding on verified usage estimate while invoice pending. Do not invent the amount.
 
 Five remaining fixed critique attempts: DeepSeek ID2-07, Qwen/DeepSeek ID2-08, Qwen/DeepSeek ID2-12. Explicit `--confirm-d80-estimate-risk` acknowledges the existing D80 estimated rather than hard provider budget policy; current [model catalogue](https://aistudio.yandex.ru/ru/docs/ai-studio/concepts/generation/models) lists 1,048,576 token context for both models, DeepSeek full-context illustrative cost 316.5728 RUB exceeds 300. [Release notes](https://aistudio.yandex.ru/ru/docs/ai-studio/release-notes/) describe DeepSeek 1214 context expansion; no alternative model substitution. The provider count preflight remains unavailable; do not represent the accepted estimate as guaranteed. If owner requires a hard ceiling, do not enable DeepSeek.
 
@@ -25,7 +25,13 @@ $confirmed = Read-Host "Actual reconciled smoke cost in RUB (decimal point)"
 .\.venv\Scripts\python.exe Collaborator/04-ai/ideation-baseline/v0.1.0/comparison_live.py --stage fixed --confirm-rub-tariff --smoke-billed-rub $confirmed --confirm-d80-estimate-risk
 ```
 
-Only after actual billing and D80 risk understood. No code automatically launches external actions outside the synthetic dev experiment. The runner stops at wrong expected verdict/finding type on fixed cases or technical error; textual explanation still requires manual comparison. Do not rerun failed attempts; retain results.
+If the bill has not appeared, use this D82 alternative instead (do not supply fake billed amount):
+
+```powershell
+.\.venv\Scripts\python.exe Collaborator/04-ai/ideation-baseline/v0.1.0/comparison_live.py --stage fixed --confirm-rub-tariff --allow-pending-smoke-billing --confirm-d80-estimate-risk
+```
+
+Use either mode, not both. For subsequent generated tranche, use the same billing mode plus `--confirm-previous-reviewed`; when actual first charge appears, supply `--smoke-billed-rub` instead of pending flag, existing ledger retained and charge recorded in `smoke-billing-reconciliation.json`. Previously confirmed charges cannot be revised or erased automatically. The cumulative usage estimate never drops below prior observed costs. Only after tariff and D80 risk understood. No code automatically launches external actions outside the synthetic dev experiment. The runner stops at wrong expected verdict/finding type on fixed cases or technical error; textual explanation still requires manual comparison. Do not rerun failed attempts; retain results.
 
 ## Step 3 — generated cases
 
@@ -35,6 +41,6 @@ After reviewing fixed results and checking no critical miss, same local CLI with
 
 - Shared persistent directory `$HOME/.collaborator/id04-d80-comparison`. Immutable seed records smoke hash, billed amount and frozen case/prompt hashes. Per-attempt reservation written before HTTP; result written even on technical failure if process survives. A missing or failed result blocks all continuation. Do not delete, edit, relocate, or use another device/account to bypass ledger.
 - Each request uses same D80 output limit 4000, same 60 s bounded transport, synthetic scoped payload only, no reference expected labels in model payload. No automatic retries, no user messages or publication. Aliases unpinned; immutable exact provider model version unknown.
-- Cumulative spend = max(reconciled smoke charge, smoke uncached usage estimate) + subsequent observed input/output at uncached verified rates. No unknown cost treated as zero. Prior to each call, byte count + 1024 heuristic and output cap must fit **100 RUB target including prior usage**. Stops before sending if target estimate exceeded; any observed usage >300 ceiling is STOP. Full-context scenario > remaining ceiling requires explicit D80 estimated-risk acknowledgement. Not a hard billing guarantee and no authorization beyond 300. Failed/timeout response may be billed without known usage; stop. Actual invoice reconciliation remains separate.
+- Cumulative spend = smoke uncached usage estimate while billing pending (otherwise max(reconciled smoke charge, smoke uncached usage estimate)) + subsequent observed input/output at uncached verified rates. No unknown cost treated as zero. Prior to each call, byte count + 1024 heuristic and output cap must fit **100 RUB target including prior usage**. Stops before sending if target estimate exceeded; any observed usage >300 ceiling is STOP. Full-context scenario > remaining ceiling requires explicit D80 estimated-risk acknowledgement. Not a hard billing guarantee and no authorization beyond 300. Failed/timeout response may be billed without known usage; stop. Actual invoice reconciliation remains separate.
 - All outputs have case/model/run/snapshot/prompt/input hashes, exchange and usage. Comparison quality still REVIEW_REQUIRED and dev/self_check. No final model selection until review. Money figures are usage estimates except owner-confirmed first billed amount.
-- Offline checks on Python 3.12.16: 48/48 AI-04 tests (36 existing + 12 new), 77/77 AI-02 PASS. Simulated HTTP including 22-attempt maximum, zero-concept path, fixed outcome stop, unresolved reservation, immutable seed, absent risk confirmation, estimated target and invalid cost. Reconstructed smoke payload hash matches owner-reported 0b237376847c880f9476cb04388fb407a872e05100e0df0edc17bb8b78e912c4. No external requests in development; Windows rerun and actual subsequent usage pending.
+- Offline checks on Python 3.12.16: 51/51 AI-04 tests (36 existing + 12 comparison + 3 D82), 77/77 AI-02 PASS. Simulated HTTP including 22-attempt maximum, zero-concept path, fixed outcome stop, unresolved reservation, immutable seed, absent risk confirmation, estimated target and invalid cost. Reconstructed smoke payload hash matches owner-reported 0b237376847c880f9476cb04388fb407a872e05100e0df0edc17bb8b78e912c4. No external requests in development; 48/48 previous version already passed on Windows; new 51/51 Windows rerun and actual subsequent usage pending. D82 tests cover pending null billing, append-only reconciliation and conservative baseline.

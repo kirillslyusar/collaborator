@@ -118,17 +118,45 @@ class Ledger:
     def __init__(self, path, smoke, billed, cases):
         self.path=path
         self.path.mkdir(parents=True,exist_ok=True)
-        seed={"smoke_sha256":digest(smoke),"smoke_billed_rub":str(billed),
+        seed={"smoke_sha256":digest(smoke),"smoke_billed_rub":str(billed) if billed is not None else None,
               "policy":"D80","cases":{k:v["input_sha256"] for k,v in cases.items()},
               "prompts":{r:prompt_version(r) for r in ("validation","ideation")}}
         seed_path=path/"seed.json"
         try:
             write_new(seed_path,seed)
+            stored=seed
         except FileExistsError:
-            if read(seed_path)!=seed:
+            stored=read(seed_path)
+            if {k:v for k,v in stored.items() if k!="smoke_billed_rub"}!={k:v for k,v in seed.items() if k!="smoke_billed_rub"}:
                 raise Stop("LEDGER_SEED_MISMATCH")
+        # D82: do not invent a bill. A later confirmed charge is append-only,
+        # and may increase the conservative spending baseline but never erase usage.
+        original=stored["smoke_billed_rub"]
+        reconciliation=path/"smoke-billing-reconciliation.json"
+        if original is not None:
+            confirmed=money(original)
+            if billed is not None and confirmed!=billed:
+                raise Stop("LEDGER_SEED_MISMATCH")
+            if reconciliation.exists():
+                raise Stop("UNEXPECTED_BILLING_RECONCILIATION")
+        elif reconciliation.exists():
+            data=read(reconciliation)
+            if data["smoke_sha256"]!=seed["smoke_sha256"]:
+                raise Stop("BILLING_RECONCILIATION_MISMATCH")
+            confirmed=money(data["smoke_billed_rub"])
+            if billed is not None and billed!=confirmed:
+                raise Stop("BILLING_RECONCILIATION_MISMATCH")
+        elif billed is not None:
+            write_new(reconciliation,{"smoke_sha256":seed["smoke_sha256"],
+                                     "smoke_billed_rub":str(billed)})
+            confirmed=billed
+        else:
+            confirmed=None
+        self.smoke_billed_rub=confirmed
+        self.smoke_billing_status="PENDING" if confirmed is None else "CONFIRMED"
         self.rows=[]
-        self.spent=max(money(smoke["usage"]["cost"]),billed)
+        usage=money(smoke["usage"]["cost"])
+        self.spent=usage if confirmed is None else max(usage,confirmed)
         self.attempts=1
         self.ids=set()
         reserves=sorted(path.glob("[0-9][0-9]-reserve.json"))
@@ -281,7 +309,10 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--stage",choices=("plan","fixed","generated"),default="plan")
     p.add_argument("--confirm-rub-tariff",action="store_true")
-    p.add_argument("--smoke-billed-rub",help="Actual reconciled charge for first smoke, not estimate.")
+    billing=p.add_mutually_exclusive_group()
+    billing.add_argument("--smoke-billed-rub",help="Actual reconciled charge for first smoke, not estimate.")
+    billing.add_argument("--allow-pending-smoke-billing",action="store_true",
+                         help="D82: use verified token usage estimate, invoice pending; never pretend charge confirmed.")
     p.add_argument("--confirm-d80-estimate-risk",action="store_true",
                    help="D80 estimate policy; not a provider-guaranteed monetary cap.")
     p.add_argument("--confirm-previous-reviewed",action="store_true",
@@ -292,11 +323,11 @@ def main():
         print("OFFLINE: 5 remaining fixed calls; 4 generation cases, up to 12 follow-up critiques; ID2-11 manual. No API calls.")
         return 0
     try:
-        if not args.confirm_rub_tariff or args.smoke_billed_rub is None:
-            raise Stop("ACCOUNT_TARIFF_AND_BILLING_RECONCILIATION_REQUIRED")
+        if not args.confirm_rub_tariff or (args.smoke_billed_rub is None and not args.allow_pending_smoke_billing):
+            raise Stop("ACCOUNT_TARIFF_AND_BILLING_MODE_REQUIRED")
         if not os.environ.get("YANDEX_API_KEY") or not os.environ.get("YANDEX_FOLDER_ID"):
             raise Stop("LOCAL_CREDENTIALS_REQUIRED")
-        billed=money(args.smoke_billed_rub)
+        billed=money(args.smoke_billed_rub) if args.smoke_billed_rub is not None else None
         smoke=read(Path.home()/"collaborator-id04-smoke.json")
         reservation=read(HOME_DIR/"id04-d80-first-attempt.json")
         validate_smoke(smoke,reservation,cases["ID2-07"])
@@ -309,7 +340,8 @@ def main():
             if not args.confirm_previous_reviewed:
                 raise Stop("PREVIOUS_SEMANTIC_REVIEW_REQUIRED")
             run_next_generated(ledger,folder,cases,args.confirm_d80_estimate_risk)
-        print("Attempts:",ledger.attempts,"cumulative conservative usage estimate RUB:",str(ledger.spent))
+        print("Attempts:",ledger.attempts,"cumulative conservative usage estimate RUB:",str(ledger.spent),
+              "smoke billing:",ledger.smoke_billing_status)
         return 0
     except (Stop,OSError,ValueError,KeyError,TypeError,ValidationError):
         # Avoid printing arbitrary provider content or credentials. Stable internal

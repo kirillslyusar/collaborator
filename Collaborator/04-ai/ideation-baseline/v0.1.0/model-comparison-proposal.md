@@ -38,3 +38,7 @@ Owner local first request succeeded; [case report](reports/id04-d80-qwen-smoke-2
 
 ### Comparison runner checkpoint — 30.12.2026
 [Shared local runner and runbook](comparison-live-runbook.md) implemented, 48/48 AI-04 + 77/77 AI-02 simulated/offline PASS. D80 smoke not repeated. Reconciled smoke charge and account/user risk confirmation required before paid fixed tranche. Current DeepSeek context now 1M (1214 update); full-context scenario exceeds accepted ceiling, so estimated D80 policy must be explicitly acknowledged and recorded before proceeding; no hard cap claimed. Generated tranche requires prior semantic review. No new paid calls or changes to decision/scope.
+
+
+### D82 — delayed invoice (AGREED 30.12.2026)
+Owner approved continuation using observed token usage × verified RUB rates while actual bill is not yet displayed. Invoice remains null/PENDING, no pretending to confirm. D80 target/ceiling/22/no-retry and estimate-risk acknowledgement unchanged. [Runbook](comparison-live-runbook.md) now offers explicit pending billing mode and append-only later reconciliation; 51/51 AI-04 + 77/77 contracts PASS offline, no subsequent real API calls. Unknown usage or failed attempts still stop.

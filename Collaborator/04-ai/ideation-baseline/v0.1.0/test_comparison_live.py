@@ -133,6 +133,39 @@ class ComparisonTests(unittest.TestCase):
         self.ledger();self.billed=Decimal("0.64")
         with self.assertRaisesRegex(Stop,"LEDGER_SEED_MISMATCH"):
             self.ledger()
+    def test_pending_billing_uses_verified_usage_not_zero(self):
+        self.billed=None
+        l=self.ledger()
+        self.assertEqual(l.smoke_billing_status,"PENDING")
+        self.assertIsNone(l.smoke_billed_rub)
+        self.assertEqual(l.spent,Decimal("0.6506"))
+        self.assertIsNone(read(l.path/"seed.json")["smoke_billed_rub"])
+        with patch("comparison_live.transport",side_effect=fake) as network:
+            run_fixed(l,"folder",self.cases,True)
+            self.assertEqual(network.call_count,5)
+        self.assertEqual(self.ledger().attempts,6)
+    def test_later_reconciliation_is_append_only_and_preserves_attempts(self):
+        self.billed=None
+        l=self.ledger()
+        with patch("comparison_live.transport",side_effect=fake):
+            run_fixed(l,"folder",self.cases,True)
+        spent=l.spent
+        self.billed=Decimal("1.20")
+        updated=self.ledger()
+        self.assertEqual(updated.attempts,6)
+        self.assertEqual(updated.smoke_billing_status,"CONFIRMED")
+        self.assertEqual(updated.spent,spent+Decimal("1.20")-Decimal("0.6506"))
+        self.assertIsNone(read(updated.path/"seed.json")["smoke_billed_rub"])
+        self.billed=None
+        self.assertEqual(self.ledger().smoke_billed_rub,Decimal("1.20"))
+        self.billed=Decimal("1.21")
+        with self.assertRaisesRegex(Stop,"BILLING_RECONCILIATION_MISMATCH"):
+            self.ledger()
+    def test_reconciled_smoke_cannot_reduce_usage_baseline(self):
+        self.billed=None
+        self.ledger()
+        self.billed=Decimal("0.10")
+        self.assertEqual(self.ledger().spent,Decimal("0.6506"))
     def test_missing_fixed_tranche_blocks_generated(self):
         with patch("comparison_live.transport",side_effect=fake) as network:
             with self.assertRaisesRegex(Stop,"FIXED_CASES_NOT_COMPLETE"):
