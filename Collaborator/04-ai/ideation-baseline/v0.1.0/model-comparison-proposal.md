@@ -45,3 +45,6 @@ Owner approved continuation using observed token usage × verified RUB rates whi
 
 ### Fixed comparison checkpoint — 30.12.2026
 [DeepSeek ID2-07 failure report](reports/id04-deepseek-contract-failure-2026-12-30.md): OUTPUT_CONTRACT, semantic NOT EVALUATED. 2/22 attempts used; known cumulative estimate 1.8118 RUB, invoice PENDING. Ledger correctly blocked subsequent calls. Allowlisted diagnostics added (52/52 offline AI-04 tests PASS); no retry or policy change. Human Gate OPEN for any continuation.
+
+### D83 — model selection and early termination (AGREED 30.12.2026)
+Owner explicitly selects Qwen4 without continuing the experiment. Yandex AI Studio `qwen4-35b-a3b` (alias-unpinned) is the working Ideation/Validation baseline; not a comparative quality winner. STOPPED_BY_OWNER / INCOMPLETE: 2/22 attempts, known estimate 1.8118 RUB, invoice PENDING. Cancel remaining 20 attempts; no retry, no ledger override. Qwen fixed validation smoke passed expected reject; Qwen generation and other scenarios NOT RUN, DeepSeek failed contract and semantic verdict NOT EVALUATED. No independent Evals or production acceptance. Next: offline product review and AI-05 under D81, new paid tests only by separate approval. See [D83](../../../09-decisions/decision-log.md#d83--id-041-выбор-qwen4-и-досрочная-остановка-сравнения).

@@ -1,5 +1,7 @@
 # ID-04.1 — local model comparison after D80 smoke
 
+> **D83 (30.12.2026): STOPPED_BY_OWNER / INCOMPLETE. Do not execute live commands in Steps 2–3.** Qwen4 selected as working baseline; 2/22 attempted, remaining attempts cancelled. Historical instructions below are retained for reproducibility only. Do not retry, bypass the ledger or run paid calls under D79–D82. Invoice reconciliation remains pending; any new experiment requires separate authorization. Offline verification only is safe.
+
 30.12.2026 · Issue #4 · implementation REVIEW, live comparison NOT RUN. First [Qwen ID2-07 report](reports/id04-d80-qwen-smoke-2026-12-30.md) is preserved. Existing D77/D79/D80 scope, two approved model aliases, fixed synthetic cases, prompts and max 22 attempts (including smoke), no retries. 100 RUB target, 300 RUB maximum acceptable total, not additional budget.
 
 ## Step 1 — offline verification (safe now)
@@ -12,7 +14,7 @@ git pull --ff-only
 .\.venv\Scripts\python.exe -m unittest discover -s Collaborator/04-ai/ideation-baseline/v0.1.0 -q
 ```
 
-Expected 51 test methods PASS; plan uses no API. Existing AI-02 77/77 and Matching 70/70 local tests remain separate.
+Expected 52 test methods PASS (latest diagnostic regression included); plan uses no API. Existing AI-02 77/77 and Matching 70/70 local tests remain separate.
 
 ## Step 2 — live fixed tranche (D82 allows pending invoice)
 
