@@ -34,3 +34,7 @@ Next Human Gate: owner may retain D79 hard ceiling (seek provider-confirmed boun
 
 ### D80 smoke checkpoint — 30.12.2026
 Owner local first request succeeded; [case report](reports/id04-d80-qwen-smoke-2026-12-30.md). Qwen ID2-07 reject matched expected; 1/22 attempted, usage-based uncached cost estimate 0.6506 RUB, invoice reconciliation pending. No independent Evals or model selection. Remaining <=21 attempts blocked until charge reconciled and shared comparison runner guarded. Do not repeat smoke. Historical checkpoints above remain snapshots.
+
+
+### Comparison runner checkpoint — 30.12.2026
+[Shared local runner and runbook](comparison-live-runbook.md) implemented, 48/48 AI-04 + 77/77 AI-02 simulated/offline PASS. D80 smoke not repeated. Reconciled smoke charge and account/user risk confirmation required before paid fixed tranche. Current DeepSeek context now 1M (1214 update); full-context scenario exceeds accepted ceiling, so estimated D80 policy must be explicitly acknowledged and recorded before proceeding; no hard cap claimed. Generated tranche requires prior semantic review. No new paid calls or changes to decision/scope.
