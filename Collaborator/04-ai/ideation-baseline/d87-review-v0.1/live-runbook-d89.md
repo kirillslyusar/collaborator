@@ -1,6 +1,6 @@
 # D89 — локальный повторный эксперимент новой версии (ID-06.2)
 
-**AGREED 02.01.2027; offline ready, live pending.** [D88 STOPPED](live-result-2027-01-02.md) не переигрывается. Новая версия, новый scope вызовов, новый lease; не запускать старый live_review.py и не удалять D88/D89 ledger. [Issue #4](https://github.com/kirillslyusar/collaborator/issues/4) / [#8](https://github.com/kirillslyusar/collaborator/issues/8).
+**AGREED 02.01.2027; LIVE STOPPED, no retry.** [Фактический результат D89](live-result-d89-2027-01-02.md): одна попытка, OUTPUT_SCHEMA, 0 идей. Команды ниже — историческая инструкция выполненного эксперимента; НЕ запускать повторно. [D88 STOPPED](live-result-2027-01-02.md) не переигрывается. Новая версия, новый scope вызовов, новый lease; не запускать старый live_review.py и не удалять D88/D89 ledger. [Issue #4](https://github.com/kirillslyusar/collaborator/issues/4) / [#8](https://github.com/kirillslyusar/collaborator/issues/8).
 
 ## Зафиксированный протокол
 - Те же три pinned hybrid-dev пакета, в порядке Pure Sense × Смена, Dixon Cosmetics, Unicorns Out. Только source-backed атрибуты + явно synthetic цели/форматы. Не AI-02 exchange, не реальные мэтчи, не независимый Evals.
@@ -31,4 +31,4 @@ Test-Path Env:YANDEX_FOLDER_ID
 ## Проверки
 - Offline D89 22 + D88 28 = 50/50; AI-04 v0.1.0 52/52; AI-02 v0.2.0 77/77. Все transport mocks; 0 внешних LLM вызовов.
 - Проверены: 6 attempts, 0 идей, отдельная Validation, блок повторного запуска, prior cost, frozen hashes, schema/material unknown, critical, malformed/oversize/refusal/incomplete, безопасная диагностика и unknown usage, превышение лимита, flags.
-- Live и продуктовая оценка не выполнены. Следующее: readback результата, сопоставить идеи и вердикты; записать только проверенные предложения/обоснования в существующую Matching Evaluation, сохранить ранги. MS-04 Human Gate, AI-04/05 и #8 остаются OPEN. Полноценный Evals отдельно.
+- Live предпринят, STOPPED после первой попытки; продуктовая оценка не выполнена. Следующее: readback результата, сопоставить идеи и вердикты; записать только проверенные предложения/обоснования в существующую Matching Evaluation, сохранить ранги. MS-04 Human Gate, AI-04/05 и #8 остаются OPEN. Полноценный Evals отдельно.
