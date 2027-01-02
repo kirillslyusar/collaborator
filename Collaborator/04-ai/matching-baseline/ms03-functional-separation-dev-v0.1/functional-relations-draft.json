@@ -1,0 +1,748 @@
+{
+  "version": "dev-v0.1",
+  "status": "PROPOSED",
+  "scope": "D86 functional-only draft; not runtime configuration; no format/opportunity scores; no evidence of business outcomes",
+  "rules": [
+    {
+      "id": "REL-001",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:cosmetics"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:designer_jewelry"
+      },
+      "direction": "symmetric",
+      "mechanism": "complementary_products",
+      "potential_benefit": {
+        "source": "Расширение потребительской ценности косметики",
+        "target": "Дополнительный контакт украшений с покупателями косметики"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-001"
+    },
+    {
+      "id": "REL-002",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:art_print_edition"
+      },
+      "direction": "symmetric",
+      "mechanism": "cross_domain_product",
+      "potential_benefit": {
+        "source": "Визуальный носитель образов аромата",
+        "target": "Дополнительный контекст распространения художественного тиража"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-002"
+    },
+    {
+      "id": "REL-003",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:cosmetics"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:scented_candle"
+      },
+      "direction": "symmetric",
+      "mechanism": "complementary_products",
+      "potential_benefit": {
+        "source": "Расширение потребительской ценности ухода",
+        "target": "Дополнительный контекст распространения свечей"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-003"
+    },
+    {
+      "id": "REL-004",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:temporary_tattoo"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:designer_jewelry"
+      },
+      "direction": "symmetric",
+      "mechanism": "complementary_products",
+      "potential_benefit": {
+        "source": "Расширение возможностей визуального самовыражения",
+        "target": "Дополнительный контакт украшений с аудиторией аксессуаров"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-004"
+    },
+    {
+      "id": "REL-005",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:books"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:art_print_edition"
+      },
+      "direction": "symmetric",
+      "mechanism": "complementary_products",
+      "potential_benefit": {
+        "source": "Дополнительная художественная ценность книжного продукта",
+        "target": "Расширение канала распространения художественного тиража"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-005"
+    },
+    {
+      "id": "REL-006",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:designer_jewelry"
+      },
+      "direction": "symmetric",
+      "mechanism": "complementary_products",
+      "potential_benefit": {
+        "source": "Дополнительная потребительская ценность парфюмерного продукта",
+        "target": "Доступ украшений к дополнительному покупательскому контексту"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-006"
+    },
+    {
+      "id": "REL-007",
+      "type": "ENABLES",
+      "source": {
+        "kind": "competency",
+        "code": "ART_PRINT_EDITION"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:cosmetics"
+      },
+      "direction": "source_to_target",
+      "mechanism": "creative_capability",
+      "potential_benefit": {
+        "source": "Применение художественной компетенции в новой сфере",
+        "target": "Визуальное обогащение косметического продукта"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-007"
+    },
+    {
+      "id": "REL-008",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:custom_temporary_tattoo_printing"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "ART_CURATION"
+      },
+      "direction": "source_to_target",
+      "mechanism": "creative_capability",
+      "potential_benefit": {
+        "source": "Дополнительный спрос на печать",
+        "target": "Дополнительный носитель кураторской концепции"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-008"
+    },
+    {
+      "id": "REL-009",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:business_fragrance_development"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "ART_CURATION"
+      },
+      "direction": "source_to_target",
+      "mechanism": "creative_capability",
+      "potential_benefit": {
+        "source": "Применение парфюмерной разработки в культурном контексте",
+        "target": "Дополнительное сенсорное измерение кураторской работы"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-009"
+    },
+    {
+      "id": "REL-010",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:exhibition_space"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:perfume_bar"
+      },
+      "direction": "source_to_target",
+      "mechanism": "venue_enables_service",
+      "potential_benefit": {
+        "source": "Дополнительное наполнение и использование выставочной площадки",
+        "target": "Потенциальный доступ услуги парфюмерного бара к площадке и посетителям"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-010"
+    },
+    {
+      "id": "REL-011",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:exhibition_space"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:designer_jewelry"
+      },
+      "direction": "source_to_target",
+      "mechanism": "venue_enables_product",
+      "potential_benefit": {
+        "source": "Дополнительное наполнение и использование выставочной площадки",
+        "target": "Потенциальный доступ украшений к площадке и посетителям"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-011"
+    },
+    {
+      "id": "REL-012",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:bookstore_network"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:art_print_edition"
+      },
+      "direction": "source_to_target",
+      "mechanism": "distribution_access",
+      "potential_benefit": {
+        "source": "Дополнение предложения книжной сети",
+        "target": "Потенциальный канал распространения художественных тиражей"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-012"
+    },
+    {
+      "id": "REL-013",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:bookstore_network"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:creative_workshops"
+      },
+      "direction": "source_to_target",
+      "mechanism": "distribution_access",
+      "potential_benefit": {
+        "source": "Дополнительная активность для аудитории книжной сети",
+        "target": "Потенциальный канал доступа мастер-классов к аудитории"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-013"
+    },
+    {
+      "id": "REL-014",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:corporate_gifts_turnkey"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:designer_jewelry"
+      },
+      "direction": "source_to_target",
+      "mechanism": "distribution_access",
+      "potential_benefit": {
+        "source": "Дополнение ассортимента корпоративной подарочной услуги",
+        "target": "Потенциальный B2B канал реализации украшений"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-014"
+    },
+    {
+      "id": "REL-015",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:private_label_cosmetics_launch"
+      },
+      "target": {
+        "kind": "tag",
+        "code": "format:cultural_center"
+      },
+      "direction": "source_to_target",
+      "mechanism": "capability_enables_product",
+      "potential_benefit": {
+        "source": "Потенциальный спрос на косметическое производство",
+        "target": "Потенциальное расширение продуктовых возможностей культурного центра"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-015"
+    },
+    {
+      "id": "REL-016",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:art_print_workshop"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "BOOK_PUBLISHING"
+      },
+      "direction": "source_to_target",
+      "mechanism": "creative_capability",
+      "potential_benefit": {
+        "source": "Потенциальный спрос на ресурсы мастерской",
+        "target": "Дополнительная художественно-производственная возможность издателя"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-016"
+    },
+    {
+      "id": "REL-017",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:art_screen_printing"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:books"
+      },
+      "direction": "source_to_target",
+      "mechanism": "creative_capability",
+      "potential_benefit": {
+        "source": "Потенциальный спрос на художественную печать",
+        "target": "Дополнительная производственная и визуальная возможность книжного продукта"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-017"
+    },
+    {
+      "id": "REL-018",
+      "type": "ENABLES",
+      "source": {
+        "kind": "competency",
+        "code": "ART_CURATION"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:art_print_edition"
+      },
+      "direction": "source_to_target",
+      "mechanism": "creative_capability",
+      "potential_benefit": {
+        "source": "Возможность применения кураторской компетенции",
+        "target": "Дополнительная возможность отбора и представления художественного тиража"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-018"
+    },
+    {
+      "id": "REL-019",
+      "type": "ENABLES",
+      "source": {
+        "kind": "competency",
+        "code": "CULTURAL_EVENTS"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:creative_workshops"
+      },
+      "direction": "source_to_target",
+      "mechanism": "capability_enables_service",
+      "potential_benefit": {
+        "source": "Дополнительная программная возможность организатора",
+        "target": "Доступ мастер-классов к дополнительному контексту и аудитории"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-019"
+    },
+    {
+      "id": "REL-020",
+      "type": "ENABLES",
+      "source": {
+        "kind": "competency",
+        "code": "CREATIVE_EDUCATION"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:soap_factory_tours_workshops"
+      },
+      "direction": "source_to_target",
+      "mechanism": "capability_enables_service",
+      "potential_benefit": {
+        "source": "Дополнительное практическое содержание образования",
+        "target": "Доступ ремесленных мероприятий к образовательному контексту"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-020"
+    },
+    {
+      "id": "REL-021",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "service",
+        "code": "service:custom_fragrance_creation"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:custom_jewelry_design"
+      },
+      "direction": "symmetric",
+      "mechanism": "complementary_services",
+      "potential_benefit": {
+        "source": "Расширение опыта парфюмерной персонализации",
+        "target": "Расширение опыта ювелирной персонализации"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-021"
+    },
+    {
+      "id": "REL-022",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:contract_cosmetics_manufacturing"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "ART_CURATION"
+      },
+      "direction": "source_to_target",
+      "mechanism": "capability_enables_product",
+      "potential_benefit": {
+        "source": "Потенциальный спрос на производственную услугу",
+        "target": "Расширение доступных продуктовых возможностей кураторской работы"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-022"
+    },
+    {
+      "id": "REL-023",
+      "type": "ENABLES",
+      "source": {
+        "kind": "competency",
+        "code": "ART_PRINT_EDITION"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:temporary_tattoo"
+      },
+      "direction": "source_to_target",
+      "mechanism": "creative_capability",
+      "potential_benefit": {
+        "source": "Применение художественной компетенции на новом носителе",
+        "target": "Дополнительные визуальные возможности временных татуировок"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-023"
+    },
+    {
+      "id": "REL-024",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:cultural_event_production"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "direction": "source_to_target",
+      "mechanism": "capability_enables_product",
+      "potential_benefit": {
+        "source": "Потенциальный спрос на услуги организации мероприятий",
+        "target": "Потенциальный канал презентации и контакта парфюмерного продукта с аудиторией"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-024"
+    },
+    {
+      "id": "REL-025",
+      "type": "ENABLES",
+      "source": {
+        "kind": "resource",
+        "code": "resource:perfume_lab_access"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "ARTIST_PROJECT_SUPPORT"
+      },
+      "direction": "source_to_target",
+      "mechanism": "resource_enables_capability",
+      "potential_benefit": {
+        "source": "Дополнительный потенциальный контекст использования лабораторного ресурса",
+        "target": "Дополнительная сенсорная возможность поддержки художественных проектов"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-025"
+    },
+    {
+      "id": "REL-026",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:made_to_measure_jewelry"
+      },
+      "target": {
+        "kind": "competency",
+        "code": "ART_CURATION"
+      },
+      "direction": "source_to_target",
+      "mechanism": "creative_capability",
+      "potential_benefit": {
+        "source": "Потенциальный спрос на индивидуальное производство украшений",
+        "target": "Дополнительная материальная форма кураторской работы"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "REL-026"
+    },
+    {
+      "id": "EXP-001",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:cosmetics"
+      },
+      "direction": "symmetric",
+      "mechanism": "complementary_products",
+      "potential_benefit": {
+        "source": "Дополнительный потребительский контекст парфюмерии",
+        "target": "Дополнительная потребительская ценность уходового продукта"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "EXP-001"
+    },
+    {
+      "id": "EXP-002",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:scented_candle"
+      },
+      "direction": "symmetric",
+      "mechanism": "complementary_products",
+      "potential_benefit": {
+        "source": "Дополнительный контекст использования парфюмерии",
+        "target": "Дополнительный контакт свечей с потребителями парфюмерии"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "EXP-002"
+    },
+    {
+      "id": "EXP-003",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:custom_temporary_tattoo_printing"
+      },
+      "direction": "symmetric",
+      "mechanism": "cross_domain_product",
+      "potential_benefit": {
+        "source": "Потенциальное визуальное расширение образов парфюмерии",
+        "target": "Потенциальный спрос на услугу печати"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "EXP-003"
+    },
+    {
+      "id": "EXP-004",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:corporate_gifts_turnkey"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "direction": "source_to_target",
+      "mechanism": "distribution_access",
+      "potential_benefit": {
+        "source": "Дополнение ассортимента корпоративной подарочной услуги",
+        "target": "Потенциальный B2B канал реализации парфюмерии"
+      },
+      "status": "HYPOTHESIS",
+      "strength_status": "OPEN_REVIEW",
+      "legacy_rule_ref": "EXP-004"
+    }
+  ],
+  "non_scoring_legacy": [
+    {
+      "id": "REL-027",
+      "type": "SEMANTIC_RELATED",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:scented_candle"
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "REL-028",
+      "type": "SEMANTIC_RELATED",
+      "source": {
+        "kind": "tag",
+        "code": "format:art_gallery"
+      },
+      "target": {
+        "kind": "tag",
+        "code": "format:cultural_center"
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "REL-029",
+      "type": "SEMANTIC_RELATED",
+      "source": {
+        "kind": "tag",
+        "code": "sector:jewelry"
+      },
+      "target": {
+        "kind": "tag",
+        "code": "positioning:handmade"
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "REL-030",
+      "type": "SEMANTIC_RELATED",
+      "source": {
+        "kind": "competency",
+        "code": "ART_PRINT_EDITION"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:books"
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "REL-031",
+      "type": "SEMANTIC_RELATED",
+      "source": {
+        "kind": "product",
+        "code": "product:cosmetics"
+      },
+      "target": {
+        "kind": "tag",
+        "code": "positioning:minimalist"
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "REL-032",
+      "type": "SUBSTITUTES",
+      "source": {
+        "kind": "service",
+        "code": "service:custom_jewelry_design"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:made_to_measure_jewelry"
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "REL-033",
+      "type": "SUBSTITUTES",
+      "source": {
+        "kind": "service",
+        "code": "service:private_label_cosmetics_launch"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:contract_cosmetics_manufacturing"
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "REL-034",
+      "type": "SUBSTITUTES",
+      "source": {
+        "kind": "service",
+        "code": "service:creative_workshops"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:art_education_courses"
+      },
+      "status": "HYPOTHESIS"
+    }
+  ],
+  "notes": [
+    "EXP-001–004 are still unaccepted hypotheses.",
+    "REL-027 remains a semantic signal; EXP-002 must not be promoted automatically.",
+    "No numeric strength assigned because prior rubric was format-specific."
+  ]
+}
