@@ -1,0 +1,31 @@
+{
+  "status": "PREFLIGHT_OK",
+  "dataset": "D91_HYBRID_DEV_ONLY_NOT_AI02",
+  "model": "qwen4-35b-a3b",
+  "max_attempts": 2,
+  "max_output_tokens": 6000,
+  "budget_target_rub": "50",
+  "prior_d88_d90_usage_estimate_rub": "5.3151",
+  "sum_local_worst_estimate_rub": "11.8048",
+  "combined_local_worst_estimate_rub": "17.1199",
+  "pair_estimates": [
+    {
+      "project_id": "COL-0472",
+      "ideation_wire_bytes": 25385,
+      "validation_wire_upper_bytes": 36133,
+      "projected_pair_rub": "9.9566",
+      "attribute_count": 20,
+      "synthetic_declaration_count": 12
+    }
+  ],
+  "provider_hard_cap": false,
+  "actual_billing": "unverified",
+  "external_calls": 0,
+  "prompt_sha256": {
+    "ideation": "118ff02be9927e6efe916f0290ef871b7828a396fcb3308a8081b2d158922cbc",
+    "validation": "5467e22d676ebc5e263efd1812b53499b166ec396be86a8f05aab7428327437d"
+  },
+  "resource_allowlist_count": 3,
+  "dto_schema_sha256": "8f98ed5f4033df018ba11eac79d1379d5ece212890a444c8daed24e12af0061c",
+  "structured_outputs": "not_enabled_alias_support_unverified"
+}
