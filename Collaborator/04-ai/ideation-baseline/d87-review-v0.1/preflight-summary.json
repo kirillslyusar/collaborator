@@ -1,0 +1,91 @@
+{
+  "status": "OFFLINE_PREPARED_PROVIDER_BLOCKED",
+  "source_blobs": {
+    "handoff.json": "6ba7b3ca7bb0d2e6ec95c68a847e16e298ebb0f5",
+    "rank.json": "247b6ef4e9c2079da8d302ed48b2f55c289ad9d8",
+    "admission.json": "9637af2eb8d33e47940c44c0d154244e04969b29",
+    "overlay.json": "da9cbb1d9d79456bf3000e2fb7d7f226740a03a8",
+    "attributes.csv": "bba37e969e3fb704508c6a328018c6d55c341488",
+    "evidence.csv": "33d24dae0f7b3fdb9f93df47194815ca0aeeca44",
+    "projects.csv": "2f4de8d7485bf831e958f85fcf1bfd0982b501b8",
+    "request.json": "8fc57e47145335a6f971407f5a945c51bc9c93c8",
+    "response.json": "82878afe5161d821f990f6231b7cf8bd0325ed8f"
+  },
+  "contract_prior_valid": true,
+  "external_calls": 0,
+  "preflights": [
+    {
+      "project_id": "COL-0472",
+      "project_name": "Центр современной культуры Смена",
+      "strict_claims": [
+        "COL-0012-A01",
+        "COL-0012-A03",
+        "COL-0012-A06",
+        "COL-0012-A08",
+        "COL-0472-A07",
+        "COL-0472-A11"
+      ],
+      "candidate_in_real_prior": false,
+      "legacy_fact_refs": [],
+      "preflight": {
+        "exploration": "BLOCKED_MATCHING_SCOPE",
+        "intent_based": "BLOCKED_MATCHING_SCOPE"
+      },
+      "packet_tiers": {
+        "strict": 6,
+        "documented": 14
+      },
+      "excluded_count": 0,
+      "packet_bytes": 26207
+    },
+    {
+      "project_id": "COL-0001",
+      "project_name": "Dixon Cosmetics",
+      "strict_claims": [
+        "COL-0001-A04",
+        "COL-0012-A01",
+        "COL-0012-A03",
+        "COL-0012-A06",
+        "COL-0012-A08"
+      ],
+      "candidate_in_real_prior": true,
+      "legacy_fact_refs": [
+        "COL-0001-A04",
+        "COL-0012-A01"
+      ],
+      "preflight": {
+        "exploration": "PREFLIGHT_OK",
+        "intent_based": "NEEDS_DECLARED_INTENTS"
+      },
+      "packet_tiers": {
+        "documented": 11,
+        "strict": 5
+      },
+      "excluded_count": 0,
+      "packet_bytes": 24273
+    },
+    {
+      "project_id": "COL-0005",
+      "project_name": "Unicorns Out",
+      "strict_claims": [
+        "COL-0005-A03",
+        "COL-0012-A01",
+        "COL-0012-A03",
+        "COL-0012-A06",
+        "COL-0012-A08"
+      ],
+      "candidate_in_real_prior": false,
+      "legacy_fact_refs": [],
+      "preflight": {
+        "exploration": "BLOCKED_MATCHING_SCOPE",
+        "intent_based": "BLOCKED_MATCHING_SCOPE"
+      },
+      "packet_tiers": {
+        "documented": 12,
+        "strict": 5
+      },
+      "excluded_count": 1,
+      "packet_bytes": 25634
+    }
+  ]
+}
