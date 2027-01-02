@@ -44,3 +44,7 @@
 - `request.json` ← `Collaborator/04-ai/matching-baseline/v0.1.0/reports/mb06-pure-sense-2026-12-20/request.json` (`8fc57e47145335a6f971407f5a945c51bc9c93c8`)
 - `response.json` ← `Collaborator/04-ai/matching-baseline/v0.1.0/reports/mb06-pure-sense-2026-12-20/output/response.json` (`82878afe5161d821f990f6231b7cf8bd0325ed8f`)
 Запуск `python prepare_review.py --inputs /path/to/scratch --runner-dir /path/to/repo/Collaborator/04-ai/ideation-baseline/v0.1.0 --output /path/to/prepared.json`. Скрипт использует неизменный runner и contract. Full result разделён на summary и 3 JSON packets. Следующий gate: согласование варианта A/B и бюджета/условий, затем offline implementation; фактический запуск только после готовности.
+
+
+## D88 AGREED — implementation
+[Локальный runbook](live-runbook.md) · [preflight](preflight-d88.json) · [live adapter](live_review.py) · [тесты](test_live_review.py). Адаптер реализован и offline проверен, платный прогон ещё не запущен. Предложение выше сохранено как исторический контекст; D88 разрешил новый ограниченный эксперимент.
