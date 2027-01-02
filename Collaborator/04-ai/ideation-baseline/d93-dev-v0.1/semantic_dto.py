@@ -159,18 +159,18 @@ class GuardedIdea:
     def dto(self):
         return guards.strict_json(self.dto_json)
 
-def assemble_ideation(raw, ctx):
+def assemble_ideation(raw, ctx, *, concept_size_limit=guards.MAX_CONCEPT_BYTES):
     dto = _parse("ideation", raw)
-    body = legacy.assemble("ideation", _normalize("ideation", dto, ctx), ctx.scope)
+    body = legacy.assemble("ideation", _normalize("ideation", dto, ctx), ctx.scope, concept_size_limit=concept_size_limit)
     if body["status"] == "ok":
         for c in body["result"]["concepts"]:
             c["concept_id"] = "D93-COL-0012-" + ctx.partner + "-01"
-    guards.verify_body("ideation", body, ctx.scope)
+    guards.verify_body("ideation", body, ctx.scope, concept_size_limit=concept_size_limit)
     return GuardedIdea(ctx.digest, guards.canonical(dto), guards.canonical(body))
 
-def validation_view(ctx, idea):
+def validation_view(ctx, idea, *, concept_size_limit=guards.MAX_CONCEPT_BYTES):
     guards.require(idea.context_digest == ctx.digest, "CONTEXT_MISMATCH")
-    checked = assemble_ideation(idea.dto_json, ctx)
+    checked = assemble_ideation(idea.dto_json, ctx, concept_size_limit=concept_size_limit)
     guards.require(checked.body_json == idea.body_json, "IDEATION_CHAIN_MISMATCH")
     guards.require(idea.body["status"] == "ok" and len(idea.body["result"]["concepts"]) == 1
                    and not guards.critical("ideation", idea.body), "VALIDATION_INPUT")
@@ -178,8 +178,8 @@ def validation_view(ctx, idea):
     # material status. No new research or invented attribution.
     return {**ctx.view, "idea": idea.dto["result"], "ideation_issues": idea.dto["issues"]}
 
-def assemble_validation(raw, ctx, idea):
-    validation_view(ctx, idea)  # Verify exact chain before interpreting output.
+def assemble_validation(raw, ctx, idea, *, concept_size_limit=guards.MAX_CONCEPT_BYTES):
+    validation_view(ctx, idea, concept_size_limit=concept_size_limit)  # Verify exact chain before interpreting output.
     dto = _parse("validation", raw)
     concept = idea.body["result"]["concepts"][0]
     body = legacy.assemble("validation", _normalize("validation", dto, ctx), ctx.scope, concept)

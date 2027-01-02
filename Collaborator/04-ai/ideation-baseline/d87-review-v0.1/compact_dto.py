@@ -73,7 +73,7 @@ def assert_schema(validator,value,code):
     issues=schema_diagnostics(validator,value)
     if issues:raise SchemaRejected(code,issues)
 
-def assemble(stage,dto,scope,concept=None):
+def assemble(stage,dto,scope,concept=None,*,concept_size_limit=old.MAX_CONCEPT_BYTES):
     assert_schema(VALIDATORS[stage],dto,"DTO_SCHEMA")
     attrs=old.index(scope["research_attributes"],"attribute_id")
     decl=old.index(scope["synthetic_declarations"],"ref_id")
@@ -132,5 +132,5 @@ def assemble(stage,dto,scope,concept=None):
         result={"concept_id":concept["concept_id"],"verdict":r["verdict"],"findings":findings,"basis":b}
     body={"status":status,"result":result,"evidence":sorted(evidence),"assumptions":assumptions,"warnings":warnings,"errors":errors}
     assert_schema(old.VALIDATORS[stage],body,"OUTPUT_SCHEMA")
-    old.verify_body(stage,body,scope,concept)
+    old.verify_body(stage,body,scope,concept,concept_size_limit=concept_size_limit)
     return body

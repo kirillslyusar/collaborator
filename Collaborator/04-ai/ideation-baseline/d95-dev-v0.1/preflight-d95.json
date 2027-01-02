@@ -1,0 +1,69 @@
+{
+  "status": "PREFLIGHT_OK_NOT_AUTHORIZED",
+  "dataset": "D95_HYBRID_DEV_ONLY_NOT_AI02",
+  "model": "qwen4-35b-a3b",
+  "model_version": "alias-unpinned",
+  "max_attempts": 6,
+  "max_output_tokens": 6000,
+  "max_wire_bytes": 40000,
+  "max_assembled_body_bytes": 24000,
+  "concept_limit_policy": "enclosing body cap; actual Validation wire cap",
+  "pair_format_codes": [
+    "DTO_SCHEMA",
+    "DTO_SIZE",
+    "OUTPUT_KEYS_OR_SIZE",
+    "OUTPUT_MALFORMED_JSON",
+    "OUTPUT_NOT_OBJECT",
+    "OUTPUT_SCHEMA",
+    "OUTPUT_SIZE"
+  ],
+  "input_token_estimation": "wire_bytes + 1024; heuristic, not provider-verified cap",
+  "budget_target_rub": "50",
+  "prior_d88_d94_usage_estimate_rub": "7.7411",
+  "sum_local_worst_estimate_rub": "35.4144",
+  "combined_local_worst_estimate_rub": "43.1555",
+  "tariff_assumption_rub_per_1000": {
+    "input": "0.10",
+    "output": "0.30"
+  },
+  "account_tariff_verified": false,
+  "provider_hard_cap": false,
+  "actual_billing_rub": null,
+  "external_calls": 0,
+  "structured_outputs": "not_enabled_alias_support_unverified",
+  "dto_schema_sha256": "2487f78b2a2ccf3c0e825a7b0eb75f7f0e9549ff006e8609a7356c6631456505",
+  "prompt_sha256": {
+    "ideation": "2b9fe4dde5ce5a6debfa6ab8357a8895ee882254387bf331dfb4fd8085fb7338",
+    "validation": "39c83ba7a3433c44157ae1d8d608170ed6e096d2a2b237405c115f2f19d5d541"
+  },
+  "pairs": [
+    {
+      "project_id": "COL-0442",
+      "context_sha256": "9a6e53e220760c42af043531dea92808f9b983665000660ee17e7761262bbeba",
+      "ideation_wire_bytes": 16615,
+      "mock_validation_wire_bytes": 17175,
+      "ideation_reserve_rub": "3.5639",
+      "mock_validation_reserve_rub": "3.6199",
+      "validation_wire_hard_local_cap_bytes": 40000
+    },
+    {
+      "project_id": "COL-0472",
+      "context_sha256": "bb1d50eaa3472c5bdd87ba6f3208270ebf24f34ddcbd3fbbf7d7bdbe7300463e",
+      "ideation_wire_bytes": 21429,
+      "mock_validation_wire_bytes": 21989,
+      "ideation_reserve_rub": "4.0453",
+      "mock_validation_reserve_rub": "4.1013",
+      "validation_wire_hard_local_cap_bytes": 40000
+    },
+    {
+      "project_id": "COL-0787",
+      "context_sha256": "fecad67bd2f737bf6c5b68eddf3a7bc7c6094510bd55b24023d3720c44fa81b1",
+      "ideation_wire_bytes": 17727,
+      "mock_validation_wire_bytes": 18287,
+      "ideation_reserve_rub": "3.6751",
+      "mock_validation_reserve_rub": "3.7311",
+      "validation_wire_hard_local_cap_bytes": 40000
+    }
+  ],
+  "real_generation_allowed": false
+}

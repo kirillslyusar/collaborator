@@ -106,7 +106,7 @@ def body_validator(stage):
     return Draft202012Validator(response,registry=registry)
 VALIDATORS={k:body_validator(k) for k in ("ideation","validation")}
 
-def verify_body(stage,body,scope,concept=None):
+def verify_body(stage,body,scope,concept=None,*,concept_size_limit=MAX_CONCEPT_BYTES):
     require(isinstance(body,dict) and set(body)==BODY and jsonbytes(body)<=MAX_OUTPUT_BYTES,"OUTPUT_KEYS_OR_SIZE")
     require(VALIDATORS[stage].is_valid(body),"OUTPUT_SCHEMA")
     attrs=index(scope["research_attributes"],"attribute_id")
@@ -130,7 +130,8 @@ def verify_body(stage,body,scope,concept=None):
         cs=body["result"]["concepts"];index(cs,"concept_id")
         require(len({c["title"].casefold().strip() for c in cs})==len(cs) and len({c["description"].casefold().strip() for c in cs})==len(cs),"DUPLICATE_CONCEPT")
         for c in cs:
-            require(jsonbytes(c)<=MAX_CONCEPT_BYTES,"CONCEPT_SIZE")
+            require(concept_size_limit in (MAX_CONCEPT_BYTES, MAX_OUTPUT_BYTES),"CONCEPT_SIZE_POLICY")
+            require(jsonbytes(c)<=concept_size_limit,"CONCEPT_SIZE")
             require(set(c["participant_ids"])==pids and all({x["project_id"] for x in c[k]}==pids for k in ("benefits","contributions")),"CONCEPT_SCOPE")
             require(c["basis"]["hypotheses"] and c["basis"]["unknowns"],"HYPOTHESES_AND_UNKNOWNS")
             basis(c["basis"],True)
