@@ -23,11 +23,11 @@ Push-Location Collaborator/04-ai/ideation-baseline/d95-dev-v0.1
 Pop-Location
 ```
 
-## Live protocol — AGREED, pending owner local execution
+## Live protocol — AGREED, executed / consumed
 
-Frozen [preflight](preflight-d95.json), Pure Sense × FUTURO, Смена, Барн in that order, rank 97.95918 each, experimental hybrid-dev only. Up to 3 Ideation + 3 Validation (if guarded), one-shot new lease `d95-top3-review-v01`, no retries. Same Qwen4, public research context transfer explicitly authorized for this run. Usage estimate D88–D94 7.7411 ₽; worst new estimate 35.4144 ₽; combined 43.1555 ₽, agreed combined target 50 ₽. Historical RUB rate assumption input 0.10/output 0.30 per 1,000 tokens, local confirmation required; estimate is not actual billing or provider hard cap. LIVE_APPROVED=true only with the [pinned authorization](authorization-d95.json); both CLI and inner runner enforce it. No live invocation executed in this workspace; owner runs locally exactly once. No real AI-02 readiness and no automatic export. Product owner reviews eligible dev concepts and validation findings before transfer to Matching Evaluation. MS-04 REVIEW; MS-05 not started; AI-04 REVIEW.
+Frozen [preflight](preflight-d95.json), Pure Sense × FUTURO, Смена, Барн in that order, rank 97.95918 each, experimental hybrid-dev only. Up to 3 Ideation + 3 Validation (if guarded), one-shot new lease `d95-top3-review-v01`, no retries. Same Qwen4, public research context transfer explicitly authorized for this run. Usage estimate D88–D94 7.7411 ₽; worst new estimate 35.4144 ₽; combined 43.1555 ₽, agreed combined target 50 ₽. Historical RUB rate assumption input 0.10/output 0.30 per 1,000 tokens, local confirmation required; estimate is not actual billing or provider hard cap. LIVE_APPROVED=true only with the [pinned authorization](authorization-d95.json); both CLI and inner runner enforce it. Owner executed locally once: [live result](live-result-d95-2027-01-02.md), lease consumed, do not run again. No live invocation executed by this workspace. No real AI-02 readiness and no automatic export. Product owner reviews eligible dev concepts and validation findings before transfer to Matching Evaluation. MS-04 REVIEW; MS-05 not started; AI-04 REVIEW.
 
-## One-shot Windows execution
+## Historical one-shot Windows execution (consumed — do not run again)
 
 From the repository root, use existing .venv and existing private environment variables (never paste keys into chat):
 

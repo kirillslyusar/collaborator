@@ -21,7 +21,7 @@
 
 Критерии завершения — существующие Issues и приёмка владельцем. Решения Q16, Q03, Q17 — в соответствующих задачах. Артефакты: схемы, offline baseline, примеры, тесты и отчёт Evals. Использовать текущие Stage 3 данные с ограничениями D52. Offline качество не доказывает спрос. Не расширять спринт синтетическими датасетами, онбордингом, инфраструктурой Evals или production runtime.
 
-**Текущий checkpoint D95 (02.01.2027):** [offline реализация](../04-ai/ideation-baseline/d95-dev-v0.1/README.md) 333/333 тестов, 0 новых платных вызовов. Live протокол и бюджет TOP-3 согласованы, следующий шаг — однократная локальная генерация и Validation, продуктовая приёмка и перенос подходящих результатов в Matching Evaluation. MS-04 REVIEW, MS-05 не начат, #4/#8 open. Не повторять D88–D94. AI-05 после приёмки, scope unchanged.
+**Текущий checkpoint D95 (02.01.2027):** [offline реализация](../04-ai/ideation-baseline/d95-dev-v0.1/README.md) 333/333 тестов, 0 новых платных вызовов. [Live D95](../04-ai/ideation-baseline/d95-dev-v0.1/live-result-d95-2027-01-02.md) выполнен: 3 Ideation OK, 2 Validation revise, 1 технический отказ, 0 pass; 7.6039 ₽ estimate. Следующий шаг — продуктовый review двух revise drafts и перенос подходящих результатов с явным verdict в Matching Evaluation. MS-04 REVIEW, MS-05 не принят, #4/#8 open. Не повторять D88–D95. AI-05 после приёмки, scope unchanged.
 
 ## Ближайший рабочий спринт — завершение Sprint 1 (D81, AGREED 30.12.2026)
 
