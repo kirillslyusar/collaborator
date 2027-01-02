@@ -1,0 +1,961 @@
+{
+  "schema_version": "ms02-dev/v0.1",
+  "decision": "D85",
+  "purpose": "dev",
+  "dataset_mode": "hybrid",
+  "base_request": "../v0.1.0/reports/mb06-pure-sense-2026-12-20/request.json",
+  "base_blob_sha": "8fc57e47145335a6f971407f5a945c51bc9c93c8",
+  "prior_overlay": "../v0.1.0/reports/d74-hybrid-dev-v0.1/intent_only-overlay.json",
+  "status": "HYPOTHESIS",
+  "requester_id": "COL-0012",
+  "synthetic_constraint": {
+    "kind": "direct_competitors",
+    "hard": true,
+    "origin": "synthetic",
+    "source_refs": [
+      "CON-001",
+      "CON-004",
+      "CON-007"
+    ],
+    "state_on_real_pairs": "unknown"
+  },
+  "projects": [
+    {
+      "project_id": "COL-0003",
+      "project_name": "Самосвет",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "awareness",
+          "label_ru": "Узнаваемость",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_campaign",
+          "label_ru": "Совместная кампания",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "cross_promotion",
+          "label_ru": "Кросс-промо",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0005",
+      "project_name": "Unicorns Out",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "creative_development",
+          "label_ru": "Творческое развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "limited_collection",
+          "label_ru": "Лимитированная коллекция",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_product",
+          "label_ru": "Совместный продукт",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0010",
+      "project_name": "Bro Cosmetics",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_markets",
+          "label_ru": "Выход на новые рынки",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "cross_selling",
+          "label_ru": "Кросс-продажи",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_campaign",
+          "label_ru": "Совместная кампания",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0012",
+      "project_name": "Pure Sense",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-001",
+            "DEC-035",
+            "DEC-071"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-002",
+            "DEC-036",
+            "DEC-072"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-003",
+            "DEC-037",
+            "DEC-073"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_campaign",
+          "label_ru": "Совместная кампания",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-004",
+            "DEC-038",
+            "DEC-074"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_service",
+          "label_ru": "Совместная услуга",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-008",
+            "DEC-040",
+            "DEC-076"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_event",
+          "label_ru": "Совместное мероприятие",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-009",
+            "DEC-041",
+            "DEC-077"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "presentation",
+          "label_ru": "Презентация",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-010",
+            "DEC-042",
+            "DEC-078"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0013",
+      "project_name": "Botanic Garden",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "distribution_channels",
+          "label_ru": "Новые каналы сбыта",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_distribution",
+          "label_ru": "Совместная дистрибуция",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0001",
+      "project_name": "Dixon Cosmetics",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "awareness",
+          "label_ru": "Узнаваемость",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "cross_promotion",
+          "label_ru": "Кросс-промо",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0004",
+      "project_name": "La Corvette",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "cultural_education",
+          "label_ru": "Культурное и образовательное развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "workshop",
+          "label_ru": "Мастер-класс",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0007",
+      "project_name": "I trust nature",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "awareness",
+          "label_ru": "Узнаваемость",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_campaign",
+          "label_ru": "Совместная кампания",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0008",
+      "project_name": "Beauty Minimalist",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "positioning",
+          "label_ru": "Усиление позиционирования",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "photo_video",
+          "label_ru": "Фото- и видеоконтент",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "cross_promotion",
+          "label_ru": "Кросс-промо",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0018",
+      "project_name": "Viamore",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-006"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_product_service",
+          "label_ru": "Новый продукт или услуга",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-013"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-007"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_service",
+          "label_ru": "Совместная услуга",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-014"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0019",
+      "project_name": "Fiancé",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "limited_collection",
+          "label_ru": "Лимитированная коллекция",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0006",
+      "project_name": "НЕЗРИМАЯ ОПОРА (бывш. UNNA parfum)",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-081"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "awareness",
+          "label_ru": "Узнаваемость",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-082"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "cross_promotion",
+          "label_ru": "Кросс-промо",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-083"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0011",
+      "project_name": "22|11 Cosmetics",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "new_product_service",
+          "label_ru": "Новый продукт или услуга",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_product",
+          "label_ru": "Совместный продукт",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0440",
+      "project_name": "ПиранезиЛаб",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "creative_development",
+          "label_ru": "Творческое развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "limited_collection",
+          "label_ru": "Лимитированная коллекция",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "art_project",
+          "label_ru": "Арт-проект",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0442",
+      "project_name": "FUTURO",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "community",
+          "label_ru": "Развитие сообщества",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "cultural_education",
+          "label_ru": "Культурное и образовательное развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "exhibition",
+          "label_ru": "Выставка",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_event",
+          "label_ru": "Совместное мероприятие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0472",
+      "project_name": "Центр современной культуры Смена",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "community",
+          "label_ru": "Развитие сообщества",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-045"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-046"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_event",
+          "label_ru": "Совместное мероприятие",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-047"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "presentation",
+          "label_ru": "Презентация",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-048"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_campaign",
+          "label_ru": "Совместная кампания",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-049"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0786",
+      "project_name": "Community print",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "creative_development",
+          "label_ru": "Творческое развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "limited_collection",
+          "label_ru": "Лимитированная коллекция",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "design_project",
+          "label_ru": "Дизайн-проект",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0787",
+      "project_name": "Барн",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "community",
+          "label_ru": "Развитие сообщества",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_event",
+          "label_ru": "Совместное мероприятие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "exhibition",
+          "label_ru": "Выставка",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    },
+    {
+      "project_id": "COL-0788",
+      "project_name": "Девятнадцать",
+      "origin": "synthetic",
+      "declarations": [
+        {
+          "kind": "goal",
+          "code": "creative_development",
+          "label_ru": "Творческое развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "cultural_education",
+          "label_ru": "Культурное и образовательное развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "art_project",
+          "label_ru": "Арт-проект",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "exhibition",
+          "label_ru": "Выставка",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ]
+    }
+  ]
+}
