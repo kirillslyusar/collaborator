@@ -1,0 +1,306 @@
+"""D94 prepared bounded TOP-3 dev review. Live CLI locked pending owner authorization."""
+import argparse
+from decimal import Decimal
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+from time import monotonic
+from uuid import uuid4
+
+ROOT = Path(__file__).resolve().parent
+D93 = ROOT.parent / "d93-dev-v0.1"
+sys.path.insert(0, str(D93))
+import semantic_dto as d
+from prepare_top_k import guards as g, TOP3
+import live_review_v02 as provider
+import offline_review as mock
+
+MODEL = g.MODEL
+LABEL = "D94_HYBRID_DEV_ONLY_NOT_AI02"
+MAX_ATTEMPTS = 6
+MAX_OUTPUT_TOKENS = 6000
+MAX_WIRE_BYTES = 40000
+PRIOR = Decimal("6.5629")  # D88-D91 usage estimates, not invoiced billing.
+BUDGET = Decimal("50")  # PROPOSED combined target, not a provider hard cap.
+LEDGER = Path.home() / ".collaborator" / "d94-top3-review-v01"
+LIVE_APPROVED = False  # Owner accepted D93 and preparation ONLY. No paid authorization.
+EXPECTED_SCHEMA = "2487f78b2a2ccf3c0e825a7b0eb75f7f0e9549ff006e8609a7356c6631456505"
+PROMPT_DIGESTS = {
+    "ideation":"4309220b9696363da08c5719b7096efc79f96053d95cf2bdeb2ad54413999eb0",
+    "validation":"7a7396d9d433634ae1d1a9f1dabe7fb6d20b31f8084e9db39dfd8992b8c3f98d",
+}
+CONTEXT_DIGESTS = {
+    "COL-0442":"9a6e53e220760c42af043531dea92808f9b983665000660ee17e7761262bbeba",
+    "COL-0472":"bb1d50eaa3472c5bdd87ba6f3208270ebf24f34ddcbd3fbbf7d7bdbe7300463e",
+    "COL-0787":"fecad67bd2f737bf6c5b68eddf3a7bc7c6094510bd55b24023d3720c44fa81b1",
+}
+
+def prompts():
+    return {s: (D93 / (s + "-v0.1.md")).read_text(encoding="utf-8") for s in PROMPT_DIGESTS}
+
+def wire_payload(stage, ctx, ps, folder, idea=None):
+    if stage == "ideation":
+        g.require(idea is None, "IDEATION_PRIOR")
+        view = ctx.view
+    else:
+        g.require(stage == "validation" and idea is not None, "STAGE")
+        view = d.validation_view(ctx, idea)
+    # Preserve the real-generation block while allowing a separately authorized
+    # research-only generation. Same projection for both stages.
+    g.require(view.pop("generation_allowed") is False, "REAL_GENERATION_BLOCK")
+    view.update(dataset=LABEL, execution_mode="hybrid_dev_review", real_generation_allowed=False)
+    return {**g.request_payload(MODEL, folder, ps[stage], g.canonical(view)),
+            "max_output_tokens": MAX_OUTPUT_TOKENS}
+
+def projected(wire):
+    g.require(g.jsonbytes(wire) <= MAX_WIRE_BYTES, "WIRE_SIZE")
+    return MODEL.cost(g.estimate(wire), MAX_OUTPUT_TOKENS)
+
+def prepare():
+    selection, contexts = d.load_contexts()
+    ps = prompts()
+    g.require(tuple(c.partner for c in contexts) == TOP3 and
+              {c.partner:c.digest for c in contexts} == CONTEXT_DIGESTS, "CONTEXT_HASH")
+    g.require({s:g.digest(v) for s,v in ps.items()} == PROMPT_DIGESTS, "PROMPT_HASH")
+    g.require(d.SCHEMA_DIGEST == EXPECTED_SCHEMA and
+              g.read_json(D93/"semantic-dto-v0.1.json") == d.SCHEMAS, "DTO_SCHEMA_HASH")
+    g.require(MODEL.model_id == "qwen4-35b-a3b" and MODEL.input_rate == Decimal("0.10")
+              and MODEL.output_rate == Decimal("0.30"), "MODEL_CONFIG")
+    g.require(selection["actual_generation_allowed"] is False and
+              all(not row["generation_allowed"] for row in selection["selected"]), "REAL_SCOPE")
+    worst = MODEL.cost(MAX_WIRE_BYTES+1024,MAX_OUTPUT_TOKENS)*MAX_ATTEMPTS
+    g.require(PRIOR+worst <= BUDGET, "PLAN_BUDGET")
+    pairs = []
+    for ctx in contexts:
+        # Frozen scoped request. Validation size depends on actual model concept;
+        # replay only illustrates typical wire size. Per-call hard local byte cap
+        # and conservative total reservation apply irrespective of that estimate.
+        i = wire_payload("ideation",ctx,ps,"X"*128)
+        mi = d.assemble_ideation(g.canonical(mock.mock_idea(ctx)),ctx)
+        v = wire_payload("validation",ctx,ps,"X"*128,mi)
+        pairs.append({"project_id":ctx.partner,"context_sha256":ctx.digest,
+                      "ideation_wire_bytes":g.jsonbytes(i),
+                      "mock_validation_wire_bytes":g.jsonbytes(v),
+                      "ideation_reserve_rub":str(projected(i)),
+                      "mock_validation_reserve_rub":str(projected(v)),
+                      "validation_wire_hard_local_cap_bytes":MAX_WIRE_BYTES})
+    pre = {"status":"PREFLIGHT_OK_NOT_AUTHORIZED","dataset":LABEL,"model":MODEL.model_id,
+           "model_version":"alias-unpinned","max_attempts":MAX_ATTEMPTS,
+           "max_output_tokens":MAX_OUTPUT_TOKENS,"max_wire_bytes":MAX_WIRE_BYTES,
+           "input_token_estimation":"wire_bytes + 1024; heuristic, not provider-verified cap",
+           "budget_target_rub":str(BUDGET),"prior_d88_d91_usage_estimate_rub":str(PRIOR),
+           "sum_local_worst_estimate_rub":str(worst),"combined_local_worst_estimate_rub":str(PRIOR+worst),
+           "tariff_assumption_rub_per_1000":{"input":str(MODEL.input_rate),"output":str(MODEL.output_rate)},
+           "account_tariff_verified":False,"provider_hard_cap":False,"actual_billing_rub":None,
+           "external_calls":0,"structured_outputs":"not_enabled_alias_support_unverified",
+           "dto_schema_sha256":d.SCHEMA_DIGEST,"prompt_sha256":PROMPT_DIGESTS,
+           "pairs":pairs,"real_generation_allowed":False}
+    return pre, contexts, ps
+
+def quarantine_path(output, n):
+    return output.with_name(output.stem + f"-{n:02d}-unvalidated-draft.json")
+
+def _secret_values():
+    return tuple(v for v in (os.environ.get("YANDEX_API_KEY",""),os.environ.get("YANDEX_FOLDER_ID","")) if v)
+
+def _contains_secret(obj, folder):
+    # Check decoded semantic content, not raw JSON escapes or transport metadata.
+    secrets = set(_secret_values()) | {folder}
+    def walk(value):
+        if isinstance(value, str):
+            return any(v and v in value for v in secrets)
+        if isinstance(value, dict):
+            return any(walk(k) or walk(v) for k,v in value.items())
+        if isinstance(value, list):
+            return any(walk(v) for v in value)
+        return False
+    return walk(obj)
+
+def _quarantine(dto, rec, output, folder, mock_transport):
+    # Only schema-valid guard-rejected ideation title/description, never accepted.
+    if dto is None or not d.VALIDATORS["ideation"].is_valid(dto) or dto["status"] != "ok" or dto["result"] is None:
+        return
+    try:
+        r = dto["result"]
+        text = {"title":r["title"],"description":r["description"]}
+        if _contains_secret(dto, folder) or len(text["title"].encode("utf-8")) > 512 or len(text["description"].encode("utf-8")) > 4000:
+            return
+        g.write_new(quarantine_path(output,rec["attempt"]),
+                    {"dataset":LABEL,"decision":"D94","status":"UNVALIDATED_REJECTED_DRAFT",
+                     "execution_mode":"mock_transport" if mock_transport else "hybrid_dev_live",
+                     "run_id":rec["run_id"],"project_id":rec["project_id"],
+                     "reason_code":rec["error"],"business_text":text,
+                     "not_validated":True,"not_for_matching_or_publication":True})
+        rec["quarantine_status"]="SAVED_LOCAL_UNVALIDATED_DRAFT"
+    except (OSError, ValueError, UnicodeError):
+        rec["quarantine_status"]="QUARANTINE_IO_OR_FORMAT_ERROR"
+
+def _attempt(stage,ctx,idea,ps,folder,ledger,output,report,send,mock_transport):
+    wire = wire_payload(stage,ctx,ps,folder,idea)
+    reserve = projected(wire)
+    observed = Decimal(report["observed_usage_estimate_rub"])
+    n = len(report["attempts"])+1
+    g.require(n<=MAX_ATTEMPTS and PRIOR+observed+reserve<=BUDGET,"BUDGET_OR_ATTEMPT_LIMIT")
+    rec = {"attempt":n,"run_id":str(uuid4()),"project_id":ctx.partner,"component":stage,
+           "context_sha256":ctx.digest,"input_sha256":g.digest(wire["input"]),
+           "prompt_sha256":g.digest(ps[stage]),"dto_schema_sha256":d.SCHEMA_DIGEST,
+           "status":"RESERVED","estimated_input_tokens":g.estimate(wire),
+           "reserved_estimate_rub":str(reserve),"input_tokens":None,"output_tokens":None,
+           "cost_rub":None,"cost_basis":"mock usage estimate" if mock_transport else "uncached usage estimate, not billing",
+           "provider_status":None,"incomplete_reason":None,"reasoning_tokens":None,
+           "error_category":None,"schema_diagnostics":[],"quarantine_status":None,
+           "output":None,"error":None}
+    g.write_new(ledger/f"{n:02d}-reserved.json",{k:v for k,v in rec.items() if k!="output"})
+    report["attempts"].append(rec)
+    g.atomic_report(output,report)
+    start=monotonic()
+    category="transport"
+    dto=None
+    guarded=None
+    try:
+        raw=send(wire)
+        category="provider_parse"
+        obj=provider.decode(raw,"PROVIDER")
+        diag=provider.diagnostic(obj)
+        rec.update(diag)
+        category="usage"
+        usage=obj.get("usage")
+        g.require(isinstance(usage,dict),"UNKNOWN_USAGE")
+        i,o=usage.get("input_tokens"),usage.get("output_tokens")
+        g.require(type(i) is int and i>=0 and type(o) is int and o>=0,"UNKNOWN_USAGE")
+        cost=MODEL.cost(i,o)
+        rec.update(input_tokens=i,output_tokens=o,cost_rub=str(cost))
+        report["observed_usage_estimate_rub"]=str(observed+cost)
+        report["combined_usage_estimate_rub"]=str(PRIOR+observed+cost)
+        g.require(i<=g.estimate(wire) and o<=MAX_OUTPUT_TOKENS and cost<=reserve
+                  and PRIOR+observed+cost<=BUDGET,"USAGE_OVER_ESTIMATE")
+        category="output_parse"
+        dto=provider.output_body(obj,diag)
+        g.require(not _contains_secret(dto,folder),"SECRET_IN_OUTPUT")
+        category="schema_or_guard"
+        if stage=="ideation":
+            guarded=d.assemble_ideation(g.canonical(dto),ctx)
+            body=guarded.body
+        else:
+            body=d.assemble_validation(g.canonical(dto),ctx,idea)
+        rec["output"]=body
+        rec["status"]="OK" if body["status"]=="ok" else body["status"].upper()
+        category="model_result"
+        g.require(not g.critical(stage,body),"CRITICAL_FINDING")
+        g.require(body["status"]=="ok","MODEL_NON_OK")
+    except subprocess.TimeoutExpired:
+        rec.update(error="TIMEOUT",status="STOPPED",error_category="transport")
+    except d.legacy.SchemaRejected as exc:
+        rec.update(error=str(exc),status="STOPPED",error_category=category,schema_diagnostics=exc.details)
+    except g.Rejected as exc:
+        rec.update(error=str(exc),status="STOPPED",error_category=category)
+    except (Exception,KeyboardInterrupt) as exc:
+        rec.update(error="INTERRUPTED" if isinstance(exc,KeyboardInterrupt) else "UNEXPECTED_ERROR",
+                   status="STOPPED",error_category=category)
+    finally:
+        if rec["error"] and stage=="ideation" and category=="schema_or_guard":
+            _quarantine(dto,rec,output,folder,mock_transport)
+        rec["latency_ms"]=round((monotonic()-start)*1000,3)
+        if rec["cost_rub"] is None:
+            report["usage_estimate_complete"]=False
+        g.write_new(ledger/f"{n:02d}-result.json",{k:v for k,v in rec.items() if k!="output"})
+        g.atomic_report(output,report)
+    return rec,guarded
+
+def _run(folder,ledger,output,send,*,mock_transport):
+    # CLI plus inner gate: no real call or real lease before the explicit
+    # approval change. Tests use only temporary leases and mock transport.
+    g.require(mock_transport or LIVE_APPROVED,"D94_LIVE_NOT_AUTHORIZED")
+    pre,contexts,ps=prepare()
+    g.require(pre==g.read_json(ROOT/"preflight-d94.json"),"FROZEN_PREFLIGHT_MISMATCH")
+    g.require(not output.exists() and not output.with_name(output.name+".tmp").exists()
+              and not any(quarantine_path(output,n).exists() for n in range(1,MAX_ATTEMPTS+1)),"OUTPUT_EXISTS")
+    g.require(not output.resolve().is_relative_to(ROOT.parents[3]),"OUTPUT_IN_REPOSITORY")
+    # Validate folder shape locally before creating lease. No credentials stored.
+    g.request_payload(MODEL,folder,"preflight","{}")
+    ledger.parent.mkdir(parents=True,exist_ok=True)
+    ledger.mkdir(exist_ok=False)
+    report={"dataset":LABEL,"decision":"D94","execution_mode":"mock_transport" if mock_transport else "hybrid_dev_live",
+            "status":"RUNNING","model":MODEL.model_id,"model_version":"alias-unpinned",
+            "tariff_ref":g.TARIFF_REF,"preflight":pre,"run_id":str(uuid4()),
+            "observed_usage_estimate_rub":"0","prior_d88_d91_usage_estimate_rub":str(PRIOR),
+            "combined_usage_estimate_rub":str(PRIOR),"usage_estimate_complete":True,
+            "actual_billing_rub":None,"attempts":[],"pairs":[],"stop_reason":None}
+    g.write_new(ledger/"run-reserved.json",{"decision":"D94","execution_mode":report["execution_mode"],
+                "run_id":report["run_id"],"preflight":pre})
+    g.write_new(output,report)
+    try:
+        for ctx in contexts:
+            pair={"project_id":ctx.partner,"rank_score":ctx.view["matching_hypothesis"]["rank_score"],
+                  "context_sha256":ctx.digest,"ideation_attempt":None,"validation_attempt":None,
+                  "status":"PENDING","verified_proposal":False}
+            report["pairs"].append(pair)
+            try:
+                rec,idea=_attempt("ideation",ctx,None,ps,folder,ledger,output,report,send,mock_transport)
+                pair["ideation_attempt"]=rec["attempt"]
+                g.require(rec["error"] is None,rec["error"])
+                if not idea.body["result"]["concepts"]:
+                    pair["status"]="NO_IDEA"
+                    continue
+                rec,_=_attempt("validation",ctx,idea,ps,folder,ledger,output,report,send,mock_transport)
+                pair["validation_attempt"]=rec["attempt"]
+                g.require(rec["error"] is None,rec["error"])
+                pair["status"]="VALIDATED_DEV"
+                pair["verdict"]=rec["output"]["result"]["verdict"]
+                # Even a pass is dev review, not verified readiness or acceptance.
+            except (Exception,KeyboardInterrupt):
+                pair["status"]="STOPPED"
+                raise
+            finally:
+                g.atomic_report(output,report)
+        report["status"]="COMPLETED_MOCK_REVIEW" if mock_transport else "COMPLETED_DEV_REVIEW"
+    except g.Rejected as exc:
+        report.update(status="STOPPED",stop_reason=str(exc))
+    except KeyboardInterrupt:
+        report.update(status="STOPPED",stop_reason="INTERRUPTED")
+    except Exception:
+        report.update(status="STOPPED",stop_reason="LOCAL_IO_OR_RUNTIME_ERROR")
+    finally:
+        report["not_attempted"]=[c.partner for c in contexts if c.partner not in {x["project_id"] for x in report["pairs"]}]
+        report["external_attempts_reserved"]=0 if mock_transport else len(report["attempts"])
+        report["mock_attempts_reserved"]=len(report["attempts"]) if mock_transport else 0
+        g.atomic_report(output,report)
+        g.write_new(ledger/"run-result.json",{k:report[k] for k in ("run_id","status","stop_reason","observed_usage_estimate_rub","combined_usage_estimate_rub","usage_estimate_complete","external_attempts_reserved","mock_attempts_reserved")})
+    return report
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    mode=p.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--preflight",action="store_true")
+    mode.add_argument("--live",action="store_true")
+    p.add_argument("--confirm-rub-tariff",action="store_true")
+    p.add_argument("--accept-estimate-risk",action="store_true")
+    p.add_argument("--output",type=Path)
+    a=p.parse_args()
+    try:
+        if a.preflight:
+            pre,_,_=prepare()
+            g.require(pre==g.read_json(ROOT/"preflight-d94.json"),"FROZEN_PREFLIGHT_MISMATCH")
+            print(json.dumps(pre,ensure_ascii=False,indent=2))
+            return 0
+        g.require(LIVE_APPROVED,"D94_LIVE_NOT_AUTHORIZED")
+        g.require(a.confirm_rub_tariff and a.accept_estimate_risk,"CONFIRM_REQUIRED")
+        g.require(a.output is not None,"OUTPUT_REQUIRED")
+        folder=os.environ.get("YANDEX_FOLDER_ID","")
+        key=os.environ.get("YANDEX_API_KEY","")
+        g.require(bool(key.strip()) and bool(folder.strip()),"CREDENTIALS_MISSING")
+        report=_run(folder,LEDGER,a.output,g.transport,mock_transport=False)
+        print(json.dumps({k:report[k] for k in ("status","stop_reason","observed_usage_estimate_rub","combined_usage_estimate_rub","usage_estimate_complete","external_attempts_reserved")}))
+        return 0 if report["status"]=="COMPLETED_DEV_REVIEW" else 2
+    except g.Rejected as exc:
+        print("BLOCKED:",str(exc))
+    except FileExistsError:
+        print("BLOCKED: RUN_OR_OUTPUT_ALREADY_RESERVED")
+    except (OSError,ValueError,TypeError,KeyError):
+        print("BLOCKED: PREFLIGHT_OR_IO_ERROR")
+    return 2
+
+if __name__=="__main__":
+    raise SystemExit(main())

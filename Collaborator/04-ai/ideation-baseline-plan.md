@@ -47,3 +47,7 @@
 ## D93 — упрощение семантического контракта (AGREED, offline REVIEW)
 
 [Dev adapter и проверки](ideation-baseline/d93-dev-v0.1/README.md): D92 TOP-3, семантический DTO, закрытые aliases, Python assembly/guards, отдельная Validation; mock-only. D88–D91 STOPPED, live D93 и бюджет требуют отдельного согласования. AI-02 и baseline неизменны; #4 и MS-04 REVIEW.
+
+## D94 — подготовка real provider dev review (offline AGREED, live PROPOSED)
+
+[Runner, frozen preflight и протокол](ideation-baseline/d94-live-v0.1/README.md) готовы и проверены offline; владелец принял D93. Новый TOP-3 live gate заблокирован до согласования бюджета, риска, передачи данных и RUB тарифа. Старые leases не повторять.

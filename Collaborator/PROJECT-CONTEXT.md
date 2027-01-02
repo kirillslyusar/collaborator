@@ -48,6 +48,8 @@ AI-01 принят владельцем 18.12.2026 (D52): пилот из 19 п�
 
 **D93 (02.01.2027, AGREED / offline REVIEW):** [изолированный TOP-3 → Ideation → Validation adapter](04-ai/ideation-baseline/d93-dev-v0.1/README.md) реализован, 278/278 технических тестов, 6 mock stages, 0 внешних LLM calls. Новый semantic DTO с закрытыми короткими aliases, отдельная Validation и прежние guards; все три пары hybrid-dev, real AI-02 preflight blocked. Qwen4 unchanged; D88–D91 STOPPED, live D93 не разрешён. MS-04 REVIEW / MS-05 не начат; следующая отдельная приёмка и live-protocol, затем AI-05.
 
+**D94 (02.01.2027):** владелец принял offline D93 и согласовал подготовку D94. [Ограниченный live protocol](04-ai/ideation-baseline/d94-live-v0.1/README.md) подготовлен offline, 301/301 технических тестов; платный прогон PROPOSED/NOT AUTHORIZED, LIVE_APPROVED=false. Qwen4, TOP-3, ≤6 попыток без retry, новый lease, budget/transfer/account RUB/risk отдельно согласовать. MS-04 REVIEW, MS-05 не начат, AI-05 scope unchanged.
+
 ## AI Evaluation Framework (D51, AGREED)
 Общая методология Evals для исследовательских и продуктовых AI-компонентов, алгоритмов, интеграций и сквозных сценариев: спецификация поведения, заранее согласованный benchmark и критические ошибки, smoke/dev/holdout, версионирование и независимая оценка. Операционный QA и реальный продуктовый эффект оцениваются отдельно. [Единый контракт](04-ai/ai-evaluation.md). D51 — стратегическое требование, не расширение Sprint 1: AI-05 остаётся в текущем scope, инфраструктура и дополнительные выборки не запускаются.
 
