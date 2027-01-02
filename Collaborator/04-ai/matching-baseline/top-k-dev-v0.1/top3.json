@@ -1,0 +1,63 @@
+{
+  "dataset": "D92_HYBRID_DEV_ONLY_NOT_AI02",
+  "source_project_id": "COL-0012",
+  "rank_snapshot": "D87_expanded_exp_sensitivity",
+  "source_blob": "247b6ef4e9c2079da8d302ed48b2f55c289ad9d8",
+  "profiles_blob": "2f4de8d7485bf831e958f85fcf1bfd0982b501b8",
+  "k": 3,
+  "candidate_count": 18,
+  "ranked_candidate_count": 17,
+  "excluded": [
+    {
+      "project_id": "COL-0006",
+      "reason": "NO_NUMERIC_RANK"
+    }
+  ],
+  "selected": [
+    {
+      "project_id": "COL-0442",
+      "project_name": "FUTURO",
+      "source_rank": 1,
+      "rank_score": 97.95918367346938,
+      "rule_id": "REL-010",
+      "format_hypothesis": "joint_event",
+      "functional_a": 100,
+      "functional_b": 100,
+      "readiness": "unknown",
+      "confirmed_eligible": false,
+      "generation_allowed": false
+    },
+    {
+      "project_id": "COL-0472",
+      "project_name": "Центр современной культуры Смена",
+      "source_rank": 2,
+      "rank_score": 97.95918367346938,
+      "rule_id": "REL-010",
+      "format_hypothesis": "joint_event",
+      "functional_a": 100,
+      "functional_b": 100,
+      "readiness": "unknown",
+      "confirmed_eligible": false,
+      "generation_allowed": false
+    },
+    {
+      "project_id": "COL-0787",
+      "project_name": "Барн",
+      "source_rank": 3,
+      "rank_score": 97.95918367346938,
+      "rule_id": "REL-010",
+      "format_hypothesis": "joint_event",
+      "functional_a": 100,
+      "functional_b": 100,
+      "readiness": "unknown",
+      "confirmed_eligible": false,
+      "generation_allowed": false
+    }
+  ],
+  "not_selected_ranked_count": 14,
+  "confirmed_readiness_count": 0,
+  "external_llm_calls": 0,
+  "actual_generation_allowed": false,
+  "tie_policy": "exact_score_desc_then_stable_project_id",
+  "cutoff_tie": false
+}
