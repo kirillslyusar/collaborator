@@ -1,6 +1,8 @@
 # D88 — локальный Qwen4 product review (ID-06.1/06.2)
 
-02.01.2027 · AGREED D88 · implementation/preflight COMPLETED, live NOT RUN / REVIEW. Issue #4 и #8 OPEN. Существующий AI-02, baseline, реальные профили, прежний ledger D83 неизменны. Изолированный dev adapter, не AI-02 exchange. Никаких реальных предложений или side effects кроме согласованного LLM-вызова и локального отчёта.
+02.01.2027 · AGREED D88 · implementation/preflight COMPLETED, live STOPPED / REVIEW. Issue #4 и #8 OPEN. Существующий AI-02, baseline, реальные профили, прежний ledger D83 неизменны. Изолированный dev adapter, не AI-02 exchange. Никаких реальных предложений или side effects кроме согласованного LLM-вызова и локального отчёта.
+
+**STOPPED: первый live-вызов завершился PROVIDER_OR_OUTPUT_ERROR (1/9, 1,6962 ₽ по usage). [Отчёт](live-result-2027-01-02.md). Команды ниже исторические: не повторять D88, не удалять ledger. Новый прогон только после отдельного решения и offline исправлений.**
 
 ## Запуск (PowerShell, корень клона)
 ```powershell

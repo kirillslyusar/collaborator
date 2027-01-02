@@ -1,0 +1,18 @@
+# D88 — первый локальный live run: STOPPED
+
+02.01.2027 · ID-06.2 · Issue #4/#8. Source: owner-uploaded `collaborator-d88-review.json`, SHA-256 `1376f34e3919f99e98eff13ffc96cfeead78d6585c51bd6e30a1232387bb9375`. User-side usage report, actual account billing not verified. No new calls made during analysis.
+
+## Факты
+- Model `qwen4-35b-a3b`, alias-unpinned; one reserved/attempted IDEATION, Pure Sense × Смена (COL-0472), run_id `185b9cc3-4435-4273-b62b-3da4468b509e`.
+- Status STOPPED / PROVIDER_OR_OUTPUT_ERROR; output=null. 4962 input + 4000 output tokens, 8962 total, latency 13.894797 s; reserve estimate 3.7198 ₽, observed uncached estimate = 4962×0.10/1000 + 4000×0.30/1000 = 1.6962 ₽. usage_estimate_complete=true; actual_billing_rub=null.
+- 1/9 attempts; no Validation, no accepted ideas; Dixon and Unicorns not attempted. Remaining eight attempts forbidden by D88 stop/no-retry. Do not delete/reset lease or old report. Matching Evaluation unchanged; no fabricated concepts.
+- Readback local JSON preflight exactly matched committed preflight-d88.json; prompt hash matched; reconstructed canonical scoped payload for Smena hash matched `d584b05ddb0cfac238f03531a60aea710832a367c91a6377cff84866b9fcfae8`. These are consistency checks, not independent proof of actual provider billing.
+
+## Диагноз
+HYPOTHESIS (high confidence, not confirmed): response probably reached max_output_tokens=4000 (reported exactly 4000). Yandex Responses API output cap includes visible + reasoning tokens; docs say truncated responses may have status=incomplete + incomplete_details.reason=max_output_tokens. [Provider FAQ](https://aistudio.yandex.ru/ru/docs/ai-studio/qa/) · [Responses API](https://aistudio.yandex.ru/ru/docs/ai-studio/api/Responses/getResponse). D88 parser refuses non-completed, refusal, unsupported outputs/invalid JSON. catch-all maps exceptions to PROVIDER_OR_OUTPUT_ERROR even after valid usage. Raw provider content/status/reason not persisted, so could also be invalid JSON or unexpected content; no proof of exact root cause or token breakdown. Contract was not reached as verified result; do not call it semantic failure or quality evaluation. Model selection unchanged.
+
+## Proposed correction (requires owner approval before a new attempt)
+1. Add allowlisted, redacted diagnostic fields: provider status, incomplete reason (known enums), reasoning token count if supplied, parser/schema category, usage. No raw untrusted content, secret or private text persisted. Offline cases for incomplete/max_output_tokens, refusal, malformed/oversized JSON; preserve stop semantics/cost.
+2. New version plan: start with one concrete business idea per pair, no more than three Ideation + three separate Validation; compact prompt and output, cap 6000 output tokens. Retain all provenance/evidence/guardrails, do not change Matching score or AI-02. No auto-retry. Reasoning disable only if documented for selected Qwen4 alias and verified before implementation; do not change model silently.
+3. Estimate envelope if retained wire cap 40000 bytes and +1024 heuristic: (41024×0.10+6000×0.30)/1000 = 5.9024 ₽ per call ×6 = 35.4144 ₽ max local heuristic + 1.6962 ₽ existing D88 estimate = 37.1106 ₽, below 50 ₽ target. This is not a guaranteed provider billed cap; recompute and freeze new actual request preflight, confirm RUB tariff. Existing D88 ledger remains immutable. For new authorized run use new identity/reservation, stop on any critical/error/unknown usage, check actual account billing when available.
+4. Business gate: only after valid generation and individual validation write ideas into existing sheet, preserve partner rank. MS-04 review remains OPEN; no new Evals claims or Issue closure.
