@@ -1,0 +1,37 @@
+{
+  "decision": "D88",
+  "status": "AGREED_DEV_ONLY",
+  "model": "qwen4-35b-a3b",
+  "pair_order": [
+    "COL-0472",
+    "COL-0001",
+    "COL-0005"
+  ],
+  "max_concepts_per_pair": 2,
+  "max_attempts": 9,
+  "budget_estimate_rub": "50",
+  "output_tokens_cap": 4000,
+  "transport": "existing yandex_smoke.transport",
+  "scope": "isolated dev, no AI02 exchange",
+  "packet_blobs": {
+    "COL-0472": "9f764d6e178a9656bc33eea023d8a85290fcf824",
+    "COL-0001": "1ec5205c10d1152bb13f81ed19ee1d456317a969",
+    "COL-0005": "0900375d04d937c7705a64bfadf6942fcc8a375a"
+  },
+  "stop": [
+    "critical",
+    "contract_error",
+    "provider_error",
+    "unknown_usage",
+    "observed_usage_over_estimate",
+    "budget",
+    "interruption"
+  ],
+  "tariff_rub_per_1000": {
+    "input": "0.10",
+    "output": "0.30"
+  },
+  "tariff_ref": "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing",
+  "actual_billing": "not verified",
+  "no_retry": true
+}
