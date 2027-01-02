@@ -1,0 +1,32 @@
+{
+  "version": "ms03-expanded-dev/v0.1",
+  "purpose": "dev",
+  "dataset": "hybrid",
+  "status": "PROPOSED",
+  "tiers": {
+    "strict": "Exact existing 25 eligible claims; no revalidation",
+    "documented": "Owner-approved profile, ready_for_owner_review classification, admitted pilot taxonomy, matching source-backed evidence record with URL, locator, date and official_verified/partner_verified. Stored historical verification only; no fresh web check; conditional score only",
+    "discovery_only": "Same source checks but needs_owner_review; no numeric functional score or recommendation",
+    "excluded": "Historical, unsupported, duplicates, invalid evidence/taxonomy, or unaccepted identity"
+  },
+  "comparison": [
+    "strict prior result",
+    "expanded existing 26 functional rules",
+    "optional sensitivity: existing + 4 proposed rules, no activation"
+  ],
+  "stop_signals": [
+    "no rewriting source or AI-02 claims",
+    "no readiness/consent inference",
+    "unknown hard competition not considered clear",
+    "no numeric score solely from discovery_only",
+    "semantic signals do not create numeric F"
+  ],
+  "weights": "D85 unchanged; same synthetic intent overlay and matrix; tie primary on stable rule ID and pair on ID",
+  "metrics": [
+    "attribute counts by tier/kind",
+    "paired coverage 18",
+    "number of scenario hypotheses",
+    "rank ties and evidence tier",
+    "negative control"
+  ]
+}

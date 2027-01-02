@@ -1,0 +1,163 @@
+{
+  "status": "PROPOSED",
+  "note": "Sensitivity only, not active rules; expert proposals authored after inspecting dev profiles, not independent evaluation. EXP-002 explicitly replaces REL-027 as semantic signal in sensitivity only.",
+  "rules": [
+    {
+      "id": "EXP-001",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:cosmetics"
+      },
+      "direction": "symmetric",
+      "format_ids": [
+        "gift_set"
+      ],
+      "potential_benefit": {
+        "source": "Дополнительный сценарий продажи аромата в наборе ухода.",
+        "target": "Расширение подарочного ассортимента готовым ароматом."
+      },
+      "conditions": [
+        {
+          "description": "Согласовать набор, аудиторию, упаковку, коммерческие условия и маркировку; продукты остаются самостоятельными, не предполагается новая рецептура."
+        }
+      ],
+      "rationale": "Подарочный набор из готового аромата и самостоятельного уходового продукта партнёра",
+      "benefit_strength_by_format": {
+        "gift_set": {
+          "source": {
+            "strength": "direct",
+            "basis": "Дополнительный продуктовый сценарий продажи"
+          },
+          "target": {
+            "strength": "direct",
+            "basis": "Дополнение набора самостоятельным продуктом"
+          }
+        }
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "EXP-002",
+      "replaces_semantic_for_sensitivity": "REL-027",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:scented_candle"
+      },
+      "direction": "symmetric",
+      "format_ids": [
+        "gift_set"
+      ],
+      "potential_benefit": {
+        "source": "Подарочный сценарий с ароматом для дома.",
+        "target": "Дополнительная продажа отдельной свечи в общем наборе."
+      },
+      "conditions": [
+        {
+          "description": "Согласовать сочетание ароматов, упаковку, безопасность и условия продажи; не заявлять создание нового аромата свечи."
+        }
+      ],
+      "rationale": "Подарочный набор из готовой парфюмерии и ароматической свечи",
+      "benefit_strength_by_format": {
+        "gift_set": {
+          "source": {
+            "strength": "direct",
+            "basis": "Конкретный комплект двух продуктов"
+          },
+          "target": {
+            "strength": "direct",
+            "basis": "Новый комплект с отдельной свечой"
+          }
+        }
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "EXP-003",
+      "type": "COMPLEMENTS",
+      "source": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "target": {
+        "kind": "service",
+        "code": "service:custom_temporary_tattoo_printing"
+      },
+      "direction": "symmetric",
+      "format_ids": [
+        "limited_collection"
+      ],
+      "potential_benefit": {
+        "source": "Косвенное творческое раскрытие образов парфюмерной коллекции.",
+        "target": "Потенциальный заказ на печать тематической серии переводных татуировок."
+      },
+      "conditions": [
+        {
+          "description": "Нужен согласованный визуальный бриф, права на рисунки, тираж и коммерческие условия; не предполагается подтверждённый заказ."
+        }
+      ],
+      "rationale": "Тематическая серия временных татуировок как визуальное дополнение парфюмерной коллекции",
+      "benefit_strength_by_format": {
+        "limited_collection": {
+          "source": {
+            "strength": "indirect",
+            "basis": "Визуальная интерпретация сама по себе не доказывает продажу"
+          },
+          "target": {
+            "strength": "direct",
+            "basis": "Конкретная услуга печати по брифу"
+          }
+        }
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "EXP-004",
+      "type": "ENABLES",
+      "source": {
+        "kind": "service",
+        "code": "service:corporate_gifts_turnkey"
+      },
+      "target": {
+        "kind": "product",
+        "code": "product:fragrance"
+      },
+      "direction": "source_to_target",
+      "format_ids": [
+        "gift_set"
+      ],
+      "potential_benefit": {
+        "source": "Дополнительный готовый продукт для корпоративных подарков.",
+        "target": "Потенциальный дополнительный корпоративный канал распространения ароматов."
+      },
+      "conditions": [
+        {
+          "description": "Подтвердить, что партнёр готов включать сторонние ароматы, согласовать объёмы, цену, упаковку и ответственность."
+        }
+      ],
+      "rationale": "Включение самостоятельного аромата в корпоративный подарочный комплект партнёра",
+      "benefit_strength_by_format": {
+        "gift_set": {
+          "source": {
+            "strength": "direct",
+            "basis": "Дополнение конкретной подарочной услуги"
+          },
+          "target": {
+            "strength": "indirect",
+            "basis": "Канал не подтверждён, потенциальная непрямая выгода"
+          }
+        }
+      },
+      "status": "HYPOTHESIS"
+    }
+  ]
+}
