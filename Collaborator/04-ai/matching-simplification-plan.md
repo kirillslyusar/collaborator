@@ -43,4 +43,4 @@ Functional Fit 60%, Intent Fit 40% в экспериментальной оце�
 
 AI Evaluation Framework D51: эксперимент — dev/product review, не независимый Evals; метрики и пороги согласовать до контрольной оценки, не использовать раскрытые примеры как holdout. Q03 остаётся OPEN. AI-04 Qwen4 и AI-05 по D81/D83 после продуктовой проверки; новые платные вызовы требуют согласования. Поведенческая калибровка/ML, эмбеддинги, расширенный dataset — DEFERRED.
 
-Статус: MS-01 принят владельцем по D85; следующий шаг MS-02, затем MS-03 / Human Gate MS-04. Baseline не изменён.
+Статус: MS-01 AGREED D85; MS-02/03 COMPLETED dev/self_check; [отчёт и данные](matching-baseline/ms02-dev-v0.1/report.md), 18 пар, 8 условных рангов, 10 неизвестных, 0 подтверждённых допусков, 10 сценариев. MS-04 REVIEW — [Matching Evaluation](https://docs.google.com/spreadsheets/d/1P3NmxOJvVDICTOMneTxogFLL-m8Sfvpjh3NW33PiwNk/edit#gid=1454868509), B23:AH41. MS-05 не начат, ждёт решения владельца; baseline неизменён.
