@@ -1,6 +1,6 @@
 # D90 — компактный семантический DTO, one-pair dev protocol
 
-**AGREED 02.01.2027; offline ready, live pending.** [D89 STOPPED](live-result-d89-2027-01-02.md), [D88 STOPPED](live-result-2027-01-02.md), не перезапускать. [Issue #4](https://github.com/kirillslyusar/collaborator/issues/4) / [#8](https://github.com/kirillslyusar/collaborator/issues/8).
+**AGREED 02.01.2027; LIVE STOPPED, no retry.** [Фактический результат D90](live-result-d90-2027-01-02.md): один Ideation, RESOURCE_SCOPE, 0 принятых идей. Команды ниже исторические — НЕ запускать повторно. [D89 STOPPED](live-result-d89-2027-01-02.md), [D88 STOPPED](live-result-2027-01-02.md), не перезапускать. [Issue #4](https://github.com/kirillslyusar/collaborator/issues/4) / [#8](https://github.com/kirillslyusar/collaborator/issues/8).
 
 ## Scope и контроль
 - Только Pure Sense × Смена, COL-0472, pinned packet из D88; те же 20 допущенных исследовательских атрибутов и 12 synthetic declarations. Остальные пары запрещены в D90; следующий эксперимент после owner review.
@@ -30,4 +30,4 @@ Test-Path Env:YANDEX_FOLDER_ID
 
 ## Offline результаты и Human Gate
 - D90 26 + D89 22 + D88 28 = 76/76; AI-04 baseline 52/52; AI-02 77/77; всего 205/205 offline. Zero external calls. Проверения: exact scope/schema/prompt, one-pair and ≤2 calls, fields/enum/type redaction, missing semantic meaning, explicit no-idea, evidence and resource links, synthetic scope, bilateral basis, critical/material unknown, usage, incomplete, cap, immutable lease, flags.
-- Live not evaluated; фактическая семантическая корректность и продуктовый эффект неизвестны. После readback: только прошедшую структурную проверку идею и отдельный вердикт показать владельцу; сохранить ранги, не менять реальные профили/AI-02, никаких real matches. MS-04 Human Gate, MS-05 не начат, AI-04/05 scope unchanged, Issue #4/#8 OPEN. Не продолжать на остальные пары без решения владельца.
+- Live предпринят, STOPPED на RESOURCE_SCOPE после первой попытки. Фактическая семантическая корректность и продуктовый эффект неизвестны. После readback: только прошедшую структурную проверку идею и отдельный вердикт показать владельцу; сохранить ранги, не менять реальные профили/AI-02, никаких real matches. MS-04 Human Gate, MS-05 не начат, AI-04/05 scope unchanged, Issue #4/#8 OPEN. Не продолжать на остальные пары без решения владельца.
