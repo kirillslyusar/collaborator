@@ -1,0 +1,226 @@
+{
+  "version": "dev-v0.1-proposal",
+  "status": "PROPOSED",
+  "decision_basis": "D84–D86; not active config",
+  "functional_rubric": [
+    {
+      "rule_id": "REL-002",
+      "source": {
+        "score": 50,
+        "basis": "Художественный тираж может расширить визуальный контекст продукта; конкретная задача визуального оформления не выявлена."
+      },
+      "target": {
+        "score": 50,
+        "basis": "Парфюм может стать дополнительным контекстом для искусства, но канал реализации не установлен."
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "rule_id": "REL-006",
+      "source": {
+        "score": 50,
+        "basis": "Украшение — отдельный продукт; общий потребительский контекст не доказывает прямую функциональную пользу."
+      },
+      "target": {
+        "score": 50,
+        "basis": "Парфюм — отдельный товар; дополнительные продажи или общая аудитория не подтверждены."
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "rule_id": "REL-010",
+      "source": {
+        "score": 100,
+        "basis": "Услуга парфюмерного бара способна расширить функциональное наполнение событийной площадки."
+      },
+      "target": {
+        "score": 100,
+        "basis": "Выставочная площадка функционально обеспечивает физическое место для услуги; доступ и условия неизвестны."
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "rule_id": "REL-021",
+      "source": {
+        "score": 50,
+        "basis": "Ювелирная персонализация не заменяет и не обеспечивает создание аромата; косвенное расширение клиентского опыта."
+      },
+      "target": {
+        "score": 50,
+        "basis": "Парфюмерная персонализация не обеспечивает производство украшений; косвенное расширение клиентского опыта."
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "rule_id": "REL-024",
+      "source": {
+        "score": 50,
+        "basis": "Парфюмерия даёт возможный предмет работы организатора, но потребность в соответствующей услуге не установлена."
+      },
+      "target": {
+        "score": 100,
+        "basis": "Организация мероприятий непосредственно добавляет возможность представить продукт; мероприятие и доступ не подтверждены."
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "rule_id": "EXP-001",
+      "source": {
+        "score": 50,
+        "basis": "Уходовое средство смежно с парфюмерным продуктом, но не обеспечивает его применение или производство."
+      },
+      "target": {
+        "score": 50,
+        "basis": "Парфюм может расширить отдельное предложение для потребителя, но конкретная функциональная зависимость не доказана."
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "rule_id": "EXP-002",
+      "source": {
+        "score": 50,
+        "basis": "Свеча обеспечивает отдельную функцию ароматизации пространства, не функцию парфюма."
+      },
+      "target": {
+        "score": 50,
+        "basis": "Парфюм добавляет отдельный личный ароматический опыт; общая тематика сама по себе недостаточна; взаимодополняемость — гипотеза."
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "rule_id": "EXP-003",
+      "source": {
+        "score": 50,
+        "basis": "Услуга печати способна добавить визуальный носитель, но прямая ценность ароматического продукта не доказана."
+      },
+      "target": {
+        "score": 50,
+        "basis": "Парфюмерный продукт предоставляет возможный предмет визуальной интерпретации, но не выявлена потребность в печати или прямой канал её применения."
+      },
+      "status": "HYPOTHESIS"
+    },
+    {
+      "rule_id": "EXP-004",
+      "source": {
+        "score": 100,
+        "basis": "Самостоятельный готовый аромат непосредственно расширяет возможный ассортимент подарочной услуги."
+      },
+      "target": {
+        "score": 50,
+        "basis": "Подарочная услуга может предоставить дополнительный коммерческий контекст, но наличие доступного канала сбыта третьих продуктов не установлено."
+      },
+      "status": "HYPOTHESIS"
+    }
+  ],
+  "unreviewed_rule_score": null,
+  "mechanism_format_candidates": {
+    "complementary_products": [
+      "joint_product",
+      "limited_collection",
+      "gift_set",
+      "customization",
+      "cross_promotion",
+      "joint_campaign",
+      "cross_selling",
+      "pop_up",
+      "festival_market"
+    ],
+    "cross_domain_product": [
+      "limited_collection",
+      "joint_product",
+      "design_project",
+      "art_project",
+      "joint_campaign",
+      "photo_video",
+      "cross_promotion"
+    ],
+    "creative_capability": [
+      "limited_collection",
+      "joint_product",
+      "customization",
+      "design_project",
+      "art_project",
+      "installation",
+      "exhibition",
+      "joint_campaign",
+      "photo_video",
+      "co_production",
+      "competency_exchange"
+    ],
+    "venue_enables_service": [
+      "joint_event",
+      "exhibition",
+      "pop_up",
+      "presentation",
+      "festival_market",
+      "workshop"
+    ],
+    "venue_enables_product": [
+      "exhibition",
+      "pop_up",
+      "presentation",
+      "festival_market",
+      "shared_retail"
+    ],
+    "distribution_access": [
+      "joint_distribution",
+      "cross_selling",
+      "shared_retail",
+      "partner_program",
+      "gift_set",
+      "workshop"
+    ],
+    "capability_enables_product": [
+      "joint_product",
+      "limited_collection",
+      "co_production",
+      "design_project",
+      "joint_campaign",
+      "joint_event",
+      "presentation",
+      "pop_up"
+    ],
+    "capability_enables_service": [
+      "joint_service",
+      "joint_event",
+      "workshop",
+      "education_program",
+      "lecture",
+      "competency_exchange",
+      "knowledge_exchange"
+    ],
+    "complementary_services": [
+      "joint_service",
+      "customization",
+      "joint_event",
+      "joint_campaign",
+      "cross_promotion",
+      "competency_exchange"
+    ],
+    "resource_enables_capability": [
+      "resource_sharing",
+      "creative_residency",
+      "art_project",
+      "installation",
+      "competency_exchange"
+    ]
+  },
+  "format_guards": [
+    {
+      "mechanism": "distribution_access",
+      "format_id": "gift_set",
+      "requires_any_endpoint_code": [
+        "service:corporate_gifts_turnkey"
+      ]
+    },
+    {
+      "mechanism": "distribution_access",
+      "format_id": "workshop",
+      "requires_any_endpoint_code": [
+        "service:creative_workshops"
+      ]
+    }
+  ],
+  "unlisted_format_status": "unknown_not_rejected",
+  "note": "Rubric only covers nine previously observed Pure Sense relation hypotheses. No new pair calculation performed. Format table represents coarse plausible categories, never ideas or proven feasibility. All rule claims and admission separately reviewed."
+}
