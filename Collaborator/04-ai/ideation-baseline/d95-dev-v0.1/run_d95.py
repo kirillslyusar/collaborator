@@ -1,4 +1,4 @@
-"""D95 locked one-shot TOP-3 dev review; local tariff/risk confirmation required."""
+"""D95 authorized one-shot TOP-3 dev review; local tariff/risk confirmation required."""
 import argparse
 from decimal import Decimal
 import json
@@ -25,8 +25,8 @@ MAX_WIRE_BYTES = 40000
 PRIOR = Decimal("7.7411")  # D88-D94 usage estimates, not invoiced billing.
 BUDGET = Decimal("50")  # AGREED combined estimate target, not a provider hard cap.
 LEDGER = Path.home() / ".collaborator" / "d95-top3-review-v01"
-LIVE_APPROVED = False  # Separate owner approval required after offline review.
-AUTHORIZATION = None
+LIVE_APPROVED = True  # Explicit owner approval in the D95 project chat.
+AUTHORIZATION = {'decision': 'D95', 'status': 'AGREED', 'date': '2027-01-02', 'source': 'owner approval in project chat', 'model': 'qwen4-35b-a3b', 'partner_ids': ['COL-0442', 'COL-0472', 'COL-0787'], 'max_attempts': 6, 'combined_estimate_target_rub': '50', 'public_research_transfer_authorized': True, 'estimate_risk_accepted': True, 'account_rub_tariff_confirmation_required': True, 'provider_hard_cap': False, 'no_retry': True, 'lease': 'd95-top3-review-v01', 'approved_preflight_sha256': '845396cf8eccff9f8ec7efbda7fced1d7ee689ee2b0d0137b3c6ae9bf6e4bd98'}
 EXPECTED_SCHEMA = "2487f78b2a2ccf3c0e825a7b0eb75f7f0e9549ff006e8609a7356c6631456505"
 PROMPT_DIGESTS = {
     "ideation":"2b9fe4dde5ce5a6debfa6ab8357a8895ee882254387bf331dfb4fd8085fb7338",

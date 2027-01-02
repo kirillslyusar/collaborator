@@ -1,0 +1,21 @@
+{
+  "decision": "D95",
+  "status": "AGREED",
+  "date": "2027-01-02",
+  "source": "owner approval in project chat",
+  "model": "qwen4-35b-a3b",
+  "partner_ids": [
+    "COL-0442",
+    "COL-0472",
+    "COL-0787"
+  ],
+  "max_attempts": 6,
+  "combined_estimate_target_rub": "50",
+  "public_research_transfer_authorized": true,
+  "estimate_risk_accepted": true,
+  "account_rub_tariff_confirmation_required": true,
+  "provider_hard_cap": false,
+  "no_retry": true,
+  "lease": "d95-top3-review-v01",
+  "approved_preflight_sha256": "845396cf8eccff9f8ec7efbda7fced1d7ee689ee2b0d0137b3c6ae9bf6e4bd98"
+}
