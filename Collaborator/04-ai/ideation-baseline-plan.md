@@ -43,3 +43,7 @@
 
 ## D88 — ID-06.1/06.2 (AGREED, dev-only)
 [Изолированный mixed-input adapter и локальный runbook](ideation-baseline/d87-review-v0.1/live-runbook.md). 3 выбранные пары, до 2 идей и 2 validations на пару, 9 попыток максимум, целевой оценочный бюджет 50 ₽; offline реализация и preflight выполнены, live NOT RUN. Не изменяет AI-02, прежний comparison заблокирован D83, MS-04 Human Gate сохраняется.
+
+## D93 — упрощение семантического контракта (AGREED, offline REVIEW)
+
+[Dev adapter и проверки](ideation-baseline/d93-dev-v0.1/README.md): D92 TOP-3, семантический DTO, закрытые aliases, Python assembly/guards, отдельная Validation; mock-only. D88–D91 STOPPED, live D93 и бюджет требуют отдельного согласования. AI-02 и baseline неизменны; #4 и MS-04 REVIEW.

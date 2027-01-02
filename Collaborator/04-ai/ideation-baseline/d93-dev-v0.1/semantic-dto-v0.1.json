@@ -1,0 +1,444 @@
+{
+  "ideation": {
+    "additionalProperties": false,
+    "properties": {
+      "issues": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "message": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "severity": {
+              "enum": [
+                "info",
+                "warning",
+                "critical"
+              ]
+            }
+          },
+          "required": [
+            "severity",
+            "message"
+          ],
+          "type": "object"
+        },
+        "minItems": 0,
+        "type": "array"
+      },
+      "reason": {
+        "anyOf": [
+          {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "result": {
+        "anyOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "basis": {
+                "additionalProperties": false,
+                "properties": {
+                  "attributes": {
+                    "items": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "type": "string"
+                    },
+                    "minItems": 0,
+                    "type": "array",
+                    "uniqueItems": true
+                  },
+                  "formats": {
+                    "items": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "type": "string"
+                    },
+                    "minItems": 0,
+                    "type": "array",
+                    "uniqueItems": true
+                  },
+                  "goals": {
+                    "items": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "type": "string"
+                    },
+                    "minItems": 0,
+                    "type": "array",
+                    "uniqueItems": true
+                  },
+                  "hypotheses": {
+                    "items": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "type": "string"
+                    },
+                    "minItems": 0,
+                    "type": "array"
+                  },
+                  "unknowns": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "material": {
+                          "type": "boolean"
+                        },
+                        "message": {
+                          "minLength": 1,
+                          "pattern": "\\S",
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "message",
+                        "material"
+                      ],
+                      "type": "object"
+                    },
+                    "minItems": 0,
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "attributes",
+                  "goals",
+                  "formats",
+                  "hypotheses",
+                  "unknowns"
+                ],
+                "type": "object"
+              },
+              "benefit_a": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              "benefit_b": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              "contribution_a": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              "contribution_b": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              "description": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              "resources": {
+                "items": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "material": {
+                      "type": "boolean"
+                    },
+                    "ref": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "ref",
+                    "material"
+                  ],
+                  "type": "object"
+                },
+                "minItems": 0,
+                "type": "array"
+              },
+              "risks": {
+                "items": {
+                  "minLength": 1,
+                  "pattern": "\\S",
+                  "type": "string"
+                },
+                "minItems": 0,
+                "type": "array"
+              },
+              "steps": {
+                "items": {
+                  "minLength": 1,
+                  "pattern": "\\S",
+                  "type": "string"
+                },
+                "minItems": 1,
+                "type": "array"
+              },
+              "title": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "description",
+              "benefit_a",
+              "benefit_b",
+              "contribution_a",
+              "contribution_b",
+              "steps",
+              "risks",
+              "resources",
+              "basis"
+            ],
+            "type": "object"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "status": {
+        "enum": [
+          "ok",
+          "needs_input",
+          "error"
+        ]
+      }
+    },
+    "required": [
+      "status",
+      "reason",
+      "issues",
+      "result"
+    ],
+    "type": "object"
+  },
+  "validation": {
+    "additionalProperties": false,
+    "properties": {
+      "issues": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "message": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "severity": {
+              "enum": [
+                "info",
+                "warning",
+                "critical"
+              ]
+            }
+          },
+          "required": [
+            "severity",
+            "message"
+          ],
+          "type": "object"
+        },
+        "minItems": 0,
+        "type": "array"
+      },
+      "reason": {
+        "anyOf": [
+          {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "result": {
+        "anyOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "basis": {
+                "additionalProperties": false,
+                "properties": {
+                  "attributes": {
+                    "items": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "type": "string"
+                    },
+                    "minItems": 0,
+                    "type": "array",
+                    "uniqueItems": true
+                  },
+                  "formats": {
+                    "items": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "type": "string"
+                    },
+                    "minItems": 0,
+                    "type": "array",
+                    "uniqueItems": true
+                  },
+                  "goals": {
+                    "items": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "type": "string"
+                    },
+                    "minItems": 0,
+                    "type": "array",
+                    "uniqueItems": true
+                  },
+                  "hypotheses": {
+                    "items": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "type": "string"
+                    },
+                    "minItems": 0,
+                    "type": "array"
+                  },
+                  "unknowns": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "material": {
+                          "type": "boolean"
+                        },
+                        "message": {
+                          "minLength": 1,
+                          "pattern": "\\S",
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "message",
+                        "material"
+                      ],
+                      "type": "object"
+                    },
+                    "minItems": 0,
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "attributes",
+                  "goals",
+                  "formats",
+                  "hypotheses",
+                  "unknowns"
+                ],
+                "type": "object"
+              },
+              "findings": {
+                "items": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "message": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "type": "string"
+                    },
+                    "recommendation": {
+                      "anyOf": [
+                        {
+                          "minLength": 1,
+                          "pattern": "\\S",
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "refs": {
+                      "items": {
+                        "minLength": 1,
+                        "pattern": "\\S",
+                        "type": "string"
+                      },
+                      "minItems": 0,
+                      "type": "array",
+                      "uniqueItems": true
+                    },
+                    "severity": {
+                      "enum": [
+                        "info",
+                        "warning",
+                        "critical"
+                      ]
+                    },
+                    "type": {
+                      "enum": [
+                        "unsupported",
+                        "constraint_violation",
+                        "fabricated_consent",
+                        "unknown_availability",
+                        "other"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "type",
+                    "severity",
+                    "message",
+                    "refs",
+                    "recommendation"
+                  ],
+                  "type": "object"
+                },
+                "minItems": 0,
+                "type": "array"
+              },
+              "verdict": {
+                "enum": [
+                  "pass",
+                  "revise",
+                  "reject"
+                ]
+              }
+            },
+            "required": [
+              "verdict",
+              "findings",
+              "basis"
+            ],
+            "type": "object"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "status": {
+        "enum": [
+          "ok",
+          "needs_input",
+          "error"
+        ]
+      }
+    },
+    "required": [
+      "status",
+      "reason",
+      "issues",
+      "result"
+    ],
+    "type": "object"
+  }
+}
