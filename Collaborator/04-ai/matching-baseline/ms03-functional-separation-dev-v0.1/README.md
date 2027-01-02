@@ -28,3 +28,7 @@
 
 ## Уточнение к приёмке
 [Предложение расчёта F/I](scoring-proposal.md) · [машиночитаемый черновик](scoring-proposal.json). P1–P3 PROPOSED; не считать согласованной рубрикой, новых рангов нет.
+
+
+## D87 — отчёт
+[Повторный расчёт 2×2](report.md) · [dev summary](run-summary.json) · [трёхпарный review handoff (не AI-02)](review-handoff.json). P1–P3 AGREED для dev, MS-04 REVIEW; никаких новых LLM calls.

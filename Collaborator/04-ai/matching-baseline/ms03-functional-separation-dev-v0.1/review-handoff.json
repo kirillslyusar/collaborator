@@ -1,0 +1,88 @@
+{
+  "status": "PROPOSED_REVIEW_ONLY_NOT_AI02_EXCHANGE",
+  "requester_id": "COL-0012",
+  "message": "Illustrative diverse candidates (not top three ranking). Review only. No real/synthetic API request constructed. Existing AI-02 adapter rejects hybrid-dev; actual AI-04 invocation requires permitted valid input and D83 authorization.",
+  "candidates": [
+    {
+      "project_id": "COL-0472",
+      "project_name": "Центр современной культуры Смена",
+      "rank_score": 97.95918367346938,
+      "rank": 2,
+      "selected_format_hypothesis": "joint_event",
+      "matched_rule": "REL-010",
+      "functional_a": 100,
+      "functional_b": 100,
+      "benefit_a": "Потенциальный доступ услуги парфюмерного бара к площадке и посетителям",
+      "benefit_b": "Дополнительное наполнение и использование выставочной площадки",
+      "evidence_refs": [
+        {
+          "attribute_id": "COL-0012-A08",
+          "evidence_id": "COL-0012-E08",
+          "tier": "strict"
+        },
+        {
+          "attribute_id": "COL-0472-A07",
+          "evidence_id": "COL-0472-E07",
+          "tier": "strict"
+        }
+      ],
+      "readiness": "unknown",
+      "origin": "hybrid_dev",
+      "idea": null
+    },
+    {
+      "project_id": "COL-0001",
+      "project_name": "Dixon Cosmetics",
+      "rank_score": 67.94117647058823,
+      "rank": 7,
+      "selected_format_hypothesis": "gift_set",
+      "matched_rule": "EXP-001",
+      "functional_a": 50,
+      "functional_b": 50,
+      "benefit_a": "Дополнительный потребительский контекст парфюмерии",
+      "benefit_b": "Дополнительная потребительская ценность уходового продукта",
+      "evidence_refs": [
+        {
+          "attribute_id": "COL-0012-A03",
+          "evidence_id": "COL-0012-E03",
+          "tier": "strict"
+        },
+        {
+          "attribute_id": "COL-0001-A03",
+          "evidence_id": "COL-0001-E03",
+          "tier": "documented"
+        }
+      ],
+      "readiness": "unknown",
+      "origin": "hybrid_dev",
+      "idea": null
+    },
+    {
+      "project_id": "COL-0005",
+      "project_name": "Unicorns Out",
+      "rank_score": 55.51724137931034,
+      "rank": 14,
+      "selected_format_hypothesis": "joint_product",
+      "matched_rule": "EXP-003",
+      "functional_a": 50,
+      "functional_b": 50,
+      "benefit_a": "Потенциальное визуальное расширение образов парфюмерии",
+      "benefit_b": "Потенциальный спрос на услугу печати",
+      "evidence_refs": [
+        {
+          "attribute_id": "COL-0012-A03",
+          "evidence_id": "COL-0012-E03",
+          "tier": "strict"
+        },
+        {
+          "attribute_id": "COL-0005-A05",
+          "evidence_id": "COL-0005-E05",
+          "tier": "documented"
+        }
+      ],
+      "readiness": "unknown",
+      "origin": "hybrid_dev",
+      "idea": null
+    }
+  ]
+}

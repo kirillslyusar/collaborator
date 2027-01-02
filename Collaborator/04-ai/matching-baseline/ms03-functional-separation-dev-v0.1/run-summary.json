@@ -1,0 +1,105 @@
+{
+  "decision": "D87",
+  "status": "DEV_SELF_CHECK",
+  "synthetic_intent": true,
+  "input_blobs": {
+    "rubric.json": "e091ef86938ceb57980121a75ded20aa3c2c256e",
+    "relations.json": "34c9c79834edc2aa4b86fffedf25835dfd55b92c",
+    "admission.json": "9637af2eb8d33e47940c44c0d154244e04969b29",
+    "overlay.json": "da9cbb1d9d79456bf3000e2fb7d7f226740a03a8",
+    "dictionaries.json": "839d1e9b1cbe7bd34deeb0b39f2b275e30842dcd",
+    "matrix.json": "30d31bb365a06591334896820204a725ab363f41",
+    "request.json": "8fc57e47145335a6f971407f5a945c51bc9c93c8"
+  },
+  "checks": [
+    "goal/format mutation preserves F",
+    "unknown intent null",
+    "group/leaf parity",
+    "soft mismatch not rejection",
+    "synthetic pair and format hard blocks",
+    "zero/unknown F no rank",
+    "mechanism guards",
+    "direction reversal",
+    "semantic only no F",
+    "discovery only no numerical rank",
+    "max coherent candidate",
+    "18 pairs each",
+    "two byte-identical runs (cmp)"
+  ],
+  "metrics_by_variant": {
+    "strict_existing": {
+      "pairs_with_matched_functional_link": 8,
+      "pairs_with_known_positive_bilateral_F": 8,
+      "pairs_with_known_I_for_compatible_format": 8,
+      "ranked_pairs": 8,
+      "equal_rank_groups": 2,
+      "ties": {
+        "55.51724137931034": 2,
+        "97.95918367346938": 3
+      },
+      "largest_tie": 3,
+      "candidate_counts": {
+        "opportunities": 10,
+        "formats": 70,
+        "ranked_formats": 70
+      },
+      "confirmed_eligible": 0
+    },
+    "strict_exp": {
+      "pairs_with_matched_functional_link": 9,
+      "pairs_with_known_positive_bilateral_F": 9,
+      "pairs_with_known_I_for_compatible_format": 9,
+      "ranked_pairs": 9,
+      "equal_rank_groups": 3,
+      "ties": {
+        "55.51724137931034": 2,
+        "67.94117647058823": 2,
+        "97.95918367346938": 3
+      },
+      "largest_tie": 3,
+      "candidate_counts": {
+        "opportunities": 11,
+        "formats": 79,
+        "ranked_formats": 79
+      },
+      "confirmed_eligible": 0
+    },
+    "expanded_existing": {
+      "pairs_with_matched_functional_link": 8,
+      "pairs_with_known_positive_bilateral_F": 8,
+      "pairs_with_known_I_for_compatible_format": 8,
+      "ranked_pairs": 8,
+      "equal_rank_groups": 2,
+      "ties": {
+        "55.51724137931034": 2,
+        "97.95918367346938": 3
+      },
+      "largest_tie": 3,
+      "candidate_counts": {
+        "opportunities": 10,
+        "formats": 70,
+        "ranked_formats": 70
+      },
+      "confirmed_eligible": 0
+    },
+    "expanded_exp": {
+      "pairs_with_matched_functional_link": 17,
+      "pairs_with_known_positive_bilateral_F": 17,
+      "pairs_with_known_I_for_compatible_format": 17,
+      "ranked_pairs": 17,
+      "equal_rank_groups": 3,
+      "ties": {
+        "55.51724137931034": 3,
+        "67.94117647058823": 5,
+        "97.95918367346938": 3
+      },
+      "largest_tie": 5,
+      "candidate_counts": {
+        "opportunities": 21,
+        "formats": 163,
+        "ranked_formats": 163
+      },
+      "confirmed_eligible": 0
+    }
+  }
+}
