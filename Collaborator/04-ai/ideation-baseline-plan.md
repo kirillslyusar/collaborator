@@ -48,6 +48,6 @@
 
 [Dev adapter и проверки](ideation-baseline/d93-dev-v0.1/README.md): D92 TOP-3, семантический DTO, закрытые aliases, Python assembly/guards, отдельная Validation; mock-only. D88–D91 STOPPED, live D93 и бюджет требуют отдельного согласования. AI-02 и baseline неизменны; #4 и MS-04 REVIEW.
 
-## D94 — подготовка real provider dev review (offline AGREED, live PROPOSED)
+## D94 — real provider dev review (AGREED, LIVE PENDING OWNER)
 
-[Runner, frozen preflight и протокол](ideation-baseline/d94-live-v0.1/README.md) готовы и проверены offline; владелец принял D93. Новый TOP-3 live gate заблокирован до согласования бюджета, риска, передачи данных и RUB тарифа. Старые leases не повторять.
+[Runner, frozen preflight и протокол](ideation-baseline/d94-live-v0.1/README.md) готовы и проверены offline; владелец принял D93. Владелец согласовал новый TOP-3 live-бюджет/передачу данных/риск; pinned authorization включён, только после локального подтверждения RUB тарифа/риска. Старые leases не повторять. 305/305 offline tests, внешних вызовов нет.

@@ -1,4 +1,4 @@
-"""D94 prepared bounded TOP-3 dev review. Live CLI locked pending owner authorization."""
+"""D94 authorized one-shot TOP-3 dev review; local tariff/risk confirmation required."""
 import argparse
 from decimal import Decimal
 import json
@@ -23,9 +23,18 @@ MAX_ATTEMPTS = 6
 MAX_OUTPUT_TOKENS = 6000
 MAX_WIRE_BYTES = 40000
 PRIOR = Decimal("6.5629")  # D88-D91 usage estimates, not invoiced billing.
-BUDGET = Decimal("50")  # PROPOSED combined target, not a provider hard cap.
+BUDGET = Decimal("50")  # AGREED combined estimate target, not a provider hard cap.
 LEDGER = Path.home() / ".collaborator" / "d94-top3-review-v01"
-LIVE_APPROVED = False  # Owner accepted D93 and preparation ONLY. No paid authorization.
+LIVE_APPROVED = True  # Owner explicitly accepted the D94 protocol, budget, transfer and risk in chat.
+AUTHORIZATION = {
+    "decision": "D94", "status": "AGREED", "date": "2027-01-02",
+    "source": "owner approval in project chat", "model": "qwen4-35b-a3b",
+    "partner_ids": ["COL-0442", "COL-0472", "COL-0787"], "max_attempts": 6,
+    "combined_estimate_target_rub": "50", "public_research_transfer_authorized": True,
+    "estimate_risk_accepted": True, "account_rub_tariff_confirmation_required": True,
+    "provider_hard_cap": False, "no_retry": True, "lease": "d94-top3-review-v01",
+    "approved_preflight_sha256": "92483b5b8ab8d2454f703b7470746092c3b5e277171c5bc043025fa626e8e6ed",
+}
 EXPECTED_SCHEMA = "2487f78b2a2ccf3c0e825a7b0eb75f7f0e9549ff006e8609a7356c6631456505"
 PROMPT_DIGESTS = {
     "ideation":"4309220b9696363da08c5719b7096efc79f96053d95cf2bdeb2ad54413999eb0",
@@ -98,6 +107,14 @@ def prepare():
            "dto_schema_sha256":d.SCHEMA_DIGEST,"prompt_sha256":PROMPT_DIGESTS,
            "pairs":pairs,"real_generation_allowed":False}
     return pre, contexts, ps
+
+def verify_live_authorization(pre):
+    g.require(LIVE_APPROVED, "D94_LIVE_NOT_AUTHORIZED")
+    material = g.read_json(ROOT/"authorization-d94.json")
+    g.require(material == AUTHORIZATION
+              and g.digest(g.canonical(pre)) == material["approved_preflight_sha256"]
+              and material["lease"] == LEDGER.name, "AUTHORIZATION_MISMATCH")
+    return material
 
 def quarantine_path(output, n):
     return output.with_name(output.stem + f"-{n:02d}-unvalidated-draft.json")
@@ -209,12 +226,17 @@ def _attempt(stage,ctx,idea,ps,folder,ledger,output,report,send,mock_transport):
         g.atomic_report(output,report)
     return rec,guarded
 
-def _run(folder,ledger,output,send,*,mock_transport):
+def _run(folder,ledger,output,send,*,mock_transport,confirm_rub_tariff=False,accept_estimate_risk=False):
     # CLI plus inner gate: no real call or real lease before the explicit
     # approval change. Tests use only temporary leases and mock transport.
     g.require(mock_transport or LIVE_APPROVED,"D94_LIVE_NOT_AUTHORIZED")
     pre,contexts,ps=prepare()
     g.require(pre==g.read_json(ROOT/"preflight-d94.json"),"FROZEN_PREFLIGHT_MISMATCH")
+    authorization = None
+    if not mock_transport:
+        authorization = verify_live_authorization(pre)
+        g.require(confirm_rub_tariff is True and accept_estimate_risk is True, "CONFIRM_REQUIRED")
+        g.require(ledger.resolve() == LEDGER.resolve(), "LEDGER_SCOPE")
     g.require(not output.exists() and not output.with_name(output.name+".tmp").exists()
               and not any(quarantine_path(output,n).exists() for n in range(1,MAX_ATTEMPTS+1)),"OUTPUT_EXISTS")
     g.require(not output.resolve().is_relative_to(ROOT.parents[3]),"OUTPUT_IN_REPOSITORY")
@@ -224,12 +246,14 @@ def _run(folder,ledger,output,send,*,mock_transport):
     ledger.mkdir(exist_ok=False)
     report={"dataset":LABEL,"decision":"D94","execution_mode":"mock_transport" if mock_transport else "hybrid_dev_live",
             "status":"RUNNING","model":MODEL.model_id,"model_version":"alias-unpinned",
-            "tariff_ref":g.TARIFF_REF,"preflight":pre,"run_id":str(uuid4()),
+            "tariff_ref":g.TARIFF_REF,"preflight":pre,"owner_authorization":authorization,
+            "local_tariff_and_risk_confirmed":not mock_transport,"run_id":str(uuid4()),
             "observed_usage_estimate_rub":"0","prior_d88_d91_usage_estimate_rub":str(PRIOR),
             "combined_usage_estimate_rub":str(PRIOR),"usage_estimate_complete":True,
             "actual_billing_rub":None,"attempts":[],"pairs":[],"stop_reason":None}
     g.write_new(ledger/"run-reserved.json",{"decision":"D94","execution_mode":report["execution_mode"],
-                "run_id":report["run_id"],"preflight":pre})
+                "run_id":report["run_id"],"preflight":pre,"owner_authorization":authorization,
+                "local_tariff_and_risk_confirmed":report["local_tariff_and_risk_confirmed"]})
     g.write_new(output,report)
     try:
         for ctx in contexts:
@@ -283,7 +307,10 @@ def main():
         if a.preflight:
             pre,_,_=prepare()
             g.require(pre==g.read_json(ROOT/"preflight-d94.json"),"FROZEN_PREFLIGHT_MISMATCH")
-            print(json.dumps(pre,ensure_ascii=False,indent=2))
+            approval=verify_live_authorization(pre)
+            print(json.dumps({**pre,"status":"PREFLIGHT_OK","live_authorized":True,
+                              "local_tariff_confirmation_required":True,"owner_authorization":approval},
+                             ensure_ascii=False,indent=2))
             return 0
         g.require(LIVE_APPROVED,"D94_LIVE_NOT_AUTHORIZED")
         g.require(a.confirm_rub_tariff and a.accept_estimate_risk,"CONFIRM_REQUIRED")
@@ -291,7 +318,8 @@ def main():
         folder=os.environ.get("YANDEX_FOLDER_ID","")
         key=os.environ.get("YANDEX_API_KEY","")
         g.require(bool(key.strip()) and bool(folder.strip()),"CREDENTIALS_MISSING")
-        report=_run(folder,LEDGER,a.output,g.transport,mock_transport=False)
+        report=_run(folder,LEDGER,a.output,g.transport,mock_transport=False,
+                    confirm_rub_tariff=a.confirm_rub_tariff,accept_estimate_risk=a.accept_estimate_risk)
         print(json.dumps({k:report[k] for k in ("status","stop_reason","observed_usage_estimate_rub","combined_usage_estimate_rub","usage_estimate_complete","external_attempts_reserved")}))
         return 0 if report["status"]=="COMPLETED_DEV_REVIEW" else 2
     except g.Rejected as exc:

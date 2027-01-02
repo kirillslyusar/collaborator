@@ -1,5 +1,7 @@
 """No provider calls; transport replies and leases explicitly mocked."""
 import copy
+import contextlib
+import io
 from decimal import Decimal
 import json
 import os
@@ -56,7 +58,8 @@ class D94Tests(unittest.TestCase):
         self.assertFalse(self.pre["provider_hard_cap"])
         self.assertFalse(self.pre["account_tariff_verified"])
         self.assertEqual(self.pre["external_calls"],0)
-        self.assertFalse(r.LIVE_APPROVED)
+        self.assertTrue(r.LIVE_APPROVED)
+        self.assertEqual(r.verify_live_authorization(self.pre),r.AUTHORIZATION)
 
     def test_scope_and_prompt_hashes_frozen(self):
         self.assertEqual(tuple(c.partner for c in self.contexts),r.TOP3)
@@ -67,24 +70,67 @@ class D94Tests(unittest.TestCase):
 
     def test_cli_live_locked_with_confirmation_and_dummy_credentials(self):
         with tempfile.TemporaryDirectory() as t:
-            out=Path(t)/"out.json"
-            with patch.dict(os.environ,{"YANDEX_API_KEY":"DUMMY","YANDEX_FOLDER_ID":"DUMMYFOLDER"}):
-                proc=subprocess.run([sys.executable,str(r.ROOT/"run_d94.py"),"--live","--confirm-rub-tariff","--accept-estimate-risk","--output",str(out)],capture_output=True,text=True)
-            self.assertEqual(proc.returncode,2)
-            self.assertIn("D94_LIVE_NOT_AUTHORIZED",proc.stdout)
+            out=Path(t)/"out.json"; stdout=io.StringIO()
+            with patch.object(r,"LIVE_APPROVED",False), patch.object(r,"_run",side_effect=AssertionError("run")), patch.object(sys,"argv",["run_d94.py","--live","--confirm-rub-tariff","--accept-estimate-risk","--output",str(out)]), contextlib.redirect_stdout(stdout):
+                self.assertEqual(r.main(),2)
+            self.assertIn("D94_LIVE_NOT_AUTHORIZED",stdout.getvalue())
             self.assertFalse(out.exists())
 
     def test_inner_real_run_locked(self):
         with tempfile.TemporaryDirectory() as t:
             p=Path(t)
-            with self.assertRaisesRegex(r.g.Rejected,"D94_LIVE_NOT_AUTHORIZED"):
+            with patch.object(r,"LIVE_APPROVED",False),self.assertRaisesRegex(r.g.Rejected,"D94_LIVE_NOT_AUTHORIZED"):
                 r._run("mock_folder_1234",p/"lease",p/"out",lambda w:self.fail("send"),mock_transport=False)
             self.assertFalse((p/"lease").exists())
 
     def test_preflight_cli_readback(self):
         proc=subprocess.run([sys.executable,str(r.ROOT/"run_d94.py"),"--preflight"],capture_output=True,text=True)
         self.assertEqual(proc.returncode,0,proc.stderr)
-        self.assertEqual(json.loads(proc.stdout),self.pre)
+        self.assertEqual(json.loads(proc.stdout),{**self.pre,"status":"PREFLIGHT_OK","live_authorized":True,"local_tariff_confirmation_required":True,"owner_authorization":r.AUTHORIZATION})
+
+    def test_local_confirmations_required_before_lease(self):
+        with tempfile.TemporaryDirectory() as t:
+            p=Path(t);ledger=p/r.LEDGER.name
+            with patch.object(r,"LEDGER",ledger):
+                with self.assertRaisesRegex(r.g.Rejected,"CONFIRM_REQUIRED"):
+                    r._run("mock_folder_1234",ledger,p/"out",lambda w:self.fail("send"),mock_transport=False)
+            self.assertFalse(ledger.exists())
+
+    def test_authorization_tamper_blocks_before_lease(self):
+        orig=r.g.read_json
+        def reader(path):
+            v=orig(path)
+            if path.name=="authorization-d94.json":
+                v["max_attempts"]=7
+            return v
+        with tempfile.TemporaryDirectory() as t:
+            p=Path(t);ledger=p/r.LEDGER.name
+            with patch.object(r,"LEDGER",ledger),patch.object(r.g,"read_json",side_effect=reader):
+                with self.assertRaisesRegex(r.g.Rejected,"AUTHORIZATION_MISMATCH"):
+                    r._run("mock_folder_1234",ledger,p/"out",lambda w:self.fail("send"),mock_transport=False,confirm_rub_tariff=True,accept_estimate_risk=True)
+            self.assertFalse(ledger.exists())
+
+    def test_authorized_path_with_mock_send_and_temporary_lease(self):
+        # Exercise the positive gate without calling the provider. No actual live result.
+        with tempfile.TemporaryDirectory() as t:
+            p=Path(t);ledger=p/r.LEDGER.name;out=p/"out.json";calls=[]
+            def send(w):
+                calls.append(w)
+                return wire_reply(no_idea())
+            with patch.object(r,"LEDGER",ledger),patch.object(r.g,"transport",side_effect=AssertionError("network forbidden")):
+                rep=r._run("mock_folder_1234",ledger,out,send,mock_transport=False,confirm_rub_tariff=True,accept_estimate_risk=True)
+            self.assertEqual(len(calls),3)
+            self.assertEqual(rep["status"],"COMPLETED_DEV_REVIEW")
+            self.assertEqual(rep["owner_authorization"],r.AUTHORIZATION)
+            self.assertTrue(rep["local_tariff_and_risk_confirmed"])
+            self.assertEqual(json.loads((ledger/"run-reserved.json").read_text())["owner_authorization"],r.AUTHORIZATION)
+
+    def test_wrong_live_lease_rejected(self):
+        with tempfile.TemporaryDirectory() as t:
+            p=Path(t);ledger=p/"wronglease"
+            with self.assertRaisesRegex(r.g.Rejected,"LEDGER_SCOPE"):
+                r._run("mock_folder_1234",ledger,p/"out",lambda w:self.fail("send"),mock_transport=False,confirm_rub_tariff=True,accept_estimate_risk=True)
+            self.assertFalse(ledger.exists())
 
     def test_six_mock_stages_and_ledger(self):
         replies=[x for i in range(3) for x in (self.idea(i),self.verdict())]
