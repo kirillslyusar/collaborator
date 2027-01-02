@@ -1,0 +1,62 @@
+{
+  "decision": "D87",
+  "status": "AGREED_DEV_ONLY",
+  "purpose": "dev/self_check",
+  "source_commit": "2ffc6346e35c284c1792c296fdec3db992805c04",
+  "inputs": {
+    "rubric.json": {
+      "path": "Collaborator/04-ai/matching-baseline/ms03-functional-separation-dev-v0.1/scoring-proposal.json",
+      "sha": "e091ef86938ceb57980121a75ded20aa3c2c256e"
+    },
+    "relations.json": {
+      "path": "Collaborator/04-ai/matching-baseline/ms03-functional-separation-dev-v0.1/functional-relations-draft.json",
+      "sha": "34c9c79834edc2aa4b86fffedf25835dfd55b92c"
+    },
+    "admission.json": {
+      "path": "Collaborator/04-ai/matching-baseline/ms03-expanded-dev-v0.1/admission.json",
+      "sha": "9637af2eb8d33e47940c44c0d154244e04969b29"
+    },
+    "overlay.json": {
+      "path": "Collaborator/04-ai/matching-baseline/ms02-dev-v0.1/intent-overlay.json",
+      "sha": "da9cbb1d9d79456bf3000e2fb7d7f226740a03a8"
+    },
+    "dictionaries.json": {
+      "path": "Collaborator/04-ai/matching-baseline/v0.1.0/dictionaries.json",
+      "sha": "839d1e9b1cbe7bd34deeb0b39f2b275e30842dcd"
+    },
+    "matrix.json": {
+      "path": "Collaborator/04-ai/matching-baseline/v0.1.0/goal-format-matrix.json",
+      "sha": "30d31bb365a06591334896820204a725ab363f41"
+    },
+    "request.json": {
+      "path": "Collaborator/04-ai/matching-baseline/v0.1.0/reports/mb06-pure-sense-2026-12-20/request.json",
+      "sha": "8fc57e47145335a6f971407f5a945c51bc9c93c8"
+    }
+  },
+  "variants": [
+    "strict_existing",
+    "strict_exp",
+    "expanded_existing",
+    "expanded_exp"
+  ],
+  "metrics": [
+    "pairs_with_matched_functional_link",
+    "pairs_with_known_positive_bilateral_F",
+    "pairs_with_known_I_for_compatible_format",
+    "ranked_pairs",
+    "equal_rank_groups",
+    "largest_tie",
+    "candidate_counts",
+    "confirmed_eligible"
+  ],
+  "stop_signals": [
+    "unknown F or I yields rank null",
+    "hard block or zero F yields no rank",
+    "semantic only not F",
+    "changing declarations leaves F unchanged",
+    "direction source/target mapped correctly",
+    "incompatible format excluded",
+    "determinism and input hash mismatch detected"
+  ],
+  "notes": "EXP hypotheses sensitivity only; 25 strict, 111 additional documented, 9 discovery only, 5 excluded. No actual hard constraints in frozen request; synthetic negative control. No paid calls, no real AI02 exchange; no acceptance MS-04."
+}

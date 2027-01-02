@@ -48,3 +48,6 @@ AI Evaluation Framework D51: эксперимент — dev/product review, не
 
 ## D86 — уточнение границы AI-03/AI-04 (AGREED, 02.01.2027)
 Функциональное правило описывает вклад и гипотезу выгоды, не конкретную идею и не предпочтительный формат. Формат используется отдельно в Intent Fit. Конкретные идеи и их проверка принадлежат AI-04 (D76), AI-05 — Evals. Исторические scenario-specific правила и оценки выше описывают D85 и не переписаны задним числом. [Проект разъединения и критерии повторного прогона](matching-baseline/ms03-functional-separation-dev-v0.1/README.md). [Расширенный dev-прогон](matching-baseline/ms03-expanded-dev-v0.1/report.md) 25→136 scoreable; прежних 8/18 с существующими правилами, 17/18 в sensitivity с 4 неподтверждёнными EXP. Не считать расширенный допуск, candidate rules или ранги принятыми. MS-04 REVIEW продолжается; уточнить независимую рубрику F и applicability форматов для I до нового dev rank. Без изменения baseline/AI-02/реальных профилей и без платных вызовов.
+
+
+**D87 AGREED:** P1–P3, [рубрика F/I](matching-baseline/ms03-functional-separation-dev-v0.1/scoring-proposal.md), 2×2 dev comparison. Полный rank и owner review ещё не выполнены. MS-05 не начат.
