@@ -1,0 +1,2200 @@
+{
+  "decision": "D85",
+  "purpose": "dev",
+  "mode": "hybrid",
+  "status": "experimental_only",
+  "run_id": "ms03-d85-pure-sense-v1",
+  "input_blobs": {
+    "request": "8fc57e47145335a6f971407f5a945c51bc9c93c8",
+    "overlay": "da9cbb1d9d79456bf3000e2fb7d7f226740a03a8",
+    "relations": "180bf49b3376acbcee3d65199cc0e4c57153b7c1",
+    "old_relations": "ceb9d6e3aa0af83938eceecb07f5323254c62f03",
+    "dictionaries": "839d1e9b1cbe7bd34deeb0b39f2b275e30842dcd",
+    "matrix": "30d31bb365a06591334896820204a725ab363f41",
+    "projects": "2f4de8d7485bf831e958f85fcf1bfd0982b501b8"
+  },
+  "requester_id": "COL-0012",
+  "requester_synthetic_declarations": [
+    {
+      "kind": "goal",
+      "code": "new_audience",
+      "label_ru": "Привлечение новой аудитории",
+      "origin": "synthetic",
+      "source_refs": [
+        "DEC-001",
+        "DEC-035",
+        "DEC-071"
+      ],
+      "status": "HYPOTHESIS"
+    },
+    {
+      "kind": "goal",
+      "code": "sales",
+      "label_ru": "Рост продаж",
+      "origin": "synthetic",
+      "source_refs": [
+        "DEC-002",
+        "DEC-036",
+        "DEC-072"
+      ],
+      "status": "HYPOTHESIS"
+    },
+    {
+      "kind": "format",
+      "code": "gift_set",
+      "label_ru": "Подарочный набор",
+      "origin": "synthetic",
+      "source_refs": [
+        "DEC-003",
+        "DEC-037",
+        "DEC-073"
+      ],
+      "status": "HYPOTHESIS"
+    },
+    {
+      "kind": "format",
+      "code": "joint_campaign",
+      "label_ru": "Совместная кампания",
+      "origin": "synthetic",
+      "source_refs": [
+        "DEC-004",
+        "DEC-038",
+        "DEC-074"
+      ],
+      "status": "HYPOTHESIS"
+    },
+    {
+      "kind": "format",
+      "code": "joint_service",
+      "label_ru": "Совместная услуга",
+      "origin": "synthetic",
+      "source_refs": [
+        "DEC-008",
+        "DEC-040",
+        "DEC-076"
+      ],
+      "status": "HYPOTHESIS"
+    },
+    {
+      "kind": "format",
+      "code": "joint_event",
+      "label_ru": "Совместное мероприятие",
+      "origin": "synthetic",
+      "source_refs": [
+        "DEC-009",
+        "DEC-041",
+        "DEC-077"
+      ],
+      "status": "HYPOTHESIS"
+    },
+    {
+      "kind": "format",
+      "code": "presentation",
+      "label_ru": "Презентация",
+      "origin": "synthetic",
+      "source_refs": [
+        "DEC-010",
+        "DEC-042",
+        "DEC-078"
+      ],
+      "status": "HYPOTHESIS"
+    }
+  ],
+  "summary": {
+    "pairs": 18,
+    "ranked_potential": 8,
+    "unranked": 10,
+    "scenarios": 10,
+    "confirmed_eligible": 0
+  },
+  "negative_control": {
+    "origin": "synthetic",
+    "description": "Explicit hard no-competitors rule plus hypothetical confirmed direct competition; not a finding about any real brand.",
+    "state": "excluded_hard",
+    "rank_score": null
+  },
+  "pairs": [
+    {
+      "project_id": "COL-0019",
+      "project_name": "Fiancé",
+      "description": "Бренд украшений Fiancé Jewelry: серебряные и золотые изделия, возможность изготовления по индивидуальному размеру и заказа отдельных изделий в золоте.",
+      "rank_score": 100.0,
+      "primary": {
+        "scenario_id": "COL-0019:REL-006:gift_set",
+        "rule_id": "REL-006",
+        "format_id": "gift_set",
+        "format_ru": "Подарочный набор",
+        "title": "Аромат и украшение в подарочном наборе",
+        "claim_refs": [
+          "COL-0012-A03",
+          "COL-0019-A02"
+        ],
+        "evidence_refs": [
+          "COL-0012-A03-fresh-evidence",
+          "COL-0019-A02-fresh-evidence"
+        ],
+        "benefit_a": "Новый подарочный сценарий",
+        "benefit_b": "Дополнительный продукт в наборе",
+        "conditions": [
+          "Согласовать аудиторию, упаковку и коммерческие условия"
+        ],
+        "condition_state": "unknown",
+        "functional_a": 100,
+        "functional_b": 100,
+        "intent_a": {
+          "goal_fit": 100.0,
+          "format_fit": 100,
+          "intent_fit": 100.0,
+          "goal_cells": {
+            "new_audience": 100,
+            "sales": 100
+          },
+          "preferred_format_ids": [
+            "gift_set",
+            "joint_campaign",
+            "joint_event",
+            "joint_service",
+            "presentation"
+          ]
+        },
+        "intent_b": {
+          "goal_fit": 100.0,
+          "format_fit": 100,
+          "intent_fit": 100.0,
+          "goal_cells": {
+            "new_audience": 100,
+            "sales": 100
+          },
+          "preferred_format_ids": [
+            "gift_set",
+            "limited_collection"
+          ]
+        },
+        "direction_a": 100.0,
+        "direction_b": 100.0,
+        "rank_score": 100.0,
+        "recommendation_state": "potential_only",
+        "readiness": "unknown",
+        "status": "HYPOTHESIS"
+      },
+      "scenarios": [
+        {
+          "scenario_id": "COL-0019:REL-006:gift_set",
+          "rule_id": "REL-006",
+          "format_id": "gift_set",
+          "format_ru": "Подарочный набор",
+          "title": "Аромат и украшение в подарочном наборе",
+          "claim_refs": [
+            "COL-0012-A03",
+            "COL-0019-A02"
+          ],
+          "evidence_refs": [
+            "COL-0012-A03-fresh-evidence",
+            "COL-0019-A02-fresh-evidence"
+          ],
+          "benefit_a": "Новый подарочный сценарий",
+          "benefit_b": "Дополнительный продукт в наборе",
+          "conditions": [
+            "Согласовать аудиторию, упаковку и коммерческие условия"
+          ],
+          "condition_state": "unknown",
+          "functional_a": 100,
+          "functional_b": 100,
+          "intent_a": {
+            "goal_fit": 100.0,
+            "format_fit": 100,
+            "intent_fit": 100.0,
+            "goal_cells": {
+              "new_audience": 100,
+              "sales": 100
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_campaign",
+              "joint_event",
+              "joint_service",
+              "presentation"
+            ]
+          },
+          "intent_b": {
+            "goal_fit": 100.0,
+            "format_fit": 100,
+            "intent_fit": 100.0,
+            "goal_cells": {
+              "new_audience": 100,
+              "sales": 100
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "limited_collection"
+            ]
+          },
+          "direction_a": 100.0,
+          "direction_b": 100.0,
+          "rank_score": 100.0,
+          "recommendation_state": "potential_only",
+          "readiness": "unknown",
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "signals": [],
+      "shared_tags": [],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "limited_collection",
+          "label_ru": "Лимитированная коллекция",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": 1
+    },
+    {
+      "project_id": "COL-0018",
+      "project_name": "Viamore",
+      "description": "Бренд лимитированных украшений из натуральных камней, жемчуга и импортной фурнитуры; предлагает индивидуальное изготовление по дизайну.",
+      "rank_score": 97.95918367346938,
+      "primary": {
+        "scenario_id": "COL-0018:REL-006:gift_set",
+        "rule_id": "REL-006",
+        "format_id": "gift_set",
+        "format_ru": "Подарочный набор",
+        "title": "Аромат и украшение в подарочном наборе",
+        "claim_refs": [
+          "COL-0012-A03",
+          "COL-0018-A02"
+        ],
+        "evidence_refs": [
+          "COL-0012-A03-fresh-evidence",
+          "COL-0018-A02-fresh-evidence"
+        ],
+        "benefit_a": "Новый подарочный сценарий",
+        "benefit_b": "Дополнительный продукт в наборе",
+        "conditions": [
+          "Согласовать аудиторию, упаковку и коммерческие условия"
+        ],
+        "condition_state": "unknown",
+        "functional_a": 100,
+        "functional_b": 100,
+        "intent_a": {
+          "goal_fit": 100.0,
+          "format_fit": 100,
+          "intent_fit": 100.0,
+          "goal_cells": {
+            "new_audience": 100,
+            "sales": 100
+          },
+          "preferred_format_ids": [
+            "gift_set",
+            "joint_campaign",
+            "joint_event",
+            "joint_service",
+            "presentation"
+          ]
+        },
+        "intent_b": {
+          "goal_fit": 75.0,
+          "format_fit": 100,
+          "intent_fit": 90.0,
+          "goal_cells": {
+            "new_product_service": 50,
+            "sales": 100
+          },
+          "preferred_format_ids": [
+            "gift_set",
+            "joint_service"
+          ]
+        },
+        "direction_a": 100.0,
+        "direction_b": 96.0,
+        "rank_score": 97.95918367346938,
+        "recommendation_state": "potential_only",
+        "readiness": "unknown",
+        "status": "HYPOTHESIS"
+      },
+      "scenarios": [
+        {
+          "scenario_id": "COL-0018:REL-006:gift_set",
+          "rule_id": "REL-006",
+          "format_id": "gift_set",
+          "format_ru": "Подарочный набор",
+          "title": "Аромат и украшение в подарочном наборе",
+          "claim_refs": [
+            "COL-0012-A03",
+            "COL-0018-A02"
+          ],
+          "evidence_refs": [
+            "COL-0012-A03-fresh-evidence",
+            "COL-0018-A02-fresh-evidence"
+          ],
+          "benefit_a": "Новый подарочный сценарий",
+          "benefit_b": "Дополнительный продукт в наборе",
+          "conditions": [
+            "Согласовать аудиторию, упаковку и коммерческие условия"
+          ],
+          "condition_state": "unknown",
+          "functional_a": 100,
+          "functional_b": 100,
+          "intent_a": {
+            "goal_fit": 100.0,
+            "format_fit": 100,
+            "intent_fit": 100.0,
+            "goal_cells": {
+              "new_audience": 100,
+              "sales": 100
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_campaign",
+              "joint_event",
+              "joint_service",
+              "presentation"
+            ]
+          },
+          "intent_b": {
+            "goal_fit": 75.0,
+            "format_fit": 100,
+            "intent_fit": 90.0,
+            "goal_cells": {
+              "new_product_service": 50,
+              "sales": 100
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_service"
+            ]
+          },
+          "direction_a": 100.0,
+          "direction_b": 96.0,
+          "rank_score": 97.95918367346938,
+          "recommendation_state": "potential_only",
+          "readiness": "unknown",
+          "status": "HYPOTHESIS"
+        },
+        {
+          "scenario_id": "COL-0018:REL-021:joint_service",
+          "rule_id": "REL-021",
+          "format_id": "joint_service",
+          "format_ru": "Совместная услуга",
+          "title": "Парфюмерная и ювелирная персонализация",
+          "claim_refs": [
+            "COL-0012-A06",
+            "COL-0018-A03"
+          ],
+          "evidence_refs": [
+            "COL-0012-A06-fresh-evidence",
+            "COL-0018-A03-fresh-evidence"
+          ],
+          "benefit_a": "Дополнительная услуга персонализации",
+          "benefit_b": "Расширенный индивидуальный сценарий",
+          "conditions": [
+            "Проверить реальную потребность клиентов и координацию заказов"
+          ],
+          "condition_state": "unknown",
+          "functional_a": 100,
+          "functional_b": 100,
+          "intent_a": {
+            "goal_fit": 75.0,
+            "format_fit": 100,
+            "intent_fit": 90.0,
+            "goal_cells": {
+              "new_audience": 50,
+              "sales": 100
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_campaign",
+              "joint_event",
+              "joint_service",
+              "presentation"
+            ]
+          },
+          "intent_b": {
+            "goal_fit": 100.0,
+            "format_fit": 100,
+            "intent_fit": 100.0,
+            "goal_cells": {
+              "new_product_service": 100,
+              "sales": 100
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_service"
+            ]
+          },
+          "direction_a": 96.0,
+          "direction_b": 100.0,
+          "rank_score": 97.95918367346938,
+          "recommendation_state": "potential_only",
+          "readiness": "unknown",
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "signals": [],
+      "shared_tags": [],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-006"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_product_service",
+          "label_ru": "Новый продукт или услуга",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-013"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-007"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_service",
+          "label_ru": "Совместная услуга",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-014"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": 2
+    },
+    {
+      "project_id": "COL-0442",
+      "project_name": "FUTURO",
+      "description": "Галерея современного искусства, основана в Нижнем Новгороде",
+      "rank_score": 97.95918367346938,
+      "primary": {
+        "scenario_id": "COL-0442:REL-010:joint_event",
+        "rule_id": "REL-010",
+        "format_id": "joint_event",
+        "format_ru": "Совместное мероприятие",
+        "title": "Парфюмерный бар на выставочной площадке",
+        "claim_refs": [
+          "COL-0012-A08",
+          "COL-0442-A02"
+        ],
+        "evidence_refs": [
+          "COL-0012-A08-fresh-evidence",
+          "COL-0442-A02-fresh-evidence"
+        ],
+        "benefit_a": "Место для интерактивной услуги",
+        "benefit_b": "Дополнительная программа площадки",
+        "conditions": [
+          "Доступность пространства, разрешение ароматов и проведение подтверждены"
+        ],
+        "condition_state": "unknown",
+        "functional_a": 100,
+        "functional_b": 100,
+        "intent_a": {
+          "goal_fit": 75.0,
+          "format_fit": 100,
+          "intent_fit": 90.0,
+          "goal_cells": {
+            "new_audience": 100,
+            "sales": 50
+          },
+          "preferred_format_ids": [
+            "gift_set",
+            "joint_campaign",
+            "joint_event",
+            "joint_service",
+            "presentation"
+          ]
+        },
+        "intent_b": {
+          "goal_fit": 100.0,
+          "format_fit": 100,
+          "intent_fit": 100.0,
+          "goal_cells": {
+            "community": 100,
+            "cultural_education": 100
+          },
+          "preferred_format_ids": [
+            "exhibition",
+            "joint_event"
+          ]
+        },
+        "direction_a": 96.0,
+        "direction_b": 100.0,
+        "rank_score": 97.95918367346938,
+        "recommendation_state": "potential_only",
+        "readiness": "unknown",
+        "status": "HYPOTHESIS"
+      },
+      "scenarios": [
+        {
+          "scenario_id": "COL-0442:REL-010:joint_event",
+          "rule_id": "REL-010",
+          "format_id": "joint_event",
+          "format_ru": "Совместное мероприятие",
+          "title": "Парфюмерный бар на выставочной площадке",
+          "claim_refs": [
+            "COL-0012-A08",
+            "COL-0442-A02"
+          ],
+          "evidence_refs": [
+            "COL-0012-A08-fresh-evidence",
+            "COL-0442-A02-fresh-evidence"
+          ],
+          "benefit_a": "Место для интерактивной услуги",
+          "benefit_b": "Дополнительная программа площадки",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "condition_state": "unknown",
+          "functional_a": 100,
+          "functional_b": 100,
+          "intent_a": {
+            "goal_fit": 75.0,
+            "format_fit": 100,
+            "intent_fit": 90.0,
+            "goal_cells": {
+              "new_audience": 100,
+              "sales": 50
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_campaign",
+              "joint_event",
+              "joint_service",
+              "presentation"
+            ]
+          },
+          "intent_b": {
+            "goal_fit": 100.0,
+            "format_fit": 100,
+            "intent_fit": 100.0,
+            "goal_cells": {
+              "community": 100,
+              "cultural_education": 100
+            },
+            "preferred_format_ids": [
+              "exhibition",
+              "joint_event"
+            ]
+          },
+          "direction_a": 96.0,
+          "direction_b": 100.0,
+          "rank_score": 97.95918367346938,
+          "recommendation_state": "potential_only",
+          "readiness": "unknown",
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "signals": [],
+      "shared_tags": [],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "community",
+          "label_ru": "Развитие сообщества",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "cultural_education",
+          "label_ru": "Культурное и образовательное развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "exhibition",
+          "label_ru": "Выставка",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_event",
+          "label_ru": "Совместное мероприятие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": 3
+    },
+    {
+      "project_id": "COL-0472",
+      "project_name": "Центр современной культуры Смена",
+      "description": "Независимый культурный центр с издательством и книжными магазинами",
+      "rank_score": 97.95918367346938,
+      "primary": {
+        "scenario_id": "COL-0472:REL-010:joint_event",
+        "rule_id": "REL-010",
+        "format_id": "joint_event",
+        "format_ru": "Совместное мероприятие",
+        "title": "Парфюмерный бар на выставочной площадке",
+        "claim_refs": [
+          "COL-0012-A08",
+          "COL-0472-A07"
+        ],
+        "evidence_refs": [
+          "COL-0012-A08-fresh-evidence",
+          "COL-0472-A07-fresh-evidence"
+        ],
+        "benefit_a": "Место для интерактивной услуги",
+        "benefit_b": "Дополнительная программа площадки",
+        "conditions": [
+          "Доступность пространства, разрешение ароматов и проведение подтверждены"
+        ],
+        "condition_state": "unknown",
+        "functional_a": 100,
+        "functional_b": 100,
+        "intent_a": {
+          "goal_fit": 75.0,
+          "format_fit": 100,
+          "intent_fit": 90.0,
+          "goal_cells": {
+            "new_audience": 100,
+            "sales": 50
+          },
+          "preferred_format_ids": [
+            "gift_set",
+            "joint_campaign",
+            "joint_event",
+            "joint_service",
+            "presentation"
+          ]
+        },
+        "intent_b": {
+          "goal_fit": 100.0,
+          "format_fit": 100,
+          "intent_fit": 100.0,
+          "goal_cells": {
+            "community": 100,
+            "new_audience": 100
+          },
+          "preferred_format_ids": [
+            "joint_campaign",
+            "joint_event",
+            "presentation"
+          ]
+        },
+        "direction_a": 96.0,
+        "direction_b": 100.0,
+        "rank_score": 97.95918367346938,
+        "recommendation_state": "potential_only",
+        "readiness": "unknown",
+        "status": "HYPOTHESIS"
+      },
+      "scenarios": [
+        {
+          "scenario_id": "COL-0472:REL-010:joint_event",
+          "rule_id": "REL-010",
+          "format_id": "joint_event",
+          "format_ru": "Совместное мероприятие",
+          "title": "Парфюмерный бар на выставочной площадке",
+          "claim_refs": [
+            "COL-0012-A08",
+            "COL-0472-A07"
+          ],
+          "evidence_refs": [
+            "COL-0012-A08-fresh-evidence",
+            "COL-0472-A07-fresh-evidence"
+          ],
+          "benefit_a": "Место для интерактивной услуги",
+          "benefit_b": "Дополнительная программа площадки",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "condition_state": "unknown",
+          "functional_a": 100,
+          "functional_b": 100,
+          "intent_a": {
+            "goal_fit": 75.0,
+            "format_fit": 100,
+            "intent_fit": 90.0,
+            "goal_cells": {
+              "new_audience": 100,
+              "sales": 50
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_campaign",
+              "joint_event",
+              "joint_service",
+              "presentation"
+            ]
+          },
+          "intent_b": {
+            "goal_fit": 100.0,
+            "format_fit": 100,
+            "intent_fit": 100.0,
+            "goal_cells": {
+              "community": 100,
+              "new_audience": 100
+            },
+            "preferred_format_ids": [
+              "joint_campaign",
+              "joint_event",
+              "presentation"
+            ]
+          },
+          "direction_a": 96.0,
+          "direction_b": 100.0,
+          "rank_score": 97.95918367346938,
+          "recommendation_state": "potential_only",
+          "readiness": "unknown",
+          "status": "HYPOTHESIS"
+        },
+        {
+          "scenario_id": "COL-0472:REL-024:presentation",
+          "rule_id": "REL-024",
+          "format_id": "presentation",
+          "format_ru": "Презентация",
+          "title": "Организация презентации нового аромата",
+          "claim_refs": [
+            "COL-0012-A03",
+            "COL-0472-A11"
+          ],
+          "evidence_refs": [
+            "COL-0012-A03-fresh-evidence",
+            "COL-0472-A11-fresh-evidence"
+          ],
+          "benefit_a": "Событийный формат презентации",
+          "benefit_b": "Потенциальный заказ на продюсирование",
+          "conditions": [
+            "Согласовать бриф, бюджет, площадку и безопасность ароматов"
+          ],
+          "condition_state": "unknown",
+          "functional_a": 100,
+          "functional_b": 100,
+          "intent_a": {
+            "goal_fit": 75.0,
+            "format_fit": 100,
+            "intent_fit": 90.0,
+            "goal_cells": {
+              "new_audience": 100,
+              "sales": 50
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_campaign",
+              "joint_event",
+              "joint_service",
+              "presentation"
+            ]
+          },
+          "intent_b": {
+            "goal_fit": 75.0,
+            "format_fit": 100,
+            "intent_fit": 90.0,
+            "goal_cells": {
+              "community": 50,
+              "new_audience": 100
+            },
+            "preferred_format_ids": [
+              "joint_campaign",
+              "joint_event",
+              "presentation"
+            ]
+          },
+          "direction_a": 96.0,
+          "direction_b": 96.0,
+          "rank_score": 96.0,
+          "recommendation_state": "potential_only",
+          "readiness": "unknown",
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "signals": [],
+      "shared_tags": [],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "community",
+          "label_ru": "Развитие сообщества",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-045"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-046"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_event",
+          "label_ru": "Совместное мероприятие",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-047"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "presentation",
+          "label_ru": "Презентация",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-048"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_campaign",
+          "label_ru": "Совместная кампания",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-049"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": 4
+    },
+    {
+      "project_id": "COL-0787",
+      "project_name": "Барн",
+      "description": "Независимая площадка с галереей и восемью выставочными помещениями",
+      "rank_score": 97.95918367346938,
+      "primary": {
+        "scenario_id": "COL-0787:REL-010:joint_event",
+        "rule_id": "REL-010",
+        "format_id": "joint_event",
+        "format_ru": "Совместное мероприятие",
+        "title": "Парфюмерный бар на выставочной площадке",
+        "claim_refs": [
+          "COL-0012-A08",
+          "COL-0787-A03"
+        ],
+        "evidence_refs": [
+          "COL-0012-A08-fresh-evidence",
+          "COL-0787-A03-fresh-evidence"
+        ],
+        "benefit_a": "Место для интерактивной услуги",
+        "benefit_b": "Дополнительная программа площадки",
+        "conditions": [
+          "Доступность пространства, разрешение ароматов и проведение подтверждены"
+        ],
+        "condition_state": "unknown",
+        "functional_a": 100,
+        "functional_b": 100,
+        "intent_a": {
+          "goal_fit": 75.0,
+          "format_fit": 100,
+          "intent_fit": 90.0,
+          "goal_cells": {
+            "new_audience": 100,
+            "sales": 50
+          },
+          "preferred_format_ids": [
+            "gift_set",
+            "joint_campaign",
+            "joint_event",
+            "joint_service",
+            "presentation"
+          ]
+        },
+        "intent_b": {
+          "goal_fit": 100.0,
+          "format_fit": 100,
+          "intent_fit": 100.0,
+          "goal_cells": {
+            "community": 100,
+            "new_audience": 100
+          },
+          "preferred_format_ids": [
+            "exhibition",
+            "joint_event"
+          ]
+        },
+        "direction_a": 96.0,
+        "direction_b": 100.0,
+        "rank_score": 97.95918367346938,
+        "recommendation_state": "potential_only",
+        "readiness": "unknown",
+        "status": "HYPOTHESIS"
+      },
+      "scenarios": [
+        {
+          "scenario_id": "COL-0787:REL-010:joint_event",
+          "rule_id": "REL-010",
+          "format_id": "joint_event",
+          "format_ru": "Совместное мероприятие",
+          "title": "Парфюмерный бар на выставочной площадке",
+          "claim_refs": [
+            "COL-0012-A08",
+            "COL-0787-A03"
+          ],
+          "evidence_refs": [
+            "COL-0012-A08-fresh-evidence",
+            "COL-0787-A03-fresh-evidence"
+          ],
+          "benefit_a": "Место для интерактивной услуги",
+          "benefit_b": "Дополнительная программа площадки",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "condition_state": "unknown",
+          "functional_a": 100,
+          "functional_b": 100,
+          "intent_a": {
+            "goal_fit": 75.0,
+            "format_fit": 100,
+            "intent_fit": 90.0,
+            "goal_cells": {
+              "new_audience": 100,
+              "sales": 50
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_campaign",
+              "joint_event",
+              "joint_service",
+              "presentation"
+            ]
+          },
+          "intent_b": {
+            "goal_fit": 100.0,
+            "format_fit": 100,
+            "intent_fit": 100.0,
+            "goal_cells": {
+              "community": 100,
+              "new_audience": 100
+            },
+            "preferred_format_ids": [
+              "exhibition",
+              "joint_event"
+            ]
+          },
+          "direction_a": 96.0,
+          "direction_b": 100.0,
+          "rank_score": 97.95918367346938,
+          "recommendation_state": "potential_only",
+          "readiness": "unknown",
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "signals": [],
+      "shared_tags": [],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "community",
+          "label_ru": "Развитие сообщества",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_event",
+          "label_ru": "Совместное мероприятие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "exhibition",
+          "label_ru": "Выставка",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": 5
+    },
+    {
+      "project_id": "COL-0440",
+      "project_name": "ПиранезиЛаб",
+      "description": "Лаборатория экспериментальной печатной графики и галерея",
+      "rank_score": 86.36363636363636,
+      "primary": {
+        "scenario_id": "COL-0440:REL-002:limited_collection",
+        "rule_id": "REL-002",
+        "format_id": "limited_collection",
+        "format_ru": "Лимитированная коллекция",
+        "title": "Аромат и художественный тираж как серия",
+        "claim_refs": [
+          "COL-0012-A03",
+          "COL-0440-A03"
+        ],
+        "evidence_refs": [
+          "COL-0012-A03-fresh-evidence",
+          "COL-0440-A03-fresh-evidence"
+        ],
+        "benefit_a": "Визуальная концепция аромата",
+        "benefit_b": "Новый носитель художественного проекта",
+        "conditions": [
+          "Согласовать кураторскую идею, тираж и права"
+        ],
+        "condition_state": "unknown",
+        "functional_a": 100,
+        "functional_b": 100,
+        "intent_a": {
+          "goal_fit": 100.0,
+          "format_fit": 0,
+          "intent_fit": 40.0,
+          "goal_cells": {
+            "new_audience": 100,
+            "sales": 100
+          },
+          "preferred_format_ids": [
+            "gift_set",
+            "joint_campaign",
+            "joint_event",
+            "joint_service",
+            "presentation"
+          ]
+        },
+        "intent_b": {
+          "goal_fit": 100.0,
+          "format_fit": 100,
+          "intent_fit": 100.0,
+          "goal_cells": {
+            "creative_development": 100,
+            "new_audience": 100
+          },
+          "preferred_format_ids": [
+            "art_project",
+            "limited_collection"
+          ]
+        },
+        "direction_a": 76.0,
+        "direction_b": 100.0,
+        "rank_score": 86.36363636363636,
+        "recommendation_state": "potential_only",
+        "readiness": "unknown",
+        "status": "HYPOTHESIS"
+      },
+      "scenarios": [
+        {
+          "scenario_id": "COL-0440:REL-002:limited_collection",
+          "rule_id": "REL-002",
+          "format_id": "limited_collection",
+          "format_ru": "Лимитированная коллекция",
+          "title": "Аромат и художественный тираж как серия",
+          "claim_refs": [
+            "COL-0012-A03",
+            "COL-0440-A03"
+          ],
+          "evidence_refs": [
+            "COL-0012-A03-fresh-evidence",
+            "COL-0440-A03-fresh-evidence"
+          ],
+          "benefit_a": "Визуальная концепция аромата",
+          "benefit_b": "Новый носитель художественного проекта",
+          "conditions": [
+            "Согласовать кураторскую идею, тираж и права"
+          ],
+          "condition_state": "unknown",
+          "functional_a": 100,
+          "functional_b": 100,
+          "intent_a": {
+            "goal_fit": 100.0,
+            "format_fit": 0,
+            "intent_fit": 40.0,
+            "goal_cells": {
+              "new_audience": 100,
+              "sales": 100
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_campaign",
+              "joint_event",
+              "joint_service",
+              "presentation"
+            ]
+          },
+          "intent_b": {
+            "goal_fit": 100.0,
+            "format_fit": 100,
+            "intent_fit": 100.0,
+            "goal_cells": {
+              "creative_development": 100,
+              "new_audience": 100
+            },
+            "preferred_format_ids": [
+              "art_project",
+              "limited_collection"
+            ]
+          },
+          "direction_a": 76.0,
+          "direction_b": 100.0,
+          "rank_score": 86.36363636363636,
+          "recommendation_state": "potential_only",
+          "readiness": "unknown",
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "signals": [],
+      "shared_tags": [],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "creative_development",
+          "label_ru": "Творческое развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "limited_collection",
+          "label_ru": "Лимитированная коллекция",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "art_project",
+          "label_ru": "Арт-проект",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": 6
+    },
+    {
+      "project_id": "COL-0786",
+      "project_name": "Community print",
+      "description": "Художественная мастерская ручной шелкографии и магазин тиражной графики",
+      "rank_score": 86.36363636363636,
+      "primary": {
+        "scenario_id": "COL-0786:REL-002:limited_collection",
+        "rule_id": "REL-002",
+        "format_id": "limited_collection",
+        "format_ru": "Лимитированная коллекция",
+        "title": "Аромат и художественный тираж как серия",
+        "claim_refs": [
+          "COL-0012-A03",
+          "COL-0786-A03"
+        ],
+        "evidence_refs": [
+          "COL-0012-A03-fresh-evidence",
+          "COL-0786-A03-fresh-evidence"
+        ],
+        "benefit_a": "Визуальная концепция аромата",
+        "benefit_b": "Новый носитель художественного проекта",
+        "conditions": [
+          "Согласовать кураторскую идею, тираж и права"
+        ],
+        "condition_state": "unknown",
+        "functional_a": 100,
+        "functional_b": 100,
+        "intent_a": {
+          "goal_fit": 100.0,
+          "format_fit": 0,
+          "intent_fit": 40.0,
+          "goal_cells": {
+            "new_audience": 100,
+            "sales": 100
+          },
+          "preferred_format_ids": [
+            "gift_set",
+            "joint_campaign",
+            "joint_event",
+            "joint_service",
+            "presentation"
+          ]
+        },
+        "intent_b": {
+          "goal_fit": 100.0,
+          "format_fit": 100,
+          "intent_fit": 100.0,
+          "goal_cells": {
+            "creative_development": 100,
+            "sales": 100
+          },
+          "preferred_format_ids": [
+            "design_project",
+            "limited_collection"
+          ]
+        },
+        "direction_a": 76.0,
+        "direction_b": 100.0,
+        "rank_score": 86.36363636363636,
+        "recommendation_state": "potential_only",
+        "readiness": "unknown",
+        "status": "HYPOTHESIS"
+      },
+      "scenarios": [
+        {
+          "scenario_id": "COL-0786:REL-002:limited_collection",
+          "rule_id": "REL-002",
+          "format_id": "limited_collection",
+          "format_ru": "Лимитированная коллекция",
+          "title": "Аромат и художественный тираж как серия",
+          "claim_refs": [
+            "COL-0012-A03",
+            "COL-0786-A03"
+          ],
+          "evidence_refs": [
+            "COL-0012-A03-fresh-evidence",
+            "COL-0786-A03-fresh-evidence"
+          ],
+          "benefit_a": "Визуальная концепция аромата",
+          "benefit_b": "Новый носитель художественного проекта",
+          "conditions": [
+            "Согласовать кураторскую идею, тираж и права"
+          ],
+          "condition_state": "unknown",
+          "functional_a": 100,
+          "functional_b": 100,
+          "intent_a": {
+            "goal_fit": 100.0,
+            "format_fit": 0,
+            "intent_fit": 40.0,
+            "goal_cells": {
+              "new_audience": 100,
+              "sales": 100
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_campaign",
+              "joint_event",
+              "joint_service",
+              "presentation"
+            ]
+          },
+          "intent_b": {
+            "goal_fit": 100.0,
+            "format_fit": 100,
+            "intent_fit": 100.0,
+            "goal_cells": {
+              "creative_development": 100,
+              "sales": 100
+            },
+            "preferred_format_ids": [
+              "design_project",
+              "limited_collection"
+            ]
+          },
+          "direction_a": 76.0,
+          "direction_b": 100.0,
+          "rank_score": 86.36363636363636,
+          "recommendation_state": "potential_only",
+          "readiness": "unknown",
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "signals": [],
+      "shared_tags": [],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "creative_development",
+          "label_ru": "Творческое развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "limited_collection",
+          "label_ru": "Лимитированная коллекция",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "design_project",
+          "label_ru": "Дизайн-проект",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": 7
+    },
+    {
+      "project_id": "COL-0788",
+      "project_name": "Девятнадцать",
+      "description": "Независимая галерея художников, резиденция и академия",
+      "rank_score": 82.28571428571429,
+      "primary": {
+        "scenario_id": "COL-0788:REL-010:joint_event",
+        "rule_id": "REL-010",
+        "format_id": "joint_event",
+        "format_ru": "Совместное мероприятие",
+        "title": "Парфюмерный бар на выставочной площадке",
+        "claim_refs": [
+          "COL-0012-A08",
+          "COL-0788-A02"
+        ],
+        "evidence_refs": [
+          "COL-0012-A08-fresh-evidence",
+          "COL-0788-A02-fresh-evidence"
+        ],
+        "benefit_a": "Место для интерактивной услуги",
+        "benefit_b": "Дополнительная программа площадки",
+        "conditions": [
+          "Доступность пространства, разрешение ароматов и проведение подтверждены"
+        ],
+        "condition_state": "unknown",
+        "functional_a": 100,
+        "functional_b": 100,
+        "intent_a": {
+          "goal_fit": 75.0,
+          "format_fit": 100,
+          "intent_fit": 90.0,
+          "goal_cells": {
+            "new_audience": 100,
+            "sales": 50
+          },
+          "preferred_format_ids": [
+            "gift_set",
+            "joint_campaign",
+            "joint_event",
+            "joint_service",
+            "presentation"
+          ]
+        },
+        "intent_b": {
+          "goal_fit": 75.0,
+          "format_fit": 0,
+          "intent_fit": 30.0,
+          "goal_cells": {
+            "creative_development": 50,
+            "cultural_education": 100
+          },
+          "preferred_format_ids": [
+            "art_project",
+            "exhibition"
+          ]
+        },
+        "direction_a": 96.0,
+        "direction_b": 72.0,
+        "rank_score": 82.28571428571429,
+        "recommendation_state": "potential_only",
+        "readiness": "unknown",
+        "status": "HYPOTHESIS"
+      },
+      "scenarios": [
+        {
+          "scenario_id": "COL-0788:REL-010:joint_event",
+          "rule_id": "REL-010",
+          "format_id": "joint_event",
+          "format_ru": "Совместное мероприятие",
+          "title": "Парфюмерный бар на выставочной площадке",
+          "claim_refs": [
+            "COL-0012-A08",
+            "COL-0788-A02"
+          ],
+          "evidence_refs": [
+            "COL-0012-A08-fresh-evidence",
+            "COL-0788-A02-fresh-evidence"
+          ],
+          "benefit_a": "Место для интерактивной услуги",
+          "benefit_b": "Дополнительная программа площадки",
+          "conditions": [
+            "Доступность пространства, разрешение ароматов и проведение подтверждены"
+          ],
+          "condition_state": "unknown",
+          "functional_a": 100,
+          "functional_b": 100,
+          "intent_a": {
+            "goal_fit": 75.0,
+            "format_fit": 100,
+            "intent_fit": 90.0,
+            "goal_cells": {
+              "new_audience": 100,
+              "sales": 50
+            },
+            "preferred_format_ids": [
+              "gift_set",
+              "joint_campaign",
+              "joint_event",
+              "joint_service",
+              "presentation"
+            ]
+          },
+          "intent_b": {
+            "goal_fit": 75.0,
+            "format_fit": 0,
+            "intent_fit": 30.0,
+            "goal_cells": {
+              "creative_development": 50,
+              "cultural_education": 100
+            },
+            "preferred_format_ids": [
+              "art_project",
+              "exhibition"
+            ]
+          },
+          "direction_a": 96.0,
+          "direction_b": 72.0,
+          "rank_score": 82.28571428571429,
+          "recommendation_state": "potential_only",
+          "readiness": "unknown",
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "signals": [],
+      "shared_tags": [],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "creative_development",
+          "label_ru": "Творческое развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "cultural_education",
+          "label_ru": "Культурное и образовательное развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "art_project",
+          "label_ru": "Арт-проект",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "exhibition",
+          "label_ru": "Выставка",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": 8
+    },
+    {
+      "project_id": "COL-0001",
+      "project_name": "Dixon Cosmetics",
+      "description": "Нишевый бренд натуральной косметики; создаёт брусковое мыло и уход за лицом и телом на собственном крафтовом производстве.",
+      "rank_score": null,
+      "primary": null,
+      "scenarios": [],
+      "signals": [],
+      "shared_tags": [
+        "sector:beauty"
+      ],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "awareness",
+          "label_ru": "Узнаваемость",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "cross_promotion",
+          "label_ru": "Кросс-промо",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": null
+    },
+    {
+      "project_id": "COL-0003",
+      "project_name": "Самосвет",
+      "description": "Разработка и выпуск многофункциональных косметических средств, собственное производство в центре Санкт-Петербурга.",
+      "rank_score": null,
+      "primary": null,
+      "scenarios": [],
+      "signals": [],
+      "shared_tags": [
+        "sector:beauty"
+      ],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "awareness",
+          "label_ru": "Узнаваемость",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_campaign",
+          "label_ru": "Совместная кампания",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "cross_promotion",
+          "label_ru": "Кросс-промо",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": null
+    },
+    {
+      "project_id": "COL-0004",
+      "project_name": "La Corvette",
+      "description": "Французский бренд Savonnerie du Midi: изготовление традиционного марсельского мыла, косметики и хозяйственных средств.",
+      "rank_score": null,
+      "primary": null,
+      "scenarios": [],
+      "signals": [],
+      "shared_tags": [
+        "sector:beauty"
+      ],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "cultural_education",
+          "label_ru": "Культурное и образовательное развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "workshop",
+          "label_ru": "Мастер-класс",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": null
+    },
+    {
+      "project_id": "COL-0005",
+      "project_name": "Unicorns Out",
+      "description": "Бренд временных татуировок; выпускает каталожные дизайны и принимает заказы на печать татуировок по рисунку заказчика.",
+      "rank_score": null,
+      "primary": null,
+      "scenarios": [],
+      "signals": [],
+      "shared_tags": [],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "creative_development",
+          "label_ru": "Творческое развитие",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "limited_collection",
+          "label_ru": "Лимитированная коллекция",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_product",
+          "label_ru": "Совместный продукт",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": null
+    },
+    {
+      "project_id": "COL-0006",
+      "project_name": "НЕЗРИМАЯ ОПОРА (бывш. UNNA parfum)",
+      "description": "Бывший бренд UNNA parfum; официальный сайт прямо сообщает о ребрендинге в «НЕЗРИМАЯ ОПОРА». Авторская парфюмерия Алисы Кутузовой, ароматы ручной работы. Сохранён COL-0006 как одна публичная идентичность.",
+      "rank_score": null,
+      "primary": null,
+      "scenarios": [],
+      "signals": [],
+      "shared_tags": [],
+      "same_product_codes": [
+        "product:fragrance"
+      ],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-081"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "awareness",
+          "label_ru": "Узнаваемость",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-082"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "cross_promotion",
+          "label_ru": "Кросс-промо",
+          "origin": "synthetic",
+          "source_refs": [
+            "DEC-083"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": null
+    },
+    {
+      "project_id": "COL-0007",
+      "project_name": "I trust nature",
+      "description": "Семейная мастерская натуральной парфюмерии и косметики на эфирных маслах, по заявлению бренда производит с 2019 года.",
+      "rank_score": null,
+      "primary": null,
+      "scenarios": [],
+      "signals": [],
+      "shared_tags": [
+        "sector:beauty"
+      ],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "awareness",
+          "label_ru": "Узнаваемость",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_campaign",
+          "label_ru": "Совместная кампания",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": null
+    },
+    {
+      "project_id": "COL-0008",
+      "project_name": "Beauty Minimalist",
+      "description": "Бренд косметики с унисекс-ароматами; на сайте представлены уходовые продукты и принципы экологичной упаковки.",
+      "rank_score": null,
+      "primary": null,
+      "scenarios": [],
+      "signals": [],
+      "shared_tags": [
+        "sector:beauty"
+      ],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "new_audience",
+          "label_ru": "Привлечение новой аудитории",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "positioning",
+          "label_ru": "Усиление позиционирования",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "photo_video",
+          "label_ru": "Фото- и видеоконтент",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "cross_promotion",
+          "label_ru": "Кросс-промо",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": null
+    },
+    {
+      "project_id": "COL-0010",
+      "project_name": "Bro Cosmetics",
+      "description": "Бренд мужского ухода для волос, бороды и тела; рецептуры разрабатывает с участием бренда, производство на мощностях внешней московской лаборатории.",
+      "rank_score": null,
+      "primary": null,
+      "scenarios": [],
+      "signals": [],
+      "shared_tags": [
+        "sector:beauty"
+      ],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "new_markets",
+          "label_ru": "Выход на новые рынки",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "cross_selling",
+          "label_ru": "Кросс-продажи",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_campaign",
+          "label_ru": "Совместная кампания",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": null
+    },
+    {
+      "project_id": "COL-0011",
+      "project_name": "22|11 Cosmetics",
+      "description": "Бренд ухода за лицом, телом и волосами; команда разработки требует подтверждения.",
+      "rank_score": null,
+      "primary": null,
+      "scenarios": [],
+      "signals": [
+        {
+          "rule_id": "REL-027",
+          "type": "SEMANTIC_RELATED",
+          "claim_refs": [
+            "COL-0011-A02",
+            "COL-0012-A03"
+          ]
+        }
+      ],
+      "shared_tags": [
+        "sector:beauty"
+      ],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "new_product_service",
+          "label_ru": "Новый продукт или услуга",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_product",
+          "label_ru": "Совместный продукт",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": null
+    },
+    {
+      "project_id": "COL-0013",
+      "project_name": "Botanic Garden",
+      "description": "Бренд натуральной косметики Botanic Garden; официально предлагает контрактную разработку/изготовление косметики, корпоративные подарки и оптовые продажи.",
+      "rank_score": null,
+      "primary": null,
+      "scenarios": [],
+      "signals": [],
+      "shared_tags": [
+        "sector:beauty"
+      ],
+      "same_product_codes": [],
+      "synthetic_declarations": [
+        {
+          "kind": "goal",
+          "code": "sales",
+          "label_ru": "Рост продаж",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "goal",
+          "code": "distribution_channels",
+          "label_ru": "Новые каналы сбыта",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "gift_set",
+          "label_ru": "Подарочный набор",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        },
+        {
+          "kind": "format",
+          "code": "joint_distribution",
+          "label_ru": "Совместная дистрибуция",
+          "origin": "synthetic",
+          "source_refs": [
+            "D85-dev-author-scenario"
+          ],
+          "status": "HYPOTHESIS"
+        }
+      ],
+      "hard_competitor_status": "unknown",
+      "confirmed_eligible": false,
+      "rank": null
+    }
+  ]
+}
